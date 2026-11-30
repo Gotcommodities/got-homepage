@@ -1,118 +1,118 @@
 {
   "edition": {
-    "date": "Saturday, November 28, 2026",
-    "statusDate": "SAT 28 NOV 2026 · 07:30 IST",
-    "sessionCovered": "Fri, Nov 27 close (shortened US session · silver +4.0% to $43.17 · copper +4.1% to $5.60/lb · gold +2.0% to $3,637 · Brent $95.44 (-1.2%) eases from Houthi spike · WTI $83 · cocoa +4.1% to $5,100 3-week high · BTC +1.8% to $61,500 · ETH +2.0% to $1,733 · soy +2.4% · corn -2.0% · wheat -2.9% · lithium ¥84,350 crashes below cash cost · $7B BTC options expired · OPEC+ meets Sun Nov 29)",
-    "fomc": "Next: 9–10 Dec (25bp hike ~98%; Oct PCE 3.8%/core 3.3%; policy rate 3.75–4.00%)",
-    "stripNote": "Fri 27 Nov. A broad metals rally extended into Friday's shortened post-Thanksgiving session as short covering, a weaker dollar and improved risk appetite lifted commodities across the board. Silver surged 4.0% to $43.17 per ounce — its largest daily gain in three weeks — while copper jumped 4.1% to $5.60 per pound on the LME, recovering sharply from Wednesday's 11-month low. Gold rose 2.0% to $3,637, its second consecutive advance after a twelve-session losing streak. Platinum gained 2.6% to $1,325; palladium was flat at $874. LME zinc rose approximately 2.5% to $3,600 per tonne, extending the Nyrstar Budel closure rally; nickel gained approximately 2.4% to $16,100; tin added approximately 2.0% to $38,700. Brent crude's January contract settled at $95.44 per barrel — down 1.2% from Thursday's Houthi-driven spike to $96.57 but still up 3.1% on the week, its first weekly gain of November. WTI settled at $83.08. The January Brent contract expires Monday November 30; February sits at approximately $91.90, a $3.50 backwardation reflecting near-term supply anxiety. OPEC+ ministers meet Sunday November 29 — Reuters sources indicate the group has agreed in principle to keep Q1 2027 output targets unchanged, though Iraq continues to push for a higher production ceiling. In grains, the shortened session saw divergent moves: soybeans rallied 2.4% to 1,266 cents on strong export demand, while corn fell 2.0% to 447 cents and wheat declined 2.9% to 567 cents. ICE cocoa climbed to a three-week high near $5,100 per tonne on Ivory Coast supply concerns — 2026/27 port arrivals down 47% year on year. Lithium carbonate crashed 7.8% on the week to ¥84,350 per tonne, now below the cash cost of production from purchased spodumene at ¥84,601. Bitcoin held above $61,000 through a $7 billion Deribit options expiry, closing at approximately $61,500 (+1.8%); Ethereum rose 2.0% to $1,733. The Fear and Greed Index remains at 12, deep in extreme fear territory. Newcastle coal edged up to approximately $150, with the energy complex rally supportive. The December 9–10 FOMC meeting looms as the next major catalyst.",
-    "scoreboardCaption": "Fri 27 Nov close; crypto as of Fri 27 Nov late. Ranked best to worst.",
-    "commodleHint": "Gold, silver and LME base metals staged a broad _____ on Friday, extending Thursday's recovery as short covering and a weaker dollar lifted the complex",
-    "commodleAnswer": "RALLY"
+    "date": "Monday, November 30, 2026",
+    "statusDate": "MON 30 NOV 2026 · 07:30 IST",
+    "sessionCovered": "Mon, Nov 30 early (Brent Jan expired — Feb front-month $91 (+1.0%) · OPEC+ holds Q1 2027 targets, defers 2027 quotas · gold $3,674 (+1.0%) · silver $44.10 (+2.2%) · copper $5.50 (-1.8%) · BTC ~$60,400 (-1.8%) · ETH $1,667 (-3.8%) · wheat 566¢ flat · soy 1,269¢ · nickel $15,800 (-1.9%) · cocoa ~$5,000 · Hormuz Day 273 · jobs report Dec 4 · FOMC Dec 9–10)",
+    "fomc": "Next: 9–10 Dec (25bp hike ~98%; Oct PCE 3.8%/core 3.3%; policy rate 3.75–4.00%; Fed blackout Nov 28 – Dec 10)",
+    "stripNote": "Mon 30 Nov. OPEC+ kept Q1 2027 output targets unchanged at its Sunday meeting as expected, but failed to agree on new 2027 quotas after Iraq blocked the production capacity assessment — deferring the contentious negotiations, with no new quota list published for next year. Brent's January contract expired Monday, and the front month rolled to February at approximately $91 per barrel, up roughly 1.0% from Friday's February settlement near $90. The headline drop from $95 (January) to $91 (February) reflects the contract rollover and backwardation, not a sell-off; the underlying February contract is relatively steady. WTI traded near $83.36, up 0.3%. Gold extended its recovery for a third consecutive session, rising 1.0% to $3,674 per ounce as the dollar softened and December rate-hike expectations stayed at approximately 98%. Silver climbed 2.2% to $44.10, building on Friday's 4.0% surge; the gold-silver ratio held near 83. Platinum edged up 0.2% to $1,328; palladium rose 0.6% to $879. Copper pulled back 1.8% to $5.50 per pound, giving back part of Friday's sharp 4.1% bounce, as LME base metals softened despite positive Chinese November PMI data: nickel fell approximately 1.9% to $15,800 per tonne, tin dropped 1.8% to approximately $38,000, and zinc eased 1.4% to $3,550. In grains, the return to full trading saw modest moves: soybeans edged up 0.2% to 1,269 cents, corn hovered near 448 cents, and wheat eased 0.2% to 566 cents. ICE cocoa continued its retreat from Friday's three-week high, easing toward $5,000 per tonne as ample ICE warehouse stocks — at a 2.5-year high of 3.89 million bags — and planned S&P GSCI rebalancing weighed on sentiment. Bitcoin slid 1.8% to approximately $60,400, heading for its worst November since June 2022; Ethereum fell 3.8% to $1,667; the Fear and Greed Index dropped to 11, with November spot-ETF outflows at a record $5.78 billion. Newcastle coal edged to approximately $152, with the energy complex supportive. The Strait of Hormuz crisis continues on Day 273, with additional tanker fire incidents reported over the weekend. November jobs report due December 4; FOMC meets December 9–10.",
+    "scoreboardCaption": "Mon 30 Nov early session; crypto as of late Sun 29 Nov. Ranked best to worst.",
+    "commodleHint": "OPEC+ kept Q1 2027 output _____ unchanged on Sunday, but Iraq's challenge to the capacity assessment framework delayed agreement on new 2027 production levels",
+    "commodleAnswer": "QUOTA"
   },
   "overview": [
-    "A broad metals rally extended into Friday's shortened post-Thanksgiving session as short covering, a weaker dollar and improved risk appetite lifted commodities across the board. Silver surged 4.0% to $43.17 per ounce — its largest daily gain in three weeks — while copper jumped 4.1% to $5.60 per pound on the LME, recovering sharply from Wednesday's 11-month low. Gold rose 2.0% to $3,637, its second consecutive advance after a twelve-session losing streak that had pushed spot to a 15-month low. Platinum gained 2.6% to $1,325; palladium was flat at $874. LME zinc rose approximately 2.5% to $3,600 per tonne, extending the Nyrstar Budel closure rally; nickel gained approximately 2.4% to $16,100; tin added approximately 2.0% to $38,700. Brent crude's January contract settled at $95.44 per barrel — down 1.2% from Thursday's Houthi-driven spike but still up 3.1% on the week, its first weekly gain of November. WTI settled at $83.08. Bitcoin held above $61,000 through a $7 billion Deribit options expiry, closing at approximately $61,500. The Fear and Greed Index remains at 12.",
-    "OPEC+ ministers meet Sunday November 29 to decide Q1 2027 output policy — Reuters sources indicate the group has agreed in principle to keep targets unchanged, though Iraq continues to push for a higher production ceiling. The Brent January contract expires Monday, with the February rollover priced at approximately $91.90 — a $3.50 backwardation reflecting near-term supply anxiety. In grains, the shortened session saw divergent moves: soybeans rallied 2.4% to 1,266 cents on strong export demand, while corn fell 2.0% to 447 cents and wheat declined 2.9% to 567 cents. ICE cocoa climbed to a three-week high near $5,100 per tonne, driven by Ivory Coast 2026/27 port arrivals down 47% year on year and Ecuador rainfall damage. Lithium carbonate crashed 7.8% on the week to ¥84,350 per tonne — now below the cash cost of production from purchased spodumene — as Australian mine output continues to ramp. China's gallium, germanium and antimony export-control extension to January 27, 2027 has stabilised critical mineral prices, with the original November 27 deadline now passed without disruption. The December 9–10 FOMC meeting looms as the next major catalyst."
+    "OPEC+ kept Q1 2027 output targets unchanged at its Sunday November 29 meeting as expected, but failed to agree on new 2027 quotas after Iraq blocked the production capacity assessment that underpins quota allocations — the group deferred the contentious negotiations, with no new quota list published. The in-line outcome left Brent relatively stable: the February contract, now front month after Monday's January expiry, trades near $91 per barrel — essentially flat from Friday's settlement. The headline drop from $95 to $91 reflects the contract rollover and backwardation, not a sell-off. WTI trades near $83.36. Gold extended its recovery for a third session to $3,674, up 1.0%, as short covering and a softer dollar continued to support the precious metals complex. Silver climbed 2.2% to $44.10, building on Friday's 4.0% surge. Copper gave back 1.8% to $5.50 per pound, with LME base metals softening despite positive Chinese November PMI: nickel fell 1.9% to $15,800, tin declined 1.8% to approximately $38,000, and zinc eased 1.4% to $3,550.",
+    "Bitcoin slid 1.8% to approximately $60,400, heading for its worst November since June 2022 — down more than 23% month to date. November spot-ETF outflows have reached a record $5.78 billion, with BlackRock's IBIT carrying 84% of redemptions; the Fear and Greed Index dropped to 11, deep in extreme fear. Ethereum fell 3.8% to $1,667. In grains, the return to full trading after Thanksgiving saw modest moves: soybeans edged up 0.2% to 1,269 cents while wheat was flat at 566 cents. ICE cocoa eased toward $5,000 per tonne, retreating from Friday's three-week high near $5,100 as ample ICE warehouse inventories — at a 2.5-year high of 3.89 million bags — and planned S&P GSCI rebalancing weighed on sentiment. The Strait of Hormuz crisis continues on Day 273, with Iran's mine campaign ongoing and additional tanker fire incidents reported over the weekend. China's export-control extension for gallium, germanium and antimony to January 27, 2027 has been confirmed without disruption. Key upcoming catalysts: November jobs report December 4; FOMC meeting December 9–10."
   ],
   "watchItems": [
     {
-      "title": "OPEC+ meets Sunday November 29 to decide Q1 2027 output — sources say targets to hold, but Iraq pushes for higher ceiling",
-      "text": "OPEC+ ministers meet Sunday November 29 to decide first-quarter 2027 output policy. Reuters sources indicate the group has agreed in principle to keep production targets unchanged, but Iraq's oil minister Basim Mohammed Khudair said Friday that Baghdad is negotiating to raise its production ceiling. The timing is complicated: Brent at $95 on geopolitical risk (Houthi Jazan strike, Hormuz mine campaign) gives the group less incentive to add barrels, while producers pushing for higher quotas can point to supply tightness. The Brent January contract expires Monday November 30, and the $3.50 backwardation to February ($91.90) reflects near-term anxiety. Any surprise — a failure to agree, unexpected production increases, or an Iraq walkout — could move crude $5–10 in either direction. Goldman Sachs's December Brent forecast of $105 and $140 risk scenario remain operative."
+      "title": "OPEC+ holds Q1 2027 targets but defers 2027 quotas as Iraq blocks capacity assessment",
+      "text": "OPEC+ kept Q1 2027 output targets unchanged at its Sunday November 29 meeting, as widely expected. The more significant development is what did not happen: the group failed to agree on new 2027 quotas after Iraq blocked the production capacity assessment that underpins quota allocations. No new quota list was published for next year. The capacity assessment dispute — essentially a question of who gets to produce how much — has been deferred, with OPEC+ saying it will monitor market conditions before making new commitments. Brent's reaction was muted: the February contract (now front month) trades near $91, relatively flat. The risk is that the unresolved quota dispute festers into the June review, particularly if geopolitical supply disruptions ease and demand softens. Goldman Sachs's December Brent forecast of $105 and $140 risk scenario remain operative."
     },
     {
-      "title": "Bitcoin holds $61,500 through $7B options expiry as Arthur Hayes warns of weekend 'crypto dump'",
-      "text": "Bitcoin closed Friday at approximately $61,500 after navigating a volatile session that included a flash crash to $58,975 in the morning before recovering above $60,000. The $7 billion Deribit options expiry settled more than $10,000 below max pain, suggesting potential for continued volatility. Arthur Hayes warned of a weekend 'crypto dump' tied to post-expiry repositioning. November spot-ETF net outflows have reached a record $5.39 billion with BlackRock's IBIT carrying 85% of redemptions. The Fear and Greed Index sits at 12 — deep extreme fear. BTC is down approximately 20% month to date and 51% from its all-time high of $126,198. Key support at $58,000; resistance at $64,441."
+      "title": "Bitcoin heads for worst November since June 2022 — down 23%, Fear and Greed at 11",
+      "text": "Bitcoin is trading near $60,400, heading for a November decline exceeding 23% — its worst month since June 2022's 37% crash. The BTC price started November at $77,521, broke $70,000 on November 13, lost $60,000 on November 20, and hit a monthly low near $55,100 on November 21 before recovering. November spot-ETF outflows have reached a record $5.78 billion, with BlackRock's IBIT carrying 84% of redemptions — eight consecutive outflow sessions. The Fear and Greed Index sits at 11, deep in extreme fear. Ethereum has fared even worse, down approximately 27% in November to $1,667. The MSCI removes Strategy (formerly MicroStrategy) from its Global Standard indexes at Monday's close, forcing approximately 13 million shares of index-fund selling. Key support for BTC at $58,000; resistance at $64,441."
     },
     {
-      "title": "Lithium carbonate crashes below production cost — ¥84,350/t now below cash cost of ¥84,601 from purchased spodumene",
-      "text": "Battery-grade lithium carbonate closed at ¥84,350 per tonne on Friday — down 7.8% in a week and now below the cash cost of production from purchased spodumene at ¥84,601. Spodumene concentrate prices are falling in tandem: Brazilian CIF China dropped 8.3% to $1,105 per tonne, while SMM's Australian brand index plunged 10.5% to $1,060. Lithium carbonate is down 28.8% year to date. The decline is being driven by ramping Australian mine supply and additional capacity coming online outside China in Q4 2026. Goldman Sachs projects a 444,000-tonne global surplus by 2028. The key question is whether production curtailments follow now that prices have breached cash costs."
+      "title": "Brent January contract expires — headline price drops from $95 to $91 on rollover to February",
+      "text": "Brent crude's January contract expired on Monday November 30, and the front month rolled to February at approximately $91 per barrel. The $4.50 headline drop from Friday's January settlement of $95.44 reflects the contract's backwardation structure, not a sudden sell-off. The February contract is relatively stable, trading near its Friday settlement level. The backwardation has narrowed from the $3.50 seen on Friday (January $95.44 vs February $91.90) as the January contract's geopolitical risk premium rolled off. With OPEC+ holding output steady and the Hormuz crisis priced into the curve, the focus shifts to whether December brings any escalation or de-escalation that could move the spread. Goldman Sachs still sees December Brent at $105 and a risk scenario of $140."
     },
     {
-      "title": "Cocoa climbs to three-week high near $5,100 — Ivory Coast 2026/27 port arrivals down 47% year on year",
-      "text": "ICE cocoa climbed to a three-week high near $5,100 per tonne on Friday, driven by tightening supply fundamentals. Ivory Coast farmers delivered just 53,748 tonnes to ports in the week ended November 22 — versus 102,112 tonnes a year earlier — bringing 2026/27 cumulative arrivals to 330,843 tonnes, down 47% year on year. Ecuador rainfall damage (more than 10,000% above October norms) has further disrupted supply, while black pod disease continues spreading in West Africa. StoneX forecasts a 64,000-tonne deficit in the 2026/27 market. Against this, ICE warehouse inventories sit at a 2.5-year high of 3.89 million bags, and planned S&P GSCI rebalancing in early 2027 could reduce cocoa's index weighting."
+      "title": "November jobs report December 4, FOMC December 9–10 — data-heavy week ahead for rate expectations",
+      "text": "The week ahead brings two critical data points for monetary policy. The November jobs report lands December 4, with markets watching for signs of labour market cooling that could temper the Fed's hiking path. The December 9–10 FOMC meeting follows immediately, with a 25bp hike priced at approximately 98% probability (CME FedWatch). The Fed is in its blackout period (November 28 – December 10), so no official guidance will be forthcoming before the meeting. October PCE came in at 3.8% with core at 3.3%, slightly above expectations. November CPI is due December 10, the same day as the FOMC decision. The rate path beyond December remains uncertain — the terminal rate question is the key unknown for 2027 commodity demand."
     }
   ],
   "desk": [
     {
       "id": "gold",
       "name": "Gold",
-      "v": "$3,637",
+      "v": "$3,674",
       "u": "/oz",
-      "day": 2.0,
-      "m": "COMEX Dec settle $3,639.60 · second consecutive advance after 12-session slide · dollar eased · short covering · largest weekly gain since Nov 6 · Dec hike ~98% · OPEC+ Sun",
+      "day": 1.0,
+      "m": "Third consecutive advance from 15-month low · dollar softened · short covering continues · silver +2.2% · Dec hike ~98% · OPEC+ holds Q1 targets · Nov -6.9%",
       "tag": "Firm",
-      "sum": "Gold rose 2.0% to approximately $3,637 per ounce on Friday, its second consecutive advance after a twelve-session losing streak that had pushed spot to a 15-month low on Wednesday. The COMEX December settlement was $3,639.60. The dollar eased during the shortened post-Thanksgiving session, and broad-based short covering lifted the entire precious metals complex. Gold posted its largest weekly gain since the week ending November 6. Rate-hike expectations for the December FOMC remain at approximately 98%. OPEC+ meets Sunday. Key support at $3,600; resistance at $3,700.",
-      "src": "Kitco · Reuters · Trading Economics",
+      "sum": "Gold rose 1.0% to approximately $3,674 per ounce on Monday, its third consecutive advance from the 15-month low hit on November 25. The dollar softened modestly, providing continued support for the precious metals complex. Short covering remains the primary driver as November's sell-off appears increasingly overdone on a technical basis. Rate-hike expectations for the December 9–10 FOMC remain at approximately 98% for a 25bp increase. Gold is still down approximately 6.9% in November. OPEC+ held Q1 2027 targets unchanged on Sunday. Key support at $3,637; resistance at $3,700.",
+      "src": "Trading Economics · Kitco · Reuters",
       "srcUrl": "https://www.gotcommodities.com/gold"
     },
     {
       "id": "silver",
       "name": "Silver",
-      "v": "$43.17",
+      "v": "$44.10",
       "u": "/oz",
-      "day": 4.0,
-      "m": "COMEX Dec settle $43.167 · largest daily gain in 3 weeks · gold-silver ratio narrowed to ~84 · short covering · largest weekly gain since Nov 6",
+      "day": 2.2,
+      "m": "Extended Fri's 4% surge · gold-silver ratio ~83 · short covering · still down ~13% in Nov · largest 2-day gain since early Nov",
       "tag": "Strong",
-      "sum": "Silver surged 4.0% to $43.17 per ounce on Friday — its largest daily gain in three weeks — as broad-based short covering and a weaker dollar lifted the entire precious metals complex. The COMEX December settlement was $43.167. The gold-silver ratio narrowed from approximately 86 to 84, reflecting silver's outperformance. Silver posted its largest weekly gain since the week ending November 6, alongside gold. The industrial metal component of silver demand amplified the move as copper and LME base metals also rallied sharply. Key support at $42; resistance at $45.",
-      "src": "Kitco · Trading Economics · Reuters",
+      "sum": "Silver climbed 2.2% to $44.10 per ounce on Monday, extending Friday's 4.0% surge for a combined two-day gain of approximately 6.3% — its largest two-day advance since early November. The gold-silver ratio held near 83, reflecting silver's continued outperformance of gold. The industrial metal component of silver demand amplified the move as the precious metals complex continued to recover from heavily oversold conditions. Silver is still down approximately 13% in November. Key support at $43; resistance at $45.",
+      "src": "Trading Economics · Kitco · Reuters",
       "srcUrl": "https://www.gotcommodities.com/silver"
     },
     {
       "id": "oil",
       "name": "Oil",
-      "v": "$95",
-      "u": "Brent /bbl",
-      "day": -1.2,
-      "m": "Jan settle $95.44 (-1.2%) · eased from Thu Houthi spike · first weekly gain of Nov (+3.1%) · Jan expires Mon Nov 30 · Feb ~$91.90 · WTI $83.08 · Goldman: $105 Dec, $140 risk · OPEC+ Sun Nov 29 · Iraq pushing higher ceiling",
-      "tag": "Volatile",
-      "sum": "Brent crude's January contract settled at $95.44 per barrel on Friday — down 1.2% from Thursday's Houthi-driven $96.57 close but still up 3.1% on the week, its first weekly gain of November after a three-week losing streak. WTI settled at $83.08. The January contract expires Monday November 30, and the February rollover at approximately $91.90 carries a $3.50 backwardation reflecting near-term supply anxiety. OPEC+ meets Sunday with Reuters sources indicating Q1 2027 targets will hold, though Iraq is pushing for a higher ceiling. Iran's Hormuz campaign continues. Goldman Sachs's December forecast of $105 and $140 risk scenario remain operative.",
-      "src": "Reuters · Trading Economics · ICE",
+      "v": "$91",
+      "u": "Brent Feb /bbl",
+      "day": 1.0,
+      "m": "Jan expired Mon at $95.44 · Feb now front-month ~$91 · rollover not a sell-off · OPEC+ holds Q1 targets · Iraq blocks 2027 quotas · WTI $83.36 · Goldman: $105 Dec, $140 risk · Hormuz Day 273",
+      "tag": "Mixed",
+      "sum": "Brent crude's January contract expired on Monday, with the front month rolling to February at approximately $91 per barrel — up roughly 1.0% from Friday's February settlement. The headline drop from $95 (January) to $91 (February) reflects the contract rollover and backwardation, not a sell-off. OPEC+ kept Q1 2027 output targets unchanged on Sunday as expected, but failed to agree on 2027 quotas after Iraq blocked the capacity assessment. WTI traded near $83.36, up 0.3%. The Strait of Hormuz crisis continues on Day 273. Goldman Sachs's December forecast of $105 and $140 risk scenario remain operative.",
+      "src": "Trading Economics · Reuters · ICE",
       "srcUrl": "https://www.gotcommodities.com/oil"
     },
     {
       "id": "copper",
       "name": "Copper",
-      "v": "$5.60",
+      "v": "$5.50",
       "u": "/lb",
-      "day": 4.1,
-      "m": "LME ~$12,345/t · sharp rebound from Wed 11-month low · COMEX March rose as much as 6.3% intraday · short covering · still down ~12% in Nov",
-      "tag": "Firm",
-      "sum": "Copper jumped 4.1% to $5.60 per pound (approximately $12,345 per tonne LME) on Friday, extending Thursday's recovery from Wednesday's 11-month low. COMEX March copper rose as much as 6.3% to $5.76 intraday before settling closer to $5.60. The rally was driven by broad-based short covering and improved risk appetite as the dollar eased. Physical conditions remain tight, with record Yangshan premiums. Copper is still down approximately 12% in November. The recovery's durability will be tested next week. Key support at $5.38/lb ($11,860/t); resistance at $5.76/lb ($12,700/t).",
-      "src": "LME · Fastmarkets · Reuters",
+      "day": -1.8,
+      "m": "LME ~$12,125/t · gave back part of Fri's 4.1% bounce · SHFE lower despite positive China PMI · still down ~16% in Nov · short covering fading",
+      "tag": "Mixed",
+      "sum": "Copper pulled back 1.8% to $5.50 per pound (approximately $12,125 per tonne LME) on Monday, giving back part of Friday's sharp 4.1% bounce. SHFE base metals traded broadly lower despite positive Chinese November PMI data, suggesting the recovery from last week's oversold conditions is losing momentum. Physical conditions remain tight, with record Yangshan premiums. Copper is still down approximately 16% in November. The rebound's durability continues to be tested. Key support at $5.38/lb ($11,860/t); resistance at $5.60/lb ($12,345/t).",
+      "src": "Trading Economics · LME · Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/copper"
     },
     {
       "id": "coal",
       "name": "Coal",
-      "v": "$150",
+      "v": "$152",
       "u": "/t Newcastle",
       "day": null,
-      "m": "Edged up from $145 · energy complex rally supportive · Brent $95 · LNG supply crisis intact · up ~40% YTD · OPEC+ Sun",
+      "m": "Edged up from $150 · energy complex supportive · Brent rolls to $91 Feb · LNG supply crisis intact · up ~42% YTD · OPEC+ holds",
       "tag": "Firm",
-      "sum": "Newcastle coal edged up to approximately $150 per tonne, supported by the broader energy complex rally. Brent crude's sustained elevation near $95 is supportive for coal-to-gas substitution economics. Coal is up approximately 40% year to date, driven almost entirely by the Hormuz gas shock and QatarEnergy's force majeure. The near-term outlook remains constructive given tight LNG supply, though the broader macro headwinds that have weighed on industrial commodities continue to cap sustained upside. OPEC+ meets Sunday.",
+      "sum": "Newcastle coal edged up to approximately $152 per tonne, supported by the broader energy complex. Brent's rollover to the February contract at $91 and OPEC+ holding output steady maintain the supportive pricing environment. Coal is up approximately 42% year to date, driven almost entirely by the Hormuz gas shock and QatarEnergy's force majeure. The near-term outlook remains constructive given tight LNG supply, though the broader macro headwinds continue to cap sustained upside. OPEC+ held Q1 2027 targets on Sunday.",
       "src": "Trading Economics · ICE · IEA",
       "srcUrl": "https://www.gotcommodities.com/coal"
     },
     {
       "id": "platinum",
       "name": "Platinum",
-      "v": "$1,325",
+      "v": "$1,328",
       "u": "/oz",
-      "day": 2.6,
-      "m": "Spot ~$1,325 · second advance after Wed 15-month low · short covering · South African supply still constrained · dollar eased",
-      "tag": "Firm",
-      "sum": "Platinum rose 2.6% to approximately $1,325 per ounce on Friday, its second consecutive advance from Wednesday's 15-month low. The recovery was driven by broad-based precious metals short covering and a weaker dollar in the shortened session. South African mine supply remains constrained, and hydrogen electrolysis demand provides structural long-term support. Platinum posted gains alongside the broader metals complex. Key support at $1,290; resistance at $1,350.",
+      "day": 0.2,
+      "m": "Spot ~$1,328 · third advance from 15-month low · short covering fading · South African supply still constrained · down ~8.7% in Nov",
+      "tag": "Steady",
+      "sum": "Platinum edged up 0.2% to approximately $1,328 per ounce on Monday, its third consecutive advance from the 15-month low hit last week. The move was more muted than gold and silver, suggesting short-covering momentum is fading for platinum. South African mine supply remains constrained, and hydrogen electrolysis demand provides structural long-term support. Platinum is still down approximately 8.7% in November. Key support at $1,290; resistance at $1,350.",
       "src": "Trading Economics · Reuters · WPIC",
       "srcUrl": "https://www.gotcommodities.com/platinum"
     },
     {
       "id": "palladium",
       "name": "Palladium",
-      "v": "$874",
+      "v": "$879",
       "u": "/oz",
-      "day": null,
-      "m": "Flat at $874 · failed to participate in broader metals rally · still below $900 · EV transition headwind persists · thin trade",
-      "tag": "Soft",
-      "sum": "Palladium was essentially flat at approximately $874 per ounce on Friday, failing to participate meaningfully in the broad precious metals rally that lifted gold, silver and platinum. Palladium remains below $900, reflecting the structural headwind from the EV transition — fewer catalytic converters needed in battery-electric vehicles. Down approximately 38% year on year. The divergence from other precious metals underscores palladium's unique demand vulnerability. Key support at $843; resistance at $900.",
+      "day": 0.6,
+      "m": "Modest recovery from 16-month low · still below $900 · EV transition headwind persists · down ~13% in Nov · gold outperforming",
+      "tag": "Mixed",
+      "sum": "Palladium edged up 0.6% to approximately $879 per ounce on Monday, modestly recovering from recent 16-month lows but still below $900. The recovery lags gold, silver and platinum, underscoring palladium's structural demand headwind from the EV transition — fewer catalytic converters needed in battery-electric vehicles. Palladium is down approximately 13% in November and roughly 39% year on year. Key support at $843; resistance at $900.",
       "src": "Trading Economics · Reuters",
       "srcUrl": "https://www.gotcommodities.com/palladium"
     },
@@ -120,59 +120,59 @@
       "id": "hormuz",
       "name": "Hormuz Terminal",
       "v": "Closed",
-      "u": "IMF: 1 transit Nov 22",
+      "u": "Day 273 · IMF: 1 transit Nov 22",
       "day": null,
-      "m": "Houthi Jazan refinery strike Thu · Houthi claimed Ras Tanura attack Wed · 266 vessels blacklisted · IRGC mine campaign ongoing · Brent $95 · 3 US carriers · OPEC+ Sun Nov 29",
+      "m": "Day 273 · tanker fire incidents over weekend · IRGC mine campaign ongoing · 266 vessels blacklisted · 3 US carriers in Gulf · Brent Feb $91 · OPEC+ holds Q1 targets",
       "tag": "Critical",
-      "sum": "The Strait of Hormuz crisis continued Friday with the aftermath of Thursday's Houthi drone strike on Saudi Arabia's Jazan refinery — which killed a worker and temporarily halted some operations — and Wednesday's claimed Houthi attack on the Ras Tanura terminal. Iran's vessel blacklist stands at 266, aiming to deny salvage services to attacked ships. IMF PortWatch recorded just 1 transit on November 22, compared to a pre-crisis baseline of 85 per day. Brent eased to $95.44 from Thursday's spike but remains elevated. Three US carrier strike groups remain in the Gulf. OPEC+ meets Sunday.",
+      "sum": "The Strait of Hormuz crisis continues on Day 273 with additional tanker fire incidents reported over the weekend as Iran's IRGC mine campaign persists. IMF PortWatch recorded just 1 transit on November 22, compared to a pre-crisis baseline of 85 per day. Iran's vessel blacklist stands at 266. Three US carrier strike groups remain in the Gulf. OPEC+ held Q1 2027 targets unchanged on Sunday, with the Hormuz supply disruption reducing the group's incentive to add barrels. Brent's February front-month trades near $91.",
       "src": "straits.live · Insurance Journal · gCaptain · UKMTO · JMIC · Reuters",
       "srcUrl": "https://www.gotcommodities.com/hormuzterminal"
     },
     {
       "id": "corn",
       "name": "Corn",
-      "v": "447¢",
+      "v": "448¢",
       "u": "/bu",
-      "day": -2.0,
-      "m": "Dec settle 446.75¢ · shortened post-Thanksgiving session · profit-taking after Wed's 1.3% gain · export demand intact · OPEC+ Sun",
+      "day": 0.2,
+      "m": "Return to full trading after Thanksgiving · rebounding from 4-month low near 430¢ · ethanol production 1.129M bpd · export shipments -22% YoY · harvest ~95% complete",
       "tag": "Mixed",
-      "sum": "December corn settled at approximately 447 cents per bushel on Friday in a shortened post-Thanksgiving session, down 2.0% from Wednesday's close of 456 cents. The decline reflected profit-taking after Wednesday's 1.3% advance and the broader rotation out of grains into soybeans. Export demand fundamentals remain intact. Black Sea maritime disruption continues to support US export competitiveness. Markets return to normal hours Monday. Key support at 440 cents; resistance at 456 cents.",
-      "src": "CME · Pro Farmer · Trading Economics",
+      "sum": "December corn hovered near 448 cents per bushel on Monday as full trading resumed after the Thanksgiving holiday. Corn has rebounded from a four-month low near 430 cents hit on November 24, supported by strong ethanol production at 1.129 million barrels per day. However, cumulative 2026/27 export shipments remain 22% below year-ago levels, capping upside. US harvest is estimated at approximately 95% complete. The USDA cut US corn yield to 179.6 bu/acre from 181.2 in November. Key support at 440 cents; resistance at 456 cents.",
+      "src": "Trading Economics · CME · Pro Farmer",
       "srcUrl": "https://www.gotcommodities.com/corn"
     },
     {
       "id": "wheat",
       "name": "Wheat",
-      "v": "567¢",
+      "v": "566¢",
       "u": "/bu",
-      "day": -2.9,
-      "m": "Dec settle 566.5¢ · largest decline in a week · fund selling resumed · SovEcon: Russia exports 36Mt · shortened session",
+      "day": -0.2,
+      "m": "Essentially flat at 566¢ · near August lows · fund selling pressure · SovEcon: Russia exports 36Mt · full trading resumes",
       "tag": "Soft",
-      "sum": "December SRW wheat settled at approximately 567 cents per bushel on Friday, down 2.9% from Wednesday's 584 cents in a shortened post-Thanksgiving session. Fund selling resumed after Wednesday's modest recovery. SovEcon's Russian wheat export estimate of 36 million tonnes — below the USDA forecast — continues to provide some structural support, but short-term technicals have turned bearish. The dollar eased slightly, a modest positive for export competitiveness. Key support at 560 cents; resistance at 584 cents.",
-      "src": "CME · Pro Farmer · Trading Economics",
+      "sum": "December SRW wheat eased 0.2% to 566 cents per bushel on Monday as full trading resumed. Wheat remains near August lows as fund selling pressure continues and ample global supply weighs on the market. SovEcon's Russian wheat export estimate of 36 million tonnes — below the USDA forecast — continues to provide some structural support. The dollar softened slightly, a modest positive for US export competitiveness. Key support at 560 cents; resistance at 584 cents.",
+      "src": "Trading Economics · CME · Pro Farmer",
       "srcUrl": "https://www.gotcommodities.com/wheat"
     },
     {
       "id": "soybean",
       "name": "Soybean",
-      "v": "1,266¢",
+      "v": "1,269¢",
       "u": "/bu",
-      "day": 2.4,
-      "m": "Jan settle 1,266.25¢ · demand bulls lifted prices in shortened session · export commitments up ~80% YoY · meal support intact · soybean fund rose 2.08% for 5th straight day",
+      "day": 0.2,
+      "m": "Jan settle ~1,269¢ · full trading resumes · export commitments still up ~80% YoY · meal support intact · modest continuation of Fri's advance",
       "tag": "Firm",
-      "sum": "January soybeans rallied 2.4% to 1,266 cents per bushel on Friday, the standout performer in the grain complex during the shortened post-Thanksgiving session. The Teucrium Soybean Fund rose 2.08% for a fifth consecutive day. Strong export demand — US soybean export commitments remain up approximately 80% year on year — and soybean meal strength continue to provide structural support. The dollar's slight pullback was a modest tailwind for US export competitiveness. Key support at 1,236 cents; resistance at 1,280 cents.",
-      "src": "CME · Pro Farmer · Trading Economics",
+      "sum": "January soybeans edged up 0.2% to 1,269 cents per bushel on Monday, continuing Friday's modest advance as full trading resumed. Export demand fundamentals remain intact — US soybean export commitments are up approximately 80% year on year — and soybean meal strength provides ongoing structural support. The dollar's continued softness is a modest tailwind for US export competitiveness. Key support at 1,236 cents; resistance at 1,280 cents.",
+      "src": "Trading Economics · CME · Pro Farmer",
       "srcUrl": "https://www.gotcommodities.com/soybean"
     },
     {
       "id": "crypto",
       "name": "Cryptocurrencies",
-      "v": "$61,500",
+      "v": "$60,400",
       "u": "BTC",
-      "day": 1.8,
-      "m": "ETH $1,733 +2.0% · $7B Deribit options expired · $5.39B record Nov ETF outflows · Hayes warns weekend dump · Fear & Greed 12 · down ~20% MTD",
-      "tag": "Mixed",
-      "sum": "Bitcoin closed Friday at approximately $61,500, up 1.8%, after a volatile session that included a morning flash crash to $58,975 before recovering above $61,000. Ethereum rose 2.0% to $1,733. The $7 billion Deribit options expiry settled more than $10,000 below max pain. November spot-ETF outflows have reached a record $5.39 billion, with BlackRock's IBIT carrying 85% of redemptions. Arthur Hayes warned of a weekend 'crypto dump' tied to post-expiry repositioning. The Fear and Greed Index sits at 12 — deep extreme fear. BTC is down approximately 20% month to date. Key resistance at $64,441; support at $58,000.",
+      "day": -1.8,
+      "m": "ETH $1,667 -3.8% · worst Nov since Jun 2022 (-23%) · record Nov ETF outflows $5.78B · IBIT 84% · Fear & Greed 11 · MSCI removes Strategy at close · 4 Ripple escrow contracts mature Dec 1",
+      "tag": "Weak",
+      "sum": "Bitcoin slid 1.8% to approximately $60,400, heading for its worst November since June 2022 — down more than 23% month to date from a November 1 open of $77,521. Ethereum fell 3.8% to $1,667. November spot-ETF outflows have reached a record $5.78 billion, with BlackRock's IBIT carrying 84% of redemptions — eight consecutive outflow sessions. The Fear and Greed Index dropped to 11, deep in extreme fear. The MSCI removes Strategy from its Global Standard indexes at Monday's close, forcing approximately 13 million shares of index-fund selling. Four Ripple escrow contracts holding 1 billion XRP mature December 1. Key resistance for BTC at $64,441; support at $58,000.",
       "src": "CoinDesk · CoinGecko · Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/cryptocurrencies"
     },
@@ -182,9 +182,9 @@
       "v": "$28",
       "u": "/MMBtu JKM",
       "day": null,
-      "m": "JKM steady near $28 · TTF ~$28.5 · HH Jan settled $3.49 (-4.5%) on milder weather outlook · Brent eased to $95 · QatarEnergy FM continues · OPEC+ Sun",
+      "m": "JKM steady near $28 · Dec JKM futures hit record volume per Platts · TTF ~€85/MWh (+2.7%) · HH Jan $3.43 (-2.3%) · Brent rolls to Feb $91 · QatarEnergy FM continues · OPEC+ holds",
       "tag": "Firm",
-      "sum": "The Asian LNG spot JKM holds near $28 per MMBtu. Henry Hub's January contract settled at $3.49 per MMBtu, down 4.5% on a milder US weather outlook. TTF remains near $28.50. The Houthi attack on Saudi Arabia's Jazan refinery continues to underscore energy supply route vulnerability. QatarEnergy's force majeure extends through at least end-December 2026. Brent's pullback to $95 from Thursday's spike provides marginal relief for oil-linked LNG contract pricing. OPEC+ meets Sunday.",
+      "sum": "The Asian LNG spot JKM holds near $28 per MMBtu, with December JKM futures traded volumes reaching record highs per S&P Global Platts. Henry Hub's January contract fell to $3.43 per MMBtu, down 2.3% on a milder US weather outlook. European TTF gas rose to approximately €85 per MWh (+2.7%). QatarEnergy's force majeure extends through at least end-December 2026. OPEC+ held Q1 2027 targets on Sunday. The Hormuz crisis continues on Day 273, maintaining the structural LNG supply disruption.",
       "src": "S&P Global Platts · Global LNG Hub · Trading Economics",
       "srcUrl": "https://tradingeconomics.com/commodity/lng"
     },
@@ -194,9 +194,9 @@
       "v": "$1,200",
       "u": "/t CFR SE Asia",
       "day": null,
-      "m": "FOB Kuwait ~$765 · Hormuz mine campaign ongoing · 266 vessels blacklisted · Houthi Jazan strike · Brent $95 · OPEC+ Sun",
+      "m": "FOB Kuwait ~$765 · Hormuz Day 273 · mine campaign ongoing · tanker fire incidents over weekend · 266 vessels blacklisted · Brent $91 · OPEC+ holds",
       "tag": "Critical",
-      "sum": "Sulfur remains elevated at approximately $1,200 per tonne CFR Southeast Asia. The ongoing Hormuz mine campaign and Thursday's Houthi strike on Saudi Arabia's Jazan refinery maintain supply-side risk for Middle Eastern sulfur logistics. FOB Kuwait holds near $765 (KPC). Iran's vessel blacklist at 266 ships continues to constrain salvage and transit operations in the Gulf. Brent crude's easing to $95 from Thursday's $96.57 is marginal. OPEC+ meets Sunday.",
+      "sum": "Sulfur remains elevated at approximately $1,200 per tonne CFR Southeast Asia. The Strait of Hormuz crisis on Day 273, with additional tanker fire incidents over the weekend, maintains supply-side risk for Middle Eastern sulfur logistics. FOB Kuwait holds near $765 (KPC). Iran's vessel blacklist at 266 ships continues to constrain transit operations in the Gulf. OPEC+ held Q1 2027 targets on Sunday. Brent's rollover to the February contract at $91 is marginal for supply normalisation expectations.",
       "src": "SMM · Argus Media",
       "srcUrl": "https://www.argusmedia.com/en/news/sulphur"
     },
@@ -206,9 +206,9 @@
       "v": "$358",
       "u": "/t MOP CFR Brazil",
       "day": null,
-      "m": "BPC India $383 CFR · China benchmark ~$348 · grains mixed Fri · soy +2.4% supportive · Brent $95 · OPEC+ Sun",
+      "m": "BPC India $383 CFR · China benchmark ~$348 · grains flat Mon · soy +0.2% · wheat flat · OPEC+ holds",
       "tag": "Steady",
-      "sum": "Muriate of potash (MOP) CFR Brazil holds at approximately $358 per tonne. BPC's India contract remains approximately $25 above China's 2026 benchmark at $383 per tonne CFR. Friday's shortened US grain session saw mixed results — soybeans +2.4% supportive for fertiliser demand signals, though corn -2.0% and wheat -2.9% provide partial offset. Belarus and Russia still account for about 40% of global supply despite Western sanctions. Brent eased to $95.",
+      "sum": "Muriate of potash (MOP) CFR Brazil holds at approximately $358 per tonne. BPC's India contract remains approximately $25 above China's 2026 benchmark at $383 per tonne CFR. Monday's return to full grain trading saw modest moves — soybeans +0.2% and wheat flat — providing limited new direction for fertiliser demand signals. Belarus and Russia still account for about 40% of global supply despite Western sanctions. OPEC+ held Q1 2027 targets on Sunday.",
       "src": "World Bank · Argus Media",
       "srcUrl": "https://www.worldbank.org/en/research/commodity-markets"
     },
@@ -218,10 +218,10 @@
       "v": "¥92,000",
       "u": "/t #1 ingot China",
       "day": null,
-      "m": "China suspension extended to Jan 27, 2027 · original Nov 27 deadline now passed without disruption · Rotterdam $18,300–19,000/t · prices stabilised · underlying controls remain",
+      "m": "China extension to Jan 27, 2027 confirmed · Nov 27 deadline passed without disruption · Rotterdam $18,300–19,000/t · volumes to US remain small · licensing regime intact",
       "tag": "Firm",
-      "sum": "Chinese antimony (#1 ingot) holds near ¥92,000 per tonne. The original November 27 export-control deadline has now passed without disruption following China's two-month extension to January 27, 2027. Overseas antimony sits at approximately $18,300–19,000 per tonne in Rotterdam. Benchmark Mineral Intelligence notes that volumes reaching US buyers have been small since the suspension, and the two-month extension is unlikely to change that materially. The underlying licensing regimes remain in force. China produces close to half of global mined antimony.",
-      "src": "SMM · Fastmarkets · Rallies",
+      "sum": "Chinese antimony (#1 ingot) holds near ¥92,000 per tonne. China's export-control extension to January 27, 2027 has been formally confirmed, three days after the original November 27 deadline passed without disruption. Overseas antimony sits at approximately $18,300–19,000 per tonne in Rotterdam. Benchmark Mineral Intelligence notes that volumes reaching US buyers have been small since the suspension, and the two-month extension is unlikely to change that materially. The underlying licensing regime remains in force. China produces close to half of global mined antimony.",
+      "src": "SMM · Fastmarkets · Benchmark Minerals",
       "srcUrl": "https://www.gotcommodities.com/terminals/antimony"
     },
     {
@@ -230,9 +230,9 @@
       "v": "Ga $2,100/kg",
       "u": "ex-China",
       "day": null,
-      "m": "European delivered Ga fell 9% to $3,150/kg per Benchmark · China domestic Ga ~$460/kg · Ge $15,500/kg · Nov 27 deadline passed · extension to Jan 27, 2027 · volumes to US remain small",
+      "m": "European delivered Ga fell 9% to $3,150/kg per Benchmark · China domestic Ga ~$460/kg · Ge $15,500/kg held · extension to Jan 27, 2027 confirmed · volumes to US remain small · non-China supply rising",
       "tag": "Restricted",
-      "sum": "Gallium holds near $2,100 per kilogram outside China on a wholesale basis. European delivered gallium (per Benchmark Mineral Intelligence) fell 9% to $3,150 per kilogram from $3,450 two weeks earlier, as the export-control extension to January 27, 2027 reduces near-term supply anxiety. Germanium holds at $15,500 per kilogram. The original November 27 deadline has now passed without disruption. Benchmark notes that volumes reaching US buyers remain small. China produces approximately 99% of global primary low-purity gallium. Non-China primary supply is expected to rise from 10 tonnes in 2026 to over 200 tonnes by 2030.",
+      "sum": "Gallium holds near $2,100 per kilogram outside China on a wholesale basis. European delivered gallium fell 9% to $3,150 per kilogram from $3,450 two weeks earlier per Benchmark Mineral Intelligence, as the confirmed export-control extension to January 27, 2027 reduces near-term supply anxiety. Germanium holds at $15,500 per kilogram. Volumes reaching US buyers remain small. China produces approximately 99% of global primary low-purity gallium. Benchmark expects non-China primary supply to rise from 10 tonnes in 2026 to over 200 tonnes by 2030.",
       "src": "Fastmarkets · Benchmark Minerals · MetalsCost",
       "srcUrl": "https://www.gotcommodities.com/terminals/gallium"
     },
@@ -242,33 +242,33 @@
       "v": "$5.30",
       "u": "/lb V₂O₅",
       "day": null,
-      "m": "Steady at $5.30 · upstream tightness · VRFB adoption timeline uncertain · China-Russia-SA control 90%+ · export-control deadline passed without disruption",
+      "m": "Steady at $5.30 · upstream tightness · VRFB adoption timeline uncertain · China-Russia-SA control 90%+ · export-control extension confirmed",
       "tag": "Steady",
-      "sum": "Vanadium pentoxide (V₂O₅) holds at approximately $5.30 per pound in Europe, supported by persistent upstream tightness. The gallium, germanium and antimony export-control deadline of November 27 has now passed without disruption following China's two-month extension to January 27, 2027. The long-term bull case rests on vanadium redox flow batteries (VRFBs) for grid-scale energy storage, but adoption timing remains uncertain. China, Russia and South Africa control over 90% of supply.",
+      "sum": "Vanadium pentoxide (V₂O₅) holds at approximately $5.30 per pound in Europe, supported by persistent upstream tightness. China's export-control extension for gallium, germanium and antimony to January 27, 2027 has been confirmed, though vanadium is not directly covered. The long-term bull case rests on vanadium redox flow batteries (VRFBs) for grid-scale energy storage, but adoption timing remains uncertain. China, Russia and South Africa control over 90% of supply.",
       "src": "Fastmarkets · SP Angel",
       "srcUrl": "https://www.gotcommodities.com/terminals/vanadium"
     },
     {
       "id": "cocoa",
       "name": "Cocoa",
-      "v": "$5,100",
+      "v": "$5,000",
       "u": "/t ICE",
-      "day": 4.1,
-      "m": "Three-week high · Ivory Coast 2026/27 arrivals -47% YoY · Ecuador rainfall damage · black pod spreading · ICE stocks 3.89M bags 2.5-year high · StoneX: 64k t deficit",
-      "tag": "Firm",
-      "sum": "ICE cocoa climbed to a three-week high near $5,100 per tonne on Friday, driven by tightening supply fundamentals. Ivory Coast farmers delivered just 53,748 tonnes to ports in the week ended November 22, compared with 102,112 tonnes a year earlier — bringing 2026/27 cumulative arrivals to 330,843 tonnes, down 47% year on year. Ecuador rainfall damage and spreading black pod disease in West Africa further weigh on supply. StoneX forecasts a 64,000-tonne deficit in the 2026/27 season. ICE warehouse inventories at a 2.5-year high of 3.89 million bags provide a partial offset.",
-      "src": "Trading Economics · ICE · Reuters",
+      "day": -2.0,
+      "m": "Retreated from Fri's 3-week high $5,100 · ICE stocks 3.89M bags 2.5-year high · S&P GSCI to cut 2027 cocoa weighting by >50% · Ivory Coast arrivals -46% YoY · StoneX: 64k t deficit · El Niño concerns",
+      "tag": "Soft",
+      "sum": "ICE cocoa eased approximately 2% toward $5,000 per tonne on Monday, retreating from Friday's three-week high near $5,100 as near-term headwinds outweighed supply concerns. ICE warehouse inventories at a 2.5-year high of 3.89 million bags and S&P GSCI's planned reduction of cocoa's index weighting by more than half for 2027 have weighed on futures. The supply picture remains tight: Ivory Coast 2026/27 port arrivals through November 15 are down 46% year on year. StoneX forecasts a 64,000-tonne deficit. The US Climate Prediction Center warns the emerging El Niño could be one of the strongest in 75 years, typically reducing West African yields.",
+      "src": "Trading Economics · ICE · Reuters · Nasdaq",
       "srcUrl": "https://www.gotcommodities.com/terminals/cocoa"
     },
     {
       "id": "cobalt",
       "name": "Cobalt",
-      "v": "$33,000",
+      "v": "$33,500",
       "u": "/t",
       "day": null,
-      "m": "Slight upward trend per SMM · price centre edging higher · Rotterdam $16–17/lb · DRC logistics disruption ongoing · NMC-to-LFP shift structural headwind",
+      "m": "Slight upward trend per SMM · LME cobalt contract volatile · Rotterdam $16–17/lb · NMC-to-LFP shift structural headwind · LME metals rally Fri provided sentiment lift",
       "tag": "Soft",
-      "sum": "Cobalt is estimated near $33,000 per tonne, with the domestic spot market showing a slight upward trend per SMM's weekly review — the price centre is edging higher though the fluctuation range remains limited. Rotterdam standard-grade cobalt metal sits at $16–17 per pound. The NMC-to-LFP battery chemistry shift continues to weigh on the structural demand outlook. The LME base metals rally on Friday has provided some positive sentiment spillover. The market remains in structural surplus.",
+      "sum": "Cobalt is estimated near $33,500 per tonne, with the domestic spot market showing a continued slight upward trend per SMM. The LME cobalt contract has been volatile, trading at a premium to physical. Rotterdam standard-grade cobalt metal sits at $16–17 per pound. The NMC-to-LFP battery chemistry shift continues to weigh on the structural demand outlook, though the broader LME metals rally on Friday provided some positive sentiment. The market remains in structural surplus.",
       "src": "Argus Media · Fastmarkets · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/cobalt"
     },
@@ -278,9 +278,9 @@
       "v": "~¥84,350",
       "u": "/t Li₂CO₃ China",
       "day": null,
-      "m": "Crashed 7.8% in a week · now below cash cost of ¥84,601 from purchased spodumene · spodumene Brazil CIF $1,105/t (-8.3%) · Aus brands $1,060/t (-10.5%) · down 28.8% YTD · curtailments expected",
+      "m": "Unchanged at ¥84,350 · still below cash cost of ¥84,601 from purchased spodumene · spodumene Brazil CIF $1,105/t · Aus brands $1,060/t · down ~29% YTD · curtailments expected",
       "tag": "Weak",
-      "sum": "Chinese battery-grade lithium carbonate crashed to ¥84,350 per tonne — down 7.8% in a week and now below the cash cost of production from purchased spodumene at ¥84,601. Spodumene concentrate prices are falling in tandem: Brazilian CIF China dropped 8.3% to $1,105 per tonne while SMM's Australian brand index plunged 10.5% to $1,060. Lithium carbonate is down 28.8% year to date. Australian mine output continues ramping and additional capacity outside China is coming online in Q4 2026. The breach below cash costs raises the prospect of near-term production curtailments.",
+      "sum": "Chinese battery-grade lithium carbonate remains at ¥84,350 per tonne — still below the cash cost of production from purchased spodumene at ¥84,601. Spodumene concentrate prices continue to fall: Brazilian CIF China at $1,105 per tonne, Australian brands at $1,060. Lithium carbonate is down approximately 29% year to date. The breach below cash costs continues to raise the prospect of near-term production curtailments, particularly among higher-cost Australian operations. Goldman Sachs projects a 444,000-tonne global surplus by 2028.",
       "src": "Trading Economics · SMM · Mysteel",
       "srcUrl": "https://www.gotcommodities.com/terminals/lithium"
     },
@@ -290,22 +290,22 @@
       "v": "$2,550",
       "u": "/t approx RSS3",
       "day": null,
-      "m": "$2.55/kg · SE Asia supply tight · fungal blight ongoing · Brent $95 raises synthetic rubber costs · auto demand solid",
+      "m": "$2.55/kg · SE Asia supply tight · fungal blight ongoing · Brent $91 · OPEC+ holds · auto demand solid",
       "tag": "Mixed",
-      "sum": "Natural rubber (RSS3) trades near $2,550 per tonne ($2.55/kg), range-bound. Southeast Asian supply remains tight, with Thailand, Indonesia and Malaysia producing 70% of global latex and still affected by Pestalotiopsis fungal leaf blight. Brent crude's easing to $95 from $97 provides marginal relief for synthetic rubber production costs but the gap still tilts toward natural rubber. Auto-sector demand remains solid. OPEC+ meets Sunday to decide output policy.",
+      "sum": "Natural rubber (RSS3) trades near $2,550 per tonne ($2.55/kg), range-bound. Southeast Asian supply remains tight, with Thailand, Indonesia and Malaysia producing 70% of global latex and still affected by Pestalotiopsis fungal leaf blight. Brent's rollover to the February contract at $91 and OPEC+ holding output steady provide some relief for synthetic rubber production costs. Auto-sector demand remains solid.",
       "src": "Trading Economics · SunSirs",
       "srcUrl": "https://www.gotcommodities.com/terminals/rubber"
     },
     {
       "id": "uranium",
       "name": "Uranium",
-      "v": "$91",
+      "v": "$90",
       "u": "/lb U₃O₈ spot",
       "day": null,
-      "m": "Spot $90.02 on Nov 20 per UraniumThisWeek · Cameco spot indicator $91.55 Oct 30 · term price approaching $99–100/lb record · 78 reactors under construction · KHNP 15.6M lb tender bids due Dec 28 · miners sliding despite price",
-      "tag": "Surging",
-      "sum": "Uranium spot holds near $91 per pound U₃O₈, with UraniumThisWeek reporting $90.02 on November 20 and Cameco's month-end indicator at $91.55. Long-term contract prices are approaching $99–100 per pound — near a nominal record (TradeTech's LT indicator hit $99 on October 31). KHNP has launched a major tender for approximately 15.6 million pounds over 2028–2037, with bids due December 28. The IAEA counts 78 reactors under construction worldwide. Despite spot holding above $90, uranium miners (URNM ETF) have continued sliding. Cameco cut 2026 production guidance to 19.5–20.5 million pounds.",
-      "src": "Trading Economics · TradeTech · Cameco",
+      "m": "Spot $90.15 on Nov 29 per meltvalue · eased from $91.55 Oct-end · term price approaching $99–100/lb record · 78 reactors under construction · KHNP tender bids due Dec 28 · miners sliding despite price",
+      "tag": "Firm",
+      "sum": "Uranium spot holds near $90 per pound U₃O₈, with meltvalue.com reporting $90.15 on November 29. Spot has eased from the Cameco October month-end indicator of $91.55 but remains well supported. Long-term contract prices are approaching $99–100 per pound — near a nominal record. The IAEA counts 78 reactors under construction worldwide. KHNP's major tender for approximately 15.6 million pounds over 2028–2037 has bids due December 28. Despite spot holding above $90, uranium miners (URNM ETF) have continued sliding.",
+      "src": "meltvalue.com · TradeTech · Cameco · Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/terminals/uranium"
     },
     {
@@ -314,9 +314,9 @@
       "v": "NdPr $72",
       "u": "/kg oxide",
       "day": null,
-      "m": "Pr-Nd prices on the rise per SMM · export-control deadline passed · rare earth controls pause runs to Jan 10, 2027 · downstream demand sluggish",
+      "m": "Pr-Nd prices on the rise per SMM · export-control extension confirmed · rare earth controls pause runs to Jan 10, 2027 · downstream demand sluggish",
       "tag": "Mixed",
-      "sum": "Neodymium-praseodymium (NdPr) oxide holds at approximately $72 per kilogram domestically in China. SMM reports that Pr-Nd prices are on the rise, with suppliers holding firm and limiting price concessions. The gallium, germanium and antimony export-control deadline of November 27 has passed without disruption, and China's separate rare earth controls pause runs to January 10, 2027. Downstream magnetic material orders remain sluggish. The broader metals rally on Friday has not meaningfully lifted rare earth sentiment.",
+      "sum": "Neodymium-praseodymium (NdPr) oxide holds at approximately $72 per kilogram domestically in China. SMM reports that Pr-Nd prices are on the rise, with suppliers holding firm and limiting price concessions. China's export-control extension for gallium, germanium and antimony to January 27, 2027 has been confirmed, while China's separate rare earth controls pause runs to January 10, 2027. Downstream magnetic material orders remain sluggish.",
       "src": "SMM · Benchmark Minerals · S&P Global",
       "srcUrl": "https://www.gotcommodities.com/terminals/rare-earths"
     },
@@ -326,46 +326,46 @@
       "v": "$4.40",
       "u": "/dmtu ore 44% Mn",
       "day": null,
-      "m": "South Africa 37% · Gabon 18% · miners holding firm · CIF China flat · LME metals rally may lift steel demand sentiment · ore sales rising per Fastmarkets",
+      "m": "South Africa 37% · Gabon 18% · miners holding firm · CIF China flat · LME metals softened Mon despite positive China PMI",
       "tag": "Steady",
-      "sum": "Manganese ore (44% Mn content) trades near $4.40 per dry metric tonne unit CIF China, flat. Miners continue holding a firm pricing stance. Fastmarkets reports that manganese ore sales at Chinese ports have picked up, with high-grade prices reversing recent losses while low-grade prices are sliding more slowly. South Africa supplies about 37% of global ore and Gabon 18%. Friday's broad LME base metals rally may provide a modest lift to steel demand sentiment.",
+      "sum": "Manganese ore (44% Mn content) trades near $4.40 per dry metric tonne unit CIF China, flat. Miners continue holding a firm pricing stance. High-grade manganese ore prices have reversed recent losses while low-grade prices are sliding more slowly. South Africa supplies about 37% of global ore and Gabon 18%. Monday's LME base metals softness — despite positive Chinese November PMI — provides a mixed signal for steel demand sentiment.",
       "src": "Fastmarkets · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/manganese"
     },
     {
       "id": "nickel",
       "name": "Nickel",
-      "v": "$16,100",
+      "v": "$15,800",
       "u": "/t LME",
-      "day": 2.4,
-      "m": "LME 3M ~$16,100 · continued rebound from Wed 1-year low · short covering · Indonesian RKAB uncertainty · global surplus continues · still down ~12% in Nov",
-      "tag": "Mixed",
-      "sum": "LME nickel rose approximately 2.4% to an estimated $16,100 per tonne on Friday, continuing Thursday's recovery from oversold conditions near a one-year low. The rally was part of a broad LME base metals rebound driven by short covering and improved risk appetite. Indonesian RKAB mining quota uncertainty persists — potential tightening provides a floor while the global nickel surplus from Indonesian NPI and HPAL expansions caps upside. Nickel remains down approximately 12% in November. Key support at $15,700; resistance at $16,500.",
-      "src": "LME · Fastmarkets · Reuters · SMM",
+      "day": -1.9,
+      "m": "LME 3M ~$15,800 · gave back part of Fri's recovery · SHFE lower despite positive China PMI · Indonesian RKAB uncertainty · global surplus continues · still near 1-year lows",
+      "tag": "Soft",
+      "sum": "LME nickel eased approximately 1.9% to $15,800 per tonne on Monday, giving back part of Friday's recovery as SHFE base metals traded broadly lower despite positive Chinese November PMI data. Indonesian RKAB mining quota uncertainty persists — potential tightening provides a floor while the global nickel surplus from Indonesian NPI and HPAL expansions caps upside. Nickel remains near its lowest level in a year. Key support at $15,500; resistance at $16,100.",
+      "src": "LME · Fastmarkets · Trading Economics · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/nickel"
     },
     {
       "id": "tin",
       "name": "Tin",
-      "v": "$38,700",
+      "v": "$38,000",
       "u": "/t LME",
-      "day": 2.0,
-      "m": "LME 3M ~$38,700 · continued recovery from Wed's 7.2% plunge · short covering · Myanmar ban constraining supply · still near 1-year low",
-      "tag": "Mixed",
-      "sum": "LME tin rose approximately 2.0% to an estimated $38,700 per tonne on Friday, continuing the recovery from Wednesday's dramatic 7.2% plunge to a one-year low. Short covering drove the second consecutive day of gains. Structural supply constraints from Myanmar's Wa State mining ban and Indonesian export licensing tightness persist. Tin remains near its lowest level in a year despite two days of recovery. The rebound's durability will be tested when full trading resumes next week. Key support at $37,900; resistance at $39,500.",
-      "src": "LME · Fastmarkets · Reuters · SMM",
+      "day": -1.8,
+      "m": "LME 3M ~$38,000 · continued decline from Nov highs · approaching 8-month low · Myanmar ban constraining supply · macro headwinds outweigh · down ~25% in Nov",
+      "tag": "Weak",
+      "sum": "LME tin declined approximately 1.8% to an estimated $38,000 per tonne on Monday, continuing its slide toward an eight-month low. Tin is down approximately 25% in November despite structural supply constraints from Myanmar's Wa State mining ban and Indonesian export licensing tightness. Macro headwinds — the strong dollar, risk aversion, and AI-sector volatility — have overwhelmed supply-side support. The decline has been one of the sharpest among LME metals this month. Key support at $37,500; resistance at $39,500.",
+      "src": "LME · Fastmarkets · Trading Economics · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/tin"
     },
     {
       "id": "zinc",
       "name": "Zinc",
-      "v": "$3,600",
+      "v": "$3,550",
       "u": "/t LME",
-      "day": 2.5,
-      "m": "LME 3M ~$3,600 · extended Nyrstar Budel closure rally · 160,000 t/yr capacity removed · TCs deeply negative · structural deficit · still up ~15% YoY",
-      "tag": "Firm",
-      "sum": "LME zinc rose approximately 2.5% to an estimated $3,600 per tonne on Friday, extending Thursday's Nyrstar Budel smelter closure rally. Budel — Europe's second-largest zinc plant with approximately 160,000 tonnes of annual capacity — has permanently closed, intensifying the structural supply deficit signalled by deeply negative treatment charges. Zinc is still up approximately 15% year on year, outperforming the broader base metals complex. The smelter closure narrative has provided insulation from the macro headwinds that weighed on other metals through November. Key support at $3,500; resistance at $3,700.",
-      "src": "LME · Fastmarkets · Reuters · SMM",
+      "day": -1.4,
+      "m": "LME 3M ~$3,550 · eased from $3,600 · Nyrstar Budel closure rally faded · 160,000 t/yr capacity removed · TCs deeply negative · still up ~15% YoY",
+      "tag": "Mixed",
+      "sum": "LME zinc eased approximately 1.4% to $3,550 per tonne on Monday, with the Nyrstar Budel closure rally fading. Budel — Europe's second-largest zinc plant with approximately 160,000 tonnes of annual capacity — has permanently closed, maintaining the structural supply deficit signalled by deeply negative treatment charges. Zinc is still up approximately 15% year on year, outperforming the broader base metals complex. Monday's pullback reflects the broader LME softness rather than zinc-specific weakness. Key support at $3,450; resistance at $3,600.",
+      "src": "LME · Fastmarkets · Trading Economics · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/zinc"
     },
     {
@@ -374,9 +374,9 @@
       "v": "$2,750",
       "u": "/mtu APT Europe",
       "day": null,
-      "m": "Rotterdam APT $2,750 · China FOB $1,845 · Western ~3.5x China · export-control deadline passed · extension to Jan 27, 2027",
+      "m": "Rotterdam APT $2,750 · China FOB $1,845 · Western ~3.5x China · export-control extension confirmed to Jan 27, 2027",
       "tag": "Elevated",
-      "sum": "European tungsten APT holds at $2,750 per mtu in Rotterdam, while Chinese FOB sits at $1,845 per mtu — Western prices remain roughly 3.5 times Chinese domestic levels. The original November 27 export-control deadline has now passed without disruption following China's two-month extension to January 27, 2027. The market continues to reflect the fragmentation created by China's export controls. The rolling extensions maintain the status quo while keeping strategic leverage intact.",
+      "sum": "European tungsten APT holds at $2,750 per mtu in Rotterdam, while Chinese FOB sits at $1,845 per mtu — Western prices remain roughly 3.5 times Chinese domestic levels. China's export-control extension for gallium, germanium and antimony to January 27, 2027 has been formally confirmed. The market continues to reflect the fragmentation created by China's export controls. The rolling extensions maintain the status quo while keeping strategic leverage intact.",
       "src": "Fastmarkets · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/tungsten"
     },
@@ -386,9 +386,9 @@
       "v": "$390",
       "u": "/Mcf Grade-A",
       "day": null,
-      "m": "Up ~360% YTD · Ras Laffan repair 3–5 years · Houthi Jazan strike and Ras Tanura claim · Hormuz mine campaign ongoing · 266 vessels blacklisted",
+      "m": "Up ~360% YTD · Ras Laffan repair 3–5 years · Hormuz Day 273 · tanker fires over weekend · mine campaign ongoing · 266 vessels blacklisted",
       "tag": "Critical",
-      "sum": "Grade-A helium trades near $390 per thousand cubic feet, at critical levels. This week's Houthi drone strikes — Thursday's successful attack on Jazan refinery and Wednesday's claimed strike on Ras Tanura — add further geopolitical risk to energy supply routes that also carry helium. Iran's Hormuz mine campaign continues with 266 vessels blacklisted. QatarEnergy's Ras Laffan facility repairs remain estimated at 3–5 years. Helium is up approximately 360% year to date, driven almost entirely by Qatar supply disruptions.",
+      "sum": "Grade-A helium trades near $390 per thousand cubic feet, at critical levels. The Strait of Hormuz crisis on Day 273 — with additional tanker fire incidents reported over the weekend — adds further risk to the energy supply routes that also carry helium. Iran's mine campaign continues with 266 vessels blacklisted. QatarEnergy's Ras Laffan facility repairs remain estimated at 3–5 years. Helium is up approximately 360% year to date, driven almost entirely by Qatar supply disruptions.",
       "src": "Gasworld · Kornbluth Helium Consulting",
       "srcUrl": "https://www.gotcommodities.com/terminals/helium"
     },
@@ -398,126 +398,126 @@
       "v": "$120",
       "u": "/t rock FOB Morocco",
       "day": null,
-      "m": "OCP 30% global · DAP $560/t · sulfur cost surge pressuring economics · grains mixed Fri · soy +2.4% supportive",
+      "m": "OCP 30% global · DAP $560/t · sulfur cost surge pressuring economics · grains flat Mon · soy +0.2%",
       "tag": "Firm",
-      "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge continues to pressure phosphate production economics. Friday's grain session was mixed — soybeans +2.4% supportive for fertiliser demand, though corn -2.0% and wheat -2.9% weigh. Brent crude's easing to $95 is marginal for the probability of Middle Eastern sulfur supply normalising. OPEC+ meets Sunday.",
+      "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge continues to pressure phosphate production economics. Monday's return to full grain trading saw modest moves — soybeans +0.2% and wheat flat — providing limited new direction for fertiliser demand. OPEC+ held Q1 2027 targets on Sunday.",
       "src": "World Bank · OCP",
       "srcUrl": "https://www.gotcommodities.com/terminals/phosphate"
     }
   ],
   "tape": [
-    ["COPPER", "$5.60/lb", 4.1],
-    ["COCOA", "$5,100", 4.1],
-    ["SILVER", "$43.17", 4.0],
-    ["PLAT", "$1,325", 2.6],
-    ["ZINC", "~$3,600/t", 2.5],
-    ["NICKEL", "~$16,100/t", 2.4],
-    ["SOY", "1,266¢", 2.4],
-    ["TIN", "~$38,700/t", 2.0],
-    ["GOLD", "$3,637", 2.0],
-    ["ETH", "$1,733", 2.0],
-    ["BTC", "$61,500", 1.8],
-    ["BRENT", "$95", -1.2],
-    ["CORN", "447¢", -2.0],
-    ["WHEAT", "567¢", -2.9],
-    ["WTI", "$83", null],
+    ["SILVER", "$44.10", 2.2],
+    ["GOLD", "$3,674", 1.0],
+    ["BRENT", "$91", 1.0],
+    ["PALL", "$879", 0.6],
+    ["WTI", "$83", 0.3],
+    ["SOY", "1,269¢", 0.2],
+    ["PLAT", "$1,328", 0.2],
+    ["CORN", "448¢", 0.2],
+    ["WHEAT", "566¢", -0.2],
+    ["ZINC", "~$3,550/t", -1.4],
+    ["COPPER", "$5.50/lb", -1.8],
+    ["BTC", "$60,400", -1.8],
+    ["TIN", "~$38,000/t", -1.8],
+    ["NICKEL", "~$15,800/t", -1.9],
+    ["COCOA", "$5,000", -2.0],
+    ["ETH", "$1,667", -3.8],
     ["LNG", "$28/MMBtu", null],
     ["LITHIUM", "~¥84,350", null],
     ["ANTIMONY", "¥92,000", null],
-    ["COBALT", "$33,000", null],
+    ["COBALT", "$33,500", null],
     ["GALLIUM", "$2,100/kg", null],
     ["RUBBER", "$2,550/t", null],
-    ["URANIUM", "$91/lb", null],
+    ["URANIUM", "$90/lb", null],
     ["RARE EARTHS", "NdPr $72/kg", null],
     ["MANGANESE", "$4.40/dmtu", null],
     ["TUNGSTEN", "$2,750/mtu", null],
     ["HELIUM", "$390/Mcf", null],
     ["PHOSPHATE", "$120/t", null],
-    ["PALL", "$874", null],
-    ["COAL", "$150", null]
+    ["COAL", "$152", null]
   ],
   "jumble": [
     [
-      "YALRL",
-      "RALLY",
-      "Gold, silver and LME base metals staged a broad _____ on Friday, extending Thursday's recovery as short covering and a weaker dollar lifted the complex",
-      "RALLY"
+      "ATOQU",
+      "QUOTA",
+      "OPEC+ kept Q1 2027 output _____ unchanged on Sunday, but Iraq's challenge to the capacity assessment framework delayed agreement on new 2027 production levels",
+      "QUOTA"
     ],
     [
-      "TSCOS",
-      "COSTS",
-      "Lithium carbonate fell to ¥84,350 per tonne, now below production _____ of ¥84,601 from purchased spodumene — raising the prospect of near-term curtailments",
-      "COSTS"
+      "LLOSR",
+      "ROLLS",
+      "Brent's January contract expired Monday, and the front month _____ to February at $91 — a $4.50 headline drop masking a relatively stable underlying market",
+      "ROLLS"
     ],
     [
-      "GERSU",
-      "SURGE",
-      "Silver posted its biggest one-day _____ in three weeks, gaining 4.0% to $43.17 per ounce as broad short covering lifted the entire precious metals complex",
-      "SURGE"
+      "DESIL",
+      "SLIDE",
+      "Bitcoin is on track for a November _____ of more than 23% — its worst monthly decline since June 2022 — as spot-ETF outflows hit a record $5.78 billion",
+      "SLIDE"
     ],
     [
-      "DESEA",
-      "EASED",
-      "Brent crude _____ from Thursday's Houthi-driven spike, settling at $95.44 as OPEC+ prepares for Sunday's meeting on Q1 2027 output quotas",
-      "EASED"
+      "DUCRE",
+      "CRUDE",
+      "Brent _____ oil's headline price drops from $95 to $91 on the January contract expiry, but the underlying February contract is relatively steady near Friday's close",
+      "CRUDE"
     ],
     [
-      "TROSH",
-      "SHORT",
-      "Broad _____ covering lifted gold, silver, copper and base metals on Friday as November's sell-off appeared overdone on a technical basis",
-      "SHORT"
+      "EFERD",
+      "DEFER",
+      "OPEC+ chose to _____ the contentious 2027 quota negotiations after Iraq blocked the production capacity assessment that underpins new quota allocations",
+      "DEFER"
     ],
     [
-      "HSRUC",
-      "CRUSH",
-      "Lithium carbonate's _____ below production costs signals deepening oversupply as Australian mine output ramps and spodumene concentrate prices plunge 8–10%",
-      "CRUSH"
+      "RASFE",
+      "FEARS",
+      "The crypto Fear and Greed Index sits at 11 — deep extreme _____ territory — as November shapes up as Bitcoin's worst month in four and a half years",
+      "FEARS"
     ]
   ],
   "quiz": [
     [
-      "Silver surged 4.0% to $43.17 per ounce on Friday — its largest daily gain in three weeks — as broad-based short covering and a weaker dollar lifted the entire precious metals complex in the shortened post-Thanksgiving session.",
+      "OPEC+ kept Q1 2027 output targets unchanged at its Sunday November 29 meeting, but failed to agree on new 2027 quotas after Iraq blocked the production capacity assessment that underpins quota allocations.",
       true,
       null
     ],
     [
-      "Gold spot fell 1.5% on Friday to $3,513 per ounce, extending its losing streak to thirteen sessions as the dollar strengthened further and December rate-hike expectations firmed at 100%.",
+      "Brent crude surged 5% to $100 per barrel on Monday after OPEC+ surprised markets by announcing a 2 million barrel per day production cut for Q1 2027, with Iraq leading the coalition in agreeing to tighter quotas.",
       false,
-      "Gold actually rose 2.0% to approximately $3,637 per ounce on Friday — its second consecutive advance after a twelve-session losing streak. The dollar eased during the shortened session and short covering lifted precious metals."
+      "OPEC+ actually kept Q1 2027 targets unchanged as expected, and failed to agree on 2027 quotas. Brent's February contract (now front month after January's expiry) trades near $91, relatively flat — the headline drop from $95 reflects the contract rollover, not a sell-off."
     ],
     [
-      "Brent crude's January contract settled at $95.44 per barrel on Friday — down 1.2% from Thursday's Houthi-driven spike, but still up 3.1% on the week for its first weekly gain of November.",
+      "Gold extended its recovery for a third consecutive session on Monday, rising approximately 1.0% to $3,674 per ounce as the dollar softened and short covering in the precious metals complex continued.",
       true,
       null
     ],
     [
-      "LME copper fell 3% on Friday to $5.20 per pound, sliding to a new 12-month low as the dollar surged and China's property sector data disappointed, while other base metals followed copper lower.",
+      "Bitcoin surged 12% to $68,500 on Monday as spot-ETF inflows reached $3 billion for the week and the Fear and Greed Index jumped to 55, signalling improved market sentiment heading into December.",
       false,
-      "LME copper actually jumped 4.1% to $5.60 per pound on Friday, recovering sharply from Wednesday's 11-month low as broad-based short covering and improved risk appetite lifted the entire base metals complex."
+      "Bitcoin actually slid 1.8% to approximately $60,400, heading for its worst November since June 2022 with a decline exceeding 23%. November spot-ETF outflows reached a record $5.78 billion, and the Fear and Greed Index dropped to 11 — deep extreme fear."
     ],
     [
-      "Bitcoin held above $61,000 through a $7 billion Deribit options expiry on Friday, closing at approximately $61,500, with November spot-ETF outflows reaching a record $5.39 billion.",
+      "Brent crude's January contract expired on Monday November 30, with the front month rolling to February at approximately $91 per barrel — the $4.50 headline drop from Friday's $95.44 January settle reflecting contract backwardation, not a market sell-off.",
       true,
       null
     ],
     [
-      "Lithium carbonate prices in China rose 5% on Friday to ¥91,500 per tonne as electric vehicle sales exceeded expectations and downstream battery makers restocked ahead of Q1 2027.",
+      "LME copper surged 6% on Monday to $5.84 per pound, extending Friday's sharp recovery and setting a new November high as positive Chinese PMI data boosted industrial metals across the board.",
       false,
-      "Battery-grade lithium carbonate actually crashed 7.8% in a week to ¥84,350 per tonne — now below the cash cost of production from purchased spodumene at ¥84,601. Prices are down 28.8% year to date as Australian mine output ramps."
+      "Copper actually pulled back 1.8% to $5.50 per pound on Monday, giving back part of Friday's 4.1% bounce. SHFE base metals traded broadly lower despite positive Chinese PMI data, suggesting the recovery from last week's oversold conditions is fading."
     ],
     [
-      "January soybeans rallied 2.4% to 1,266 cents per bushel on Friday in a shortened post-Thanksgiving session, outperforming corn and wheat as strong export demand and soybean meal strength provided support.",
+      "November is shaping up as Bitcoin's worst month since June 2022, with BTC down more than 23% from its November 1 open of $77,521 and spot-ETF outflows reaching a record $5.78 billion.",
       true,
       null
     ],
     [
-      "ICE cocoa fell to a two-month low of $4,200 per tonne on Friday as improved weather conditions in West Africa boosted mid-crop expectations and ICE warehouse stocks reached record highs.",
+      "Silver fell 3% on Monday to $41.80 per ounce as the dollar strengthened sharply, extending November's precious metals decline and pushing the gold-silver ratio back above 90.",
       false,
-      "ICE cocoa actually climbed to a three-week high near $5,100 per tonne on Friday, driven by tightening supply fundamentals — Ivory Coast 2026/27 port arrivals are down 47% year on year and Ecuador rainfall damage further disrupted output."
+      "Silver actually rose 2.2% to $44.10 per ounce on Monday, extending Friday's 4.0% surge for a combined two-day gain of approximately 6.3%. The gold-silver ratio held near 83, reflecting silver's continued outperformance."
     ]
   ],
   "commodle": {
-    "answer": "RALLY",
-    "hint": "Gold, silver and LME base metals staged a broad _____ on Friday, extending Thursday's recovery as short covering and a weaker dollar lifted the complex"
+    "answer": "QUOTA",
+    "hint": "OPEC+ kept Q1 2027 output _____ unchanged on Sunday, but Iraq's challenge to the capacity assessment framework delayed agreement on new 2027 production levels"
   }
 }
