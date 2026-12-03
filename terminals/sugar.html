@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sugar | GOT Commodities</title>
+<meta name="description" content="Live sugar price tracking. Brazil produces 22% of global supply. Ethanol-sugar arbitrage, monsoon patterns, and trade policy drive one of the world's most politically sensitive commodities.">
+<meta name="keywords" content="sugar price, raw sugar, ICE No 11, sugar futures, Brazil sugar, ethanol sugar, India sugar, sugar production, GOT Commodities">
+<meta property="og:title" content="Sugar Terminal | GOT Commodities">
+<meta property="og:description" content="Live sugar price tracking and global supply chain intelligence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gotcommodities.com/sugar">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--amber:#FFB800;--red:#FF3B3B;--green:#00E676;--cyan:#00E5FF;--magenta:#FF00E5;--dim:#5A5A6A;--bg:#0A0A0F;--card:#111118;--border:#1E1E2A}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'JetBrains Mono','Fira Code','Courier New',monospace;background:var(--bg);color:#E0E0E0;line-height:1.6;min-height:100vh}
+.container{max-width:900px;margin:0 auto;padding:16px}
+.header{border-bottom:1px solid var(--border);padding:20px 0;margin-bottom:24px}
+.header-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.brand{font-size:11px;color:var(--dim);letter-spacing:2px;text-transform:uppercase}
+.brand a{color:var(--amber);text-decoration:none}.brand a:hover{text-decoration:underline}
+.live-tag{display:inline-flex;align-items:center;gap:6px;font-size:10px;color:var(--green);letter-spacing:1px;text-transform:uppercase}
+.live-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.commodity-title{font-size:32px;font-weight:700;color:var(--amber);margin-top:12px;line-height:1.2}
+.commodity-subtitle{font-size:13px;color:var(--dim);margin-top:4px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:20px;margin-bottom:16px}
+.card-header{font-size:11px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.data-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.data-label{font-size:10px;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.data-value{font-size:20px;font-weight:600;color:#FFF}.data-value.amber{color:var(--amber)}
+.data-note{font-size:11px;color:var(--dim);margin-top:2px}
+.supply-bar-container{margin-bottom:12px}
+.supply-bar-label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px}
+.supply-bar-label span:first-child{color:#E0E0E0}.supply-bar-label span:last-child{color:var(--amber)}
+.supply-bar{height:8px;background:var(--border);border-radius:4px;overflow:hidden}
+.supply-bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--amber),var(--red))}
+.section-num{font-size:28px;font-weight:700;color:var(--border);margin-bottom:4px}
+.section-title{font-size:16px;font-weight:600;color:var(--amber);margin-bottom:12px}
+.link-list{list-style:none}.link-list li{padding:8px 0;border-bottom:1px solid var(--border)}.link-list li:last-child{border-bottom:none}
+.link-list a{color:var(--cyan);text-decoration:none;font-size:13px}.link-list a:hover{text-decoration:underline}
+.link-desc{font-size:11px;color:var(--dim);margin-top:2px}
+.prose{font-size:13px;color:#C0C0C0;line-height:1.8}.prose p{margin-bottom:12px}.prose strong{color:#FFF}
+.tag{display:inline-block;padding:2px 8px;border-radius:3px;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.tag-strong{background:rgba(0,230,118,.15);color:var(--green);border:1px solid var(--green)}
+.tag-mixed{background:rgba(255,184,0,.12);color:var(--amber);border:1px solid var(--amber)}
+.proxy-tag{display:inline-block;padding:1px 6px;border-radius:3px;font-size:9px;font-weight:600;letter-spacing:1px;color:var(--amber);border:1px solid var(--amber);margin-left:8px}
+.widget-wrapper{margin-bottom:16px;border-radius:6px;overflow:hidden}
+.data-table{width:100%;border-collapse:collapse;font-size:12px}
+.data-table th{text-align:left;padding:8px;border-bottom:1px solid var(--amber);color:var(--amber);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.data-table td{padding:8px;border-bottom:1px solid var(--border);color:#C0C0C0}
+.footer{border-top:1px solid var(--border);padding:20px 0;margin-top:24px;text-align:center}
+.footer-brand{font-size:12px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.footer-disclaimer{font-size:10px;color:var(--dim);max-width:600px;margin:0 auto;line-height:1.6}
+.footer a{color:var(--cyan);text-decoration:none}.footer a:hover{text-decoration:underline}
+@media(max-width:600px){.commodity-title{font-size:24px}.data-value{font-size:16px}.data-grid{grid-template-columns:1fr 1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["WebPage", "Article"],
+  "name": "Sugar Terminal — Live ICE No. 11 Raw Sugar Price Tracker & Global Supply Analysis",
+  "headline": "Sugar Terminal: Live Prices with Ethanol Arbitrage & Global Production Analysis",
+  "description": "Live sugar price tracking. Brazil produces 22% of global supply. Ethanol-sugar arbitrage, monsoon patterns, and trade policy drive one of the world's most politically sensitive commodities.",
+  "url": "https://www.gotcommodities.com/sugar",
+  "keywords": "sugar price, raw sugar, ICE No 11, sugar futures, Brazil sugar, ethanol sugar, India sugar, GOT Commodities",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-03",
+  "about": {
+    "@type": "Thing",
+    "name": "Sugar",
+    "sameAs": "https://www.wikidata.org/wiki/Q11002"
+  },
+  "mentions": [
+    {"@type": "Place", "name": "Brazil", "sameAs": "https://www.wikidata.org/wiki/Q155"},
+    {"@type": "Place", "name": "India", "sameAs": "https://www.wikidata.org/wiki/Q668"},
+    {"@type": "Organization", "name": "ICE Futures", "sameAs": "https://www.wikidata.org/wiki/Q1662668"}
+  ],
+  "author": {"@type": "Organization", "name": "GOT Commodities", "url": "https://www.gotcommodities.com"},
+  "publisher": {"@type": "Organization", "name": "GOT Commodities", "url": "https://www.gotcommodities.com"},
+  "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".header h1", ".header .subtitle", ".section:first-of-type p"]},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.gotcommodities.com/sugar"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the current sugar price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Raw sugar (ICE No. 11) trades around 18 cents per pound as of late 2026. White (refined) sugar (ICE No. 5) typically trades at a premium of 3-5 cents per pound above raw. Prices are sensitive to Brazilian ethanol parity, Indian export policy, and monsoon-driven production swings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the Brazil ethanol-sugar arbitrage work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Brazilian sugar mills can switch between producing sugar and ethanol from the same sugarcane feedstock. When oil prices rise, ethanol becomes more profitable, diverting cane away from sugar production and tightening global sugar supply. This ethanol parity price acts as a floor for sugar — when raw sugar falls below roughly 16-17 cents per pound, mills shift production to ethanol, reducing sugar supply until prices recover."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between raw and white sugar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Raw sugar (ICE No. 11, traded in cents per pound) is unrefined cane sugar with a brown color and molasses content. White sugar (ICE No. 5, traded in dollars per tonne) is fully refined and ready for direct consumption. The 'white premium' — the price difference between white and raw — reflects refining margins and regional supply-demand. Most international trade is in raw sugar, which is refined at destination."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="header-top">
+      <div class="brand"><a href="https://www.gotcommodities.com">GOT Commodities</a> · Intelligence Terminal</div>
+      <div class="live-tag"><span class="live-dot"></span> LIVE</div>
+    </div>
+    <h1 class="commodity-title">Sugar</h1>
+    <div class="commodity-subtitle">ICE No. 11 Raw Sugar · The Sweet Commodity</div>
+
+    <div class="price-hero-block" style="margin:20px 0 4px;">
+      <div id="live-price" style="font-size:2.5rem;color:#FFF;font-weight:700;">Loading...</div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px;">
+        <span id="live-tag" style="font-size:.7rem;padding:2px 8px;border:1px solid var(--amber);border-radius:3px;color:var(--amber);text-transform:uppercase;letter-spacing:1px;">—</span>
+        <span id="live-day" style="font-size:.9rem;font-weight:600;color:var(--dim);">—</span>
+        <span id="live-monthly" style="font-size:.75rem;color:var(--dim);">—</span>
+      </div>
+      <div id="live-source" style="font-size:.65rem;color:var(--dim);margin-top:8px;">Loading from GOT Daily Desk...</div>
+      <div id="live-date" style="font-size:.6rem;color:var(--dim);margin-top:2px;">—</div>
+    </div>
+  </header>
+
+  <!-- KEY DATA -->
+  <div class="card">
+    <div class="card-header">Key Data</div>
+    <div class="data-grid">
+      <div class="data-item">
+        <div class="data-label">Raw Sugar (ICE No. 11)</div>
+        <div class="data-value amber">~18¢/lb</div>
+        <div class="data-note">Front-month futures</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">White Sugar (ICE No. 5)</div>
+        <div class="data-value">~$530/t</div>
+        <div class="data-note">Refined, London</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Status</div>
+        <div class="data-value"><span class="tag tag-mixed">MIXED</span></div>
+        <div class="data-note">Ethanol parity supportive</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Global Production</div>
+        <div class="data-value">~180M t</div>
+        <div class="data-note">2025/26 crop year</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Global Consumption</div>
+        <div class="data-value">~178M t</div>
+        <div class="data-note">~2% annual growth</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Ethanol Parity</div>
+        <div class="data-value">~16-17¢/lb</div>
+        <div class="data-note">Brazil mill switching floor</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY IT MATTERS -->
+  <div class="card">
+    <div class="card-header">Why Sugar Matters</div>
+    <div class="prose">
+      <p>Sugar is one of the world's most <strong>politically sensitive commodities</strong>. Virtually every producing and consuming nation intervenes in its sugar market through tariffs, quotas, subsidies, or price controls. India — the world's second-largest producer — routinely bans or caps exports based on domestic inventory and election cycles. Brazil's flex-fuel infrastructure means sugarcane mills can switch between sugar and ethanol production, linking sugar prices directly to oil markets.</p>
+      <p><strong>Brazil's Centre-South region</strong> is the swing producer that sets global prices. When Brent crude rises above $80-90, Brazilian mills divert more cane to ethanol, tightening global sugar supply. This ethanol parity mechanism creates a price floor around 16-17 cents per pound. The annual Centre-South crush season (April-November) drives seasonal price patterns that traders closely track.</p>
+      <p>Climate risk is a growing factor. <strong>El Nino and La Nina cycles</strong> affect monsoon patterns in India and Southeast Asia, while drought and frost events in Brazil can sharply reduce harvests. The 2023-24 sugar bull run was driven by El Nino-induced production shortfalls in India and Thailand. Sugar is also one of the few commodities where <strong>biofuel demand</strong> competes directly with food demand, making it a flashpoint in food security debates.</p>
+    </div>
+  </div>
+
+  <!-- SUPPLY CHAIN -->
+  <div class="card">
+    <div class="card-header">Production Concentration</div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Brazil</span><span>~22%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:22%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>India</span><span>~18%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:18%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>EU</span><span>~9%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:9%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Thailand</span><span>~6%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:6%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>China</span><span>~6%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:6%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Rest of World</span><span>~39%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:39%"></div></div>
+    </div>
+
+    <table class="data-table" style="margin-top:16px">
+      <thead>
+        <tr><th>End Use</th><th>Share</th><th>Application</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Food & beverages</td><td>~70%</td><td>Confectionery, soft drinks, baked goods, processed food</td></tr>
+        <tr><td>Ethanol fuel</td><td>~20%</td><td>Flex-fuel vehicles (Brazil), blending mandates</td></tr>
+        <tr><td>Industrial</td><td>~5%</td><td>Fermentation, chemical feedstock</td></tr>
+        <tr><td>Pharmaceuticals</td><td>~3%</td><td>Excipients, coatings, syrups</td></tr>
+        <tr><td>Other</td><td>~2%</td><td>Animal feed, biodegradable plastics</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CURATED LINKS -->
+  <div class="card">
+    <div class="section-num">01</div>
+    <div class="section-title">Market Prices</div>
+    <ul class="link-list">
+      <li><a href="https://tradingeconomics.com/commodity/sugar" target="_blank" rel="noopener">Trading Economics — Sugar</a><div class="link-desc">ICE No. 11 raw sugar price charts, historical data, and forecasts</div></li>
+      <li><a href="https://www.ice.com/products/23/Sugar-No-11-Futures" target="_blank" rel="noopener">ICE — Sugar No. 11 Futures</a><div class="link-desc">Official ICE exchange page for raw sugar futures contract specifications</div></li>
+      <li><a href="https://www.czarnikow.com/" target="_blank" rel="noopener">Czarnikow — Sugar Market Intelligence</a><div class="link-desc">Independent sugar market analysis, price assessments, and trade data</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-num">02</div>
+    <div class="section-title">Top Producers & Industry</div>
+    <ul class="link-list">
+      <li><a href="https://unica.com.br/en/" target="_blank" rel="noopener">UNICA — Brazilian Sugarcane Industry Association</a><div class="link-desc">Brazil Centre-South crush data, ethanol production, and sustainability reports</div></li>
+      <li><a href="https://www.isosugar.org/" target="_blank" rel="noopener">International Sugar Organization (ISO)</a><div class="link-desc">Global sugar market statistics, quarterly bulletins, and balance sheets</div></li>
+      <li><a href="https://dfpd.gov.in/" target="_blank" rel="noopener">India — Department of Food & Public Distribution</a><div class="link-desc">Indian sugar production data, export quotas, MSP, and ethanol blending policy</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-num">03</div>
+    <div class="section-title">Expert Analysis</div>
+    <ul class="link-list">
+      <li><a href="https://apps.fas.usda.gov/psdonline/app/index.html" target="_blank" rel="noopener">USDA PSD Online — Sugar</a><div class="link-desc">Official US government sugar production, supply, and distribution data by country</div></li>
+      <li><a href="https://www.platts.com/commodities/sugar" target="_blank" rel="noopener">S&P Global Commodity Insights — Sugar</a><div class="link-desc">Sugar and ethanol market analysis, price assessments, and trade flows</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-num">04</div>
+    <div class="section-title">News</div>
+    <ul class="link-list">
+      <li><a href="https://www.reuters.com/markets/commodities/" target="_blank" rel="noopener">Reuters — Commodities</a><div class="link-desc">Breaking news on sugar markets, trade policy, and weather impacts</div></li>
+      <li><a href="https://www.sugaronline.com/" target="_blank" rel="noopener">SugarOnline</a><div class="link-desc">Dedicated sugar industry news, market reports, and trade data</div></li>
+      <li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf" target="_blank" rel="noopener">USDA Sugar & Sweeteners Outlook</a><div class="link-desc">Periodic USDA reports on US and global sugar supply-demand balances</div></li>
+    </ul>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-brand">GOT Commodities</div>
+    <div class="footer-disclaimer">
+      Data sourced from ICE Futures, ISO, USDA, UNICA, and Trading Economics. Prices are indicative and may not reflect real-time trading. This page is for informational purposes only and does not constitute investment advice.<br>
+      <a href="https://www.gotcommodities.com">gotcommodities.com</a>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var COMMODITY_ID = 'sugar';
+  var DATA_URL = 'https://gotcommodities.github.io/got-homepage/data.json';
+
+  function updatePrice(){
+    fetch(DATA_URL, {cache:'no-cache'})
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        var item = null;
+        for(var i=0; i<data.desk.length; i++){
+          if(data.desk[i].id === COMMODITY_ID){ item = data.desk[i]; break; }
+        }
+        if(!item) return;
+
+        var heroEl = document.getElementById('live-price');
+        if(heroEl) heroEl.textContent = item.v + (item.u.charAt(0)==='/' ? item.u : ' ' + item.u);
+
+        var tagEl = document.getElementById('live-tag');
+        if(tagEl){
+          tagEl.textContent = item.tag;
+          var tagColors = {
+            'Strong':'var(--green)','Surging':'var(--magenta)','Firm':'var(--green)',
+            'Critical':'var(--red)','Restricted':'var(--magenta)','Crisis':'var(--red)',
+            'Weak':'var(--red)','Soft':'var(--amber)','Correcting':'var(--amber)',
+            'Volatile':'var(--amber)','Stabilising':'var(--cyan)','Mixed':'var(--amber)',
+            'Steady':'var(--cyan)','Elevated':'var(--magenta)'
+          };
+          tagEl.style.color = tagColors[item.tag] || 'var(--amber)';
+          tagEl.style.borderColor = tagColors[item.tag] || 'var(--amber)';
+        }
+
+        var mEl = document.getElementById('live-monthly');
+        if(mEl) mEl.textContent = item.m;
+
+        var dayEl = document.getElementById('live-day');
+        if(dayEl && item.day !== null){
+          var sign = item.day >= 0 ? '+' : '';
+          dayEl.textContent = sign + item.day + '%';
+          dayEl.style.color = item.day >= 0 ? 'var(--green)' : 'var(--red)';
+        } else if(dayEl && item.day === null){
+          dayEl.textContent = '—';
+          dayEl.style.color = 'var(--dim)';
+        }
+
+        var srcEl = document.getElementById('live-source');
+        if(srcEl) srcEl.textContent = 'Source: ' + item.src + ' · via GOT Daily Desk';
+
+        var dateEl = document.getElementById('live-date');
+        if(dateEl && data.edition) dateEl.textContent = data.edition.sessionCovered || data.edition.date;
+      })
+      .catch(function(e){ console.log('GOT live price fetch error:', e); });
+  }
+
+  updatePrice();
+  setInterval(updatePrice, 1800000);
+})();
+</script>
+
+</body>
+</html>

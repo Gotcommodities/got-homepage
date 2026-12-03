@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aluminum | GOT Commodities</title>
+<meta name="description" content="Live aluminum price tracking. China produces 57% of global supply. The most widely used non-ferrous metal — critical for transport, construction, and the energy transition.">
+<meta name="keywords" content="aluminum price, aluminium, LME aluminum, bauxite, Alcoa, Rusal, smelting, GOT Commodities">
+<meta property="og:title" content="Aluminum Terminal | GOT Commodities">
+<meta property="og:description" content="Live aluminum price tracking and global smelting supply chain intelligence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gotcommodities.com/aluminum">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--amber:#FFB800;--red:#FF3B3B;--green:#00E676;--cyan:#00E5FF;--magenta:#FF00E5;--dim:#5A5A6A;--bg:#0A0A0F;--card:#111118;--border:#1E1E2A}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'JetBrains Mono','Fira Code','Courier New',monospace;background:var(--bg);color:#E0E0E0;line-height:1.6;min-height:100vh}
+.container{max-width:900px;margin:0 auto;padding:16px}
+.header{border-bottom:1px solid var(--border);padding:20px 0;margin-bottom:24px}
+.header-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.brand{font-size:11px;color:var(--dim);letter-spacing:2px;text-transform:uppercase}.brand a{color:var(--amber);text-decoration:none}.brand a:hover{text-decoration:underline}
+.live-tag{display:inline-flex;align-items:center;gap:6px;font-size:10px;color:var(--green);letter-spacing:1px;text-transform:uppercase}
+.live-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.commodity-title{font-size:32px;font-weight:700;color:var(--amber);margin-top:12px;line-height:1.2}
+.commodity-subtitle{font-size:13px;color:var(--dim);margin-top:4px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:20px;margin-bottom:16px}
+.card-header{font-size:11px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.data-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.data-label{font-size:10px;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.data-value{font-size:20px;font-weight:600;color:#FFF}.data-value.amber{color:var(--amber)}
+.data-note{font-size:11px;color:var(--dim);margin-top:2px}
+.supply-bar-container{margin-bottom:12px}
+.supply-bar-label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px}
+.supply-bar-label span:first-child{color:#E0E0E0}.supply-bar-label span:last-child{color:var(--amber)}
+.supply-bar{height:8px;background:var(--border);border-radius:4px;overflow:hidden}
+.supply-bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--amber),var(--red))}
+.section-num{font-size:28px;font-weight:700;color:var(--border);margin-bottom:4px}
+.section-title{font-size:16px;font-weight:600;color:var(--amber);margin-bottom:12px}
+.link-list{list-style:none}.link-list li{padding:8px 0;border-bottom:1px solid var(--border)}.link-list li:last-child{border-bottom:none}
+.link-list a{color:var(--cyan);text-decoration:none;font-size:13px}.link-list a:hover{text-decoration:underline}
+.link-desc{font-size:11px;color:var(--dim);margin-top:2px}
+.prose{font-size:13px;color:#C0C0C0;line-height:1.8}.prose p{margin-bottom:12px}.prose strong{color:#FFF}
+.tag{display:inline-block;padding:2px 8px;border-radius:3px;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.tag-strong{background:rgba(0,230,118,.15);color:var(--green);border:1px solid var(--green)}
+.tag-mixed{background:rgba(255,184,0,.12);color:var(--amber);border:1px solid var(--amber)}
+.proxy-tag{display:inline-block;padding:1px 6px;border-radius:3px;font-size:9px;font-weight:600;letter-spacing:1px;color:var(--amber);border:1px solid var(--amber);margin-left:8px}
+.widget-wrapper{margin-bottom:16px;border-radius:6px;overflow:hidden}
+.data-table{width:100%;border-collapse:collapse;font-size:12px}
+.data-table th{text-align:left;padding:8px;border-bottom:1px solid var(--amber);color:var(--amber);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.data-table td{padding:8px;border-bottom:1px solid var(--border);color:#C0C0C0}
+.footer{border-top:1px solid var(--border);padding:20px 0;margin-top:24px;text-align:center}
+.footer-brand{font-size:12px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.footer-disclaimer{font-size:10px;color:var(--dim);max-width:600px;margin:0 auto;line-height:1.6}
+.footer a{color:var(--cyan);text-decoration:none}.footer a:hover{text-decoration:underline}
+@media(max-width:600px){.commodity-title{font-size:24px}.data-value{font-size:16px}.data-grid{grid-template-columns:1fr 1fr}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["WebPage","Article"],"name":"Aluminum Terminal — Live LME Aluminum Price Tracker & Global Smelting Analysis","headline":"Aluminum Terminal: Live Prices with Energy-Intensive Smelting & Supply Chain Analysis","description":"Live aluminum price tracking. China produces 57% of global supply. The most widely used non-ferrous metal — critical for transport, construction, and the energy transition.","url":"https://www.gotcommodities.com/aluminum","keywords":"aluminum price, aluminium, LME aluminum, bauxite, Alcoa, Rusal, smelting, GOT Commodities","inLanguage":"en","isAccessibleForFree":true,"dateModified":"2026-12-03","about":{"@type":"Thing","name":"Aluminium","sameAs":"https://www.wikidata.org/wiki/Q663"},"author":{"@type":"Organization","name":"GOT Commodities","url":"https://www.gotcommodities.com"},"publisher":{"@type":"Organization","name":"GOT Commodities","url":"https://www.gotcommodities.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.gotcommodities.com/aluminum"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the current aluminum price?","acceptedAnswer":{"@type":"Answer","text":"LME aluminum trades around $2,400 per tonne as of late 2026. The LME 3-month contract is the global benchmark. Regional premiums (Midwest USA, Rotterdam, Japan) add $100-400/t depending on logistics and tariffs."}},{"@type":"Question","name":"Why does China dominate aluminum production?","acceptedAnswer":{"@type":"Answer","text":"China produces ~57% of global aluminum because smelting is extremely energy-intensive (~14,000 kWh per tonne) and China built massive coal-powered smelter capacity. Beijing has capped domestic smelting at ~45 million tonnes to control emissions, but this ceiling still represents over half of global output. Any hint of capacity curtailment or export policy shifts moves global prices."}},{"@type":"Question","name":"How does the energy transition affect aluminum demand?","acceptedAnswer":{"@type":"Answer","text":"Aluminum demand is growing 3-4% annually driven by EV lightweighting (EVs use 2-3x more aluminum than ICE vehicles), solar panel frames, power grid expansion, and replacing heavier materials. However, the carbon footprint of coal-powered smelting (~16t CO2 per tonne of aluminum) is driving premiums for 'green aluminum' smelted with hydropower."}}]}
+</script>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-top">
+      <div class="brand"><a href="https://www.gotcommodities.com">GOT Commodities</a> · Intelligence Terminal</div>
+      <div class="live-tag"><span class="live-dot"></span> LIVE</div>
+    </div>
+    <h1 class="commodity-title">Aluminum</h1>
+    <div class="commodity-subtitle">LME Aluminum · The Lightweight Metal</div>
+    <div class="price-hero-block" style="margin:20px 0 4px;">
+      <div id="live-price" style="font-size:2.5rem;color:#FFF;font-weight:700;">Loading...</div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px;">
+        <span id="live-tag" style="font-size:.7rem;padding:2px 8px;border:1px solid var(--amber);border-radius:3px;color:var(--amber);text-transform:uppercase;letter-spacing:1px;">—</span>
+        <span id="live-day" style="font-size:.9rem;font-weight:600;color:var(--dim);">—</span>
+        <span id="live-monthly" style="font-size:.75rem;color:var(--dim);">—</span>
+      </div>
+      <div id="live-source" style="font-size:.65rem;color:var(--dim);margin-top:8px;">Loading from GOT Daily Desk...</div>
+      <div id="live-date" style="font-size:.6rem;color:var(--dim);margin-top:2px;">—</div>
+    </div>
+  </header>
+
+  <div class="card">
+    <div class="card-header">Live Price Indicator <span class="proxy-tag">PROXY</span></div>
+    <div class="widget-wrapper">
+      <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+        {"symbol":"NYSE:AA","width":"100%","height":"360","locale":"en","dateRange":"12M","colorTheme":"dark","isTransparent":true,"autosize":false,"largeChartUrl":""}
+        </script>
+      </div>
+    </div>
+    <div class="link-desc">Alcoa Corporation (NYSE: AA) — leading global aluminum producer with integrated bauxite mining, alumina refining, and smelting operations</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">Key Data</div>
+    <div class="data-grid">
+      <div><div class="data-label">LME Aluminum</div><div class="data-value amber">~$2,400/t</div><div class="data-note">3-month futures</div></div>
+      <div><div class="data-label">Alumina (FOB Australia)</div><div class="data-value">~$350/t</div><div class="data-note">Key smelter feedstock</div></div>
+      <div><div class="data-label">Status</div><div class="data-value"><span class="tag tag-mixed">MIXED</span></div><div class="data-note">Energy costs vs. demand growth</div></div>
+      <div><div class="data-label">Global Production</div><div class="data-value">~70M t</div><div class="data-note">2025 est. (primary)</div></div>
+      <div><div class="data-label">China Capacity Cap</div><div class="data-value">~45M t</div><div class="data-note">Government-imposed ceiling</div></div>
+      <div><div class="data-label">Energy Intensity</div><div class="data-value">~14 MWh/t</div><div class="data-note">Most energy-intensive base metal</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">Why Aluminum Matters</div>
+    <div class="prose">
+      <p>Aluminum is the <strong>most widely used non-ferrous metal</strong> and the second most consumed metal after steel. Its unique combination of light weight, corrosion resistance, conductivity, and infinite recyclability makes it indispensable across transport, construction, packaging, and electrical applications. Global demand is growing at 3-4% annually, driven by the energy transition — EVs use 2-3x more aluminum than conventional vehicles, and solar panel frames, wind turbine nacelles, and grid infrastructure all rely heavily on the metal.</p>
+      <p><strong>China's dominance is the defining feature</strong> of the aluminum market. Chinese smelters produce ~57% of global primary aluminum, mostly powered by coal. Beijing has imposed a nominal 45 million tonne capacity cap to control carbon emissions, but this ceiling still exceeds half of global output. Any signal of curtailment — power rationing during droughts (Yunnan), environmental inspections, or export policy shifts — reverberates through global prices. The alumina market has tightened separately, with disruptions in Australia, Guinea, and Indonesia creating feedstock bottlenecks.</p>
+      <p>The <strong>green aluminum premium</strong> is emerging as a structural market feature. Aluminum smelted with hydropower (Iceland, Norway, Canada, parts of China) produces ~4t CO2 per tonne versus ~16t for coal-fired smelting. As Scope 3 reporting requirements expand, automotive and packaging buyers are willing to pay $30-60/t premiums for verified low-carbon aluminum, potentially reshaping global trade flows away from coal-intensive producers.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">Production Concentration (Primary)</div>
+    <div class="supply-bar-container"><div class="supply-bar-label"><span>China</span><span>~57%</span></div><div class="supply-bar"><div class="supply-bar-fill" style="width:57%"></div></div></div>
+    <div class="supply-bar-container"><div class="supply-bar-label"><span>India</span><span>~6%</span></div><div class="supply-bar"><div class="supply-bar-fill" style="width:6%"></div></div></div>
+    <div class="supply-bar-container"><div class="supply-bar-label"><span>Russia</span><span>~5%</span></div><div class="supply-bar"><div class="supply-bar-fill" style="width:5%"></div></div></div>
+    <div class="supply-bar-container"><div class="supply-bar-label"><span>Canada</span><span>~4%</span></div><div class="supply-bar"><div class="supply-bar-fill" style="width:4%"></div></div></div>
+    <div class="supply-bar-container"><div class="supply-bar-label"><span>UAE</span><span>~4%</span></div><div class="supply-bar"><div class="supply-bar-fill" style="width:4%"></div></div></div>
+    <div class="supply-bar-container"><div class="supply-bar-label"><span>Rest of World</span><span>~24%</span></div><div class="supply-bar"><div class="supply-bar-fill" style="width:24%"></div></div></div>
+    <table class="data-table" style="margin-top:16px">
+      <thead><tr><th>End Use</th><th>Share</th><th>Application</th></tr></thead>
+      <tbody>
+        <tr><td>Transport</td><td>~27%</td><td>Automotive body panels, EV battery enclosures, aerospace</td></tr>
+        <tr><td>Construction</td><td>~24%</td><td>Window frames, curtain walls, roofing, structural</td></tr>
+        <tr><td>Packaging</td><td>~16%</td><td>Beverage cans, foil, flexible packaging</td></tr>
+        <tr><td>Electrical</td><td>~13%</td><td>Power cables, busbars, transformer windings</td></tr>
+        <tr><td>Machinery & equipment</td><td>~10%</td><td>Industrial equipment, heat exchangers</td></tr>
+        <tr><td>Consumer goods</td><td>~10%</td><td>Electronics casings, cookware, furniture</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card"><div class="section-num">01</div><div class="section-title">Market Prices</div>
+    <ul class="link-list">
+      <li><a href="https://tradingeconomics.com/commodity/aluminum" target="_blank" rel="noopener">Trading Economics — Aluminum</a><div class="link-desc">LME aluminum price charts, historical data, and forecasts</div></li>
+      <li><a href="https://www.lme.com/en/metals/non-ferrous/lme-aluminium" target="_blank" rel="noopener">LME — Aluminum</a><div class="link-desc">Official London Metal Exchange aluminum contract, warehouse stocks, and spreads</div></li>
+    </ul>
+  </div>
+  <div class="card"><div class="section-num">02</div><div class="section-title">Top Producers & Industry</div>
+    <ul class="link-list">
+      <li><a href="https://www.alcoa.com/" target="_blank" rel="noopener">Alcoa Corporation</a><div class="link-desc">USA · Integrated bauxite-alumina-aluminum producer across six countries</div></li>
+      <li><a href="https://rusal.com/en/" target="_blank" rel="noopener">UC Rusal</a><div class="link-desc">Russia · World's largest aluminum producer outside China, primarily hydro-powered</div></li>
+      <li><a href="https://international-aluminium.org/" target="_blank" rel="noopener">International Aluminium Institute</a><div class="link-desc">Global aluminum industry data: production statistics, sustainability, and recycling rates</div></li>
+    </ul>
+  </div>
+  <div class="card"><div class="section-num">03</div><div class="section-title">Expert Analysis</div>
+    <ul class="link-list">
+      <li><a href="https://www.world-aluminium.org/statistics/" target="_blank" rel="noopener">World Aluminium — Statistics</a><div class="link-desc">Monthly primary aluminum production data by region</div></li>
+      <li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf" target="_blank" rel="noopener">USGS — Aluminum Mineral Commodity Summary 2026</a><div class="link-desc">US government data: production, consumption, trade, and prices</div></li>
+    </ul>
+  </div>
+  <div class="card"><div class="section-num">04</div><div class="section-title">News</div>
+    <ul class="link-list">
+      <li><a href="https://www.reuters.com/markets/commodities/" target="_blank" rel="noopener">Reuters — Commodities</a><div class="link-desc">Breaking news on aluminum markets, LME warehousing, and trade policy</div></li>
+      <li><a href="https://www.mining.com/?s=aluminum" target="_blank" rel="noopener">Mining.com — Aluminum News</a><div class="link-desc">Bauxite mining, alumina refining, and smelter developments</div></li>
+    </ul>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-brand">GOT Commodities</div>
+    <div class="footer-disclaimer">Data sourced from LME, International Aluminium Institute, USGS, and Trading Economics. Prices are indicative and may not reflect real-time trading. This page is for informational purposes only and does not constitute investment advice.<br><a href="https://www.gotcommodities.com">gotcommodities.com</a></div>
+  </footer>
+</div>
+<script>
+(function(){var COMMODITY_ID='aluminum';var DATA_URL='https://gotcommodities.github.io/got-homepage/data.json';function updatePrice(){fetch(DATA_URL,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(data){var item=null;for(var i=0;i<data.desk.length;i++){if(data.desk[i].id===COMMODITY_ID){item=data.desk[i];break}}if(!item)return;var heroEl=document.getElementById('live-price');if(heroEl)heroEl.textContent=item.v+(item.u.charAt(0)==='/'?item.u:' '+item.u);var tagEl=document.getElementById('live-tag');if(tagEl){tagEl.textContent=item.tag;var tc={'Strong':'var(--green)','Surging':'var(--magenta)','Firm':'var(--green)','Critical':'var(--red)','Restricted':'var(--magenta)','Crisis':'var(--red)','Weak':'var(--red)','Soft':'var(--amber)','Correcting':'var(--amber)','Volatile':'var(--amber)','Stabilising':'var(--cyan)','Mixed':'var(--amber)','Steady':'var(--cyan)','Elevated':'var(--magenta)'};tagEl.style.color=tc[item.tag]||'var(--amber)';tagEl.style.borderColor=tc[item.tag]||'var(--amber)'}var mEl=document.getElementById('live-monthly');if(mEl)mEl.textContent=item.m;var dayEl=document.getElementById('live-day');if(dayEl&&item.day!==null){dayEl.textContent=(item.day>=0?'+':'')+item.day+'%';dayEl.style.color=item.day>=0?'var(--green)':'var(--red)'}else if(dayEl){dayEl.textContent='—';dayEl.style.color='var(--dim)'}var srcEl=document.getElementById('live-source');if(srcEl)srcEl.textContent='Source: '+item.src+' · via GOT Daily Desk';var dateEl=document.getElementById('live-date');if(dateEl&&data.edition)dateEl.textContent=data.edition.sessionCovered||data.edition.date}).catch(function(e){console.log('GOT live price fetch error:',e)})}updatePrice();setInterval(updatePrice,1800000)})();
+</script>
+</body>
+</html>

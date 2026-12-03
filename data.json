@@ -403,38 +403,375 @@
       "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge at $1,200 per tonne CFR Southeast Asia continues to pressure phosphate production economics. CBOT grains firmed again on December 2 — corn +1.1%, wheat +0.5% — extending the short-covering rally and providing a positive signal for fertiliser demand. The cascading effects of Hormuz sulfur disruption on fertiliser costs remain a key theme.",
       "src": "World Bank · OCP",
       "srcUrl": "https://www.gotcommodities.com/terminals/phosphate"
+    },
+    {
+      "id": "natural-gas",
+      "name": "Natural Gas",
+      "v": "$2.80",
+      "u": "/MMBtu",
+      "day": null,
+      "m": "Henry Hub benchmark · LNG export demand growing · winter storage drawdowns ahead",
+      "tag": "Steady",
+      "sum": "Natural gas at Henry Hub benchmark. US production near record highs while LNG export capacity continues expanding.",
+      "src": "Trading Economics",
+      "srcUrl": "https://www.gotcommodities.com/natural-gas"
+    },
+    {
+      "id": "iron-ore",
+      "name": "Iron Ore",
+      "v": "$108",
+      "u": "/t",
+      "day": null,
+      "m": "62% Fe fines CFR China · steel output cuts vs stimulus · Australia/Brazil dominant",
+      "tag": "Mixed",
+      "sum": "Iron ore benchmark (62% Fe fines CFR Qingdao) trading near $108 per tonne.",
+      "src": "Trading Economics · Fastmarkets",
+      "srcUrl": "https://www.gotcommodities.com/iron-ore"
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum",
+      "v": "$2,520",
+      "u": "/t",
+      "day": null,
+      "m": "LME 3-month · Chinese smelter capacity cap · energy costs key driver",
+      "tag": "Steady",
+      "sum": "Aluminum on the LME near $2,520 per tonne. China nearing its 45M tonne smelter capacity cap.",
+      "src": "LME · Trading Economics",
+      "srcUrl": "https://www.gotcommodities.com/aluminum"
+    },
+    {
+      "id": "lead",
+      "name": "Lead",
+      "v": "$2,050",
+      "u": "/t",
+      "day": null,
+      "m": "LME 3-month · lead-acid battery recycling supplies ~60% · steady replacement demand",
+      "tag": "Steady",
+      "sum": "Lead on the LME near $2,050 per tonne. Lead-acid batteries account for over 80% of demand.",
+      "src": "LME · Trading Economics",
+      "srcUrl": "https://www.gotcommodities.com/lead"
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "v": "78.50",
+      "u": "¢/lb",
+      "day": null,
+      "m": "ICE No.2 · US crop conditions · Chinese reserve releases · polyester competition",
+      "tag": "Mixed",
+      "sum": "Cotton futures near 78.50 cents per pound on ICE.",
+      "src": "ICE · USDA",
+      "srcUrl": "https://www.gotcommodities.com/cotton"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "v": "21.40",
+      "u": "¢/lb",
+      "day": null,
+      "m": "ICE No.11 raw sugar · Brazil Centre-South crush · India export policy",
+      "tag": "Firm",
+      "sum": "Raw sugar futures near 21.40 cents per pound on ICE.",
+      "src": "ICE · ISO",
+      "srcUrl": "https://www.gotcommodities.com/sugar"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "v": "$2.45",
+      "u": "/lb",
+      "day": null,
+      "m": "ICE Arabica · Brazil frost risk · Vietnam robusta tightness · record high zone",
+      "tag": "Strong",
+      "sum": "Arabica coffee futures near record levels at $2.45 per pound on ICE.",
+      "src": "ICE · ICO",
+      "srcUrl": "https://www.gotcommodities.com/coffee"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "v": "$550",
+      "u": "/t",
+      "day": null,
+      "m": "Natural flake · China 65% of production · EV anode demand dominant growth driver",
+      "tag": "Firm",
+      "sum": "Natural flake graphite near $550 per tonne. EV battery anode demand is the dominant growth driver.",
+      "src": "Fastmarkets · USGS",
+      "srcUrl": "https://www.gotcommodities.com/graphite"
+    },
+    {
+      "id": "molybdenum",
+      "name": "Molybdenum",
+      "v": "$22",
+      "u": "/lb",
+      "day": null,
+      "m": "Oxide dealer · copper mine byproduct · steel alloy & oil/gas tubular demand",
+      "tag": "Firm",
+      "sum": "Molybdenum oxide near $22 per pound. Primarily a copper mine byproduct.",
+      "src": "Metal Bulletin · USGS",
+      "srcUrl": "https://www.gotcommodities.com/molybdenum"
+    },
+    {
+      "id": "chromium",
+      "name": "Chromium",
+      "v": "$1.20",
+      "u": "/lb Cr",
+      "day": null,
+      "m": "HC ferrochrome · South Africa 44% of ore · stainless steel consumes 72%",
+      "tag": "Steady",
+      "sum": "High-carbon ferrochrome near $1.20 per pound Cr contained.",
+      "src": "Fastmarkets · ICDA",
+      "srcUrl": "https://www.gotcommodities.com/chromium"
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "v": "$12,000",
+      "u": "/t sponge",
+      "day": null,
+      "m": "Sponge metal · China ~50% production · aerospace demand · Russia VSMPO reshuffling",
+      "tag": "Firm",
+      "sum": "Titanium sponge near $12,000 per tonne. Aerospace backlog supports demand.",
+      "src": "USGS · Trading Economics",
+      "srcUrl": "https://www.gotcommodities.com/titanium"
+    },
+    {
+      "id": "silicon-metal",
+      "name": "Silicon Metal",
+      "v": "$2,400",
+      "u": "/t",
+      "day": null,
+      "m": "Metallurgical grade · China 70% of production · solar polysilicon & aluminum alloys",
+      "tag": "Steady",
+      "sum": "Silicon metal near $2,400 per tonne. China produces ~70% of global output.",
+      "src": "Fastmarkets · USGS",
+      "srcUrl": "https://www.gotcommodities.com/silicon-metal"
+    },
+    {
+      "id": "fluorspar",
+      "name": "Fluorspar",
+      "v": "$550",
+      "u": "/t",
+      "day": null,
+      "m": "Acid-grade CaF2 · China 65% of production · HF for semiconductors, batteries, refrigerants",
+      "tag": "Firm",
+      "sum": "Acid-grade fluorspar near $550 per tonne. China produces ~65% of global output.",
+      "src": "Fastmarkets · USGS",
+      "srcUrl": "https://www.gotcommodities.com/fluorspar"
     }
   ],
   "tape": [
-    ["PALL", "$955", 6.7],
-    ["TIN", "~$41,890/t", 2.8],
-    ["SILVER", "$44.52", 2.7],
-    ["GOLD", "$3,667", 1.6],
-    ["BRENT", "$96", 1.4],
-    ["CORN", "465¢", 1.1],
-    ["PLAT", "$1,336", 1.1],
-    ["WTI", "$87", 0.7],
-    ["ZINC", "~$3,601/t", 0.6],
-    ["WHEAT", "594¢", 0.5],
-    ["COPPER", "$5.59/lb", 0.4],
-    ["SOY", "1,274¢", 0.2],
-    ["NICKEL", "~$15,820/t", -1.7],
-    ["ETH", "~$1,667", -1.9],
-    ["BTC", "~$59,500", -2.5],
-    ["LNG", "$28/MMBtu", null],
-    ["LITHIUM", "~¥86,750", null],
-    ["COCOA", "$5,200", null],
-    ["ANTIMONY", "¥92,000", null],
-    ["COBALT", "$44,000", null],
-    ["GALLIUM", "$2,100/kg", null],
-    ["RUBBER", "$2,550/t", null],
-    ["URANIUM", "$89/lb", null],
-    ["RARE EARTHS", "NdPr $72/kg", null],
-    ["MANGANESE", "$4.40/dmtu", null],
-    ["TUNGSTEN", "$2,750/mtu", null],
-    ["HELIUM", "$390/Mcf", null],
-    ["PHOSPHATE", "$120/t", null],
-    ["COAL", "$152", null]
+    [
+      "PALL",
+      "$955",
+      6.7
+    ],
+    [
+      "TIN",
+      "~$41,890/t",
+      2.8
+    ],
+    [
+      "SILVER",
+      "$44.52",
+      2.7
+    ],
+    [
+      "GOLD",
+      "$3,667",
+      1.6
+    ],
+    [
+      "BRENT",
+      "$96",
+      1.4
+    ],
+    [
+      "CORN",
+      "465¢",
+      1.1
+    ],
+    [
+      "PLAT",
+      "$1,336",
+      1.1
+    ],
+    [
+      "WTI",
+      "$87",
+      0.7
+    ],
+    [
+      "ZINC",
+      "~$3,601/t",
+      0.6
+    ],
+    [
+      "WHEAT",
+      "594¢",
+      0.5
+    ],
+    [
+      "COPPER",
+      "$5.59/lb",
+      0.4
+    ],
+    [
+      "SOY",
+      "1,274¢",
+      0.2
+    ],
+    [
+      "NICKEL",
+      "~$15,820/t",
+      -1.7
+    ],
+    [
+      "ETH",
+      "~$1,667",
+      -1.9
+    ],
+    [
+      "BTC",
+      "~$59,500",
+      -2.5
+    ],
+    [
+      "LNG",
+      "$28/MMBtu",
+      null
+    ],
+    [
+      "LITHIUM",
+      "~¥86,750",
+      null
+    ],
+    [
+      "COCOA",
+      "$5,200",
+      null
+    ],
+    [
+      "ANTIMONY",
+      "¥92,000",
+      null
+    ],
+    [
+      "COBALT",
+      "$44,000",
+      null
+    ],
+    [
+      "GALLIUM",
+      "$2,100/kg",
+      null
+    ],
+    [
+      "RUBBER",
+      "$2,550/t",
+      null
+    ],
+    [
+      "URANIUM",
+      "$89/lb",
+      null
+    ],
+    [
+      "RARE EARTHS",
+      "NdPr $72/kg",
+      null
+    ],
+    [
+      "MANGANESE",
+      "$4.40/dmtu",
+      null
+    ],
+    [
+      "TUNGSTEN",
+      "$2,750/mtu",
+      null
+    ],
+    [
+      "HELIUM",
+      "$390/Mcf",
+      null
+    ],
+    [
+      "PHOSPHATE",
+      "$120/t",
+      null
+    ],
+    [
+      "COAL",
+      "$152",
+      null
+    ],
+    [
+      "NAT GAS",
+      "$2.80",
+      null
+    ],
+    [
+      "IRON ORE",
+      "$108",
+      null
+    ],
+    [
+      "ALUMINUM",
+      "$2,520",
+      null
+    ],
+    [
+      "LEAD",
+      "$2,050",
+      null
+    ],
+    [
+      "COTTON",
+      "78.50¢",
+      null
+    ],
+    [
+      "SUGAR",
+      "21.40¢",
+      null
+    ],
+    [
+      "COFFEE",
+      "$2.45",
+      null
+    ],
+    [
+      "GRAPHITE",
+      "$550",
+      null
+    ],
+    [
+      "MOLY",
+      "$22",
+      null
+    ],
+    [
+      "CHROMIUM",
+      "$1.20",
+      null
+    ],
+    [
+      "TITANIUM",
+      "$12,000",
+      null
+    ],
+    [
+      "SILICON",
+      "$2,400",
+      null
+    ],
+    [
+      "FLUORSPAR",
+      "$550",
+      null
+    ]
   ],
   "jumble": [
     [

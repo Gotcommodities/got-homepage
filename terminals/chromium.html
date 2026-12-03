@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromium | GOT Commodities</title>
+<meta name="description" content="Live ferrochrome and chrome ore price tracking. South Africa produces 44% of global chromite ore. Stainless steel consumes 72% of chromium output.">
+<meta name="keywords" content="chromium price, ferrochrome price, chrome ore, chromite, stainless steel, South Africa chromium, GOT Commodities">
+<meta property="og:title" content="Chromium Terminal | GOT Commodities">
+<meta property="og:description" content="Live ferrochrome and chrome ore price tracking and stainless steel supply chain intelligence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gotcommodities.com/chromium">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--amber:#FFB800;--red:#FF3B3B;--green:#00E676;--cyan:#00E5FF;--magenta:#FF00E5;--dim:#5A5A6A;--bg:#0A0A0F;--card:#111118;--border:#1E1E2A}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'JetBrains Mono','Fira Code','Courier New',monospace;background:var(--bg);color:#E0E0E0;line-height:1.6;min-height:100vh}
+.container{max-width:900px;margin:0 auto;padding:16px}
+.header{border-bottom:1px solid var(--border);padding:20px 0;margin-bottom:24px}
+.header-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.brand{font-size:11px;color:var(--dim);letter-spacing:2px;text-transform:uppercase}
+.brand a{color:var(--amber);text-decoration:none}.brand a:hover{text-decoration:underline}
+.live-tag{display:inline-flex;align-items:center;gap:6px;font-size:10px;color:var(--green);letter-spacing:1px;text-transform:uppercase}
+.live-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.commodity-title{font-size:32px;font-weight:700;color:var(--amber);margin-top:12px;line-height:1.2}
+.commodity-subtitle{font-size:13px;color:var(--dim);margin-top:4px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:20px;margin-bottom:16px}
+.card-header{font-size:11px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.data-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.data-label{font-size:10px;color:var(--dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.data-value{font-size:20px;font-weight:600;color:#FFF}.data-value.amber{color:var(--amber)}
+.data-note{font-size:11px;color:var(--dim);margin-top:2px}
+.supply-bar-container{margin-bottom:12px}
+.supply-bar-label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px}
+.supply-bar-label span:first-child{color:#E0E0E0}.supply-bar-label span:last-child{color:var(--amber)}
+.supply-bar{height:8px;background:var(--border);border-radius:4px;overflow:hidden}
+.supply-bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--amber),var(--red))}
+.section-num{font-size:28px;font-weight:700;color:var(--border);margin-bottom:4px}
+.section-title{font-size:16px;font-weight:600;color:var(--amber);margin-bottom:12px}
+.link-list{list-style:none}.link-list li{padding:8px 0;border-bottom:1px solid var(--border)}.link-list li:last-child{border-bottom:none}
+.link-list a{color:var(--cyan);text-decoration:none;font-size:13px}.link-list a:hover{text-decoration:underline}
+.link-desc{font-size:11px;color:var(--dim);margin-top:2px}
+.prose{font-size:13px;color:#C0C0C0;line-height:1.8}.prose p{margin-bottom:12px}.prose strong{color:#FFF}
+.tag{display:inline-block;padding:2px 8px;border-radius:3px;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.tag-strong{background:rgba(0,230,118,.15);color:var(--green);border:1px solid var(--green)}
+.tag-steady{background:rgba(0,229,255,.12);color:var(--cyan);border:1px solid var(--cyan)}
+.proxy-tag{display:inline-block;padding:1px 6px;border-radius:3px;font-size:9px;font-weight:600;letter-spacing:1px;color:var(--amber);border:1px solid var(--amber);margin-left:8px}
+.widget-wrapper{margin-bottom:16px;border-radius:6px;overflow:hidden}
+.data-table{width:100%;border-collapse:collapse;font-size:12px}
+.data-table th{text-align:left;padding:8px;border-bottom:1px solid var(--amber);color:var(--amber);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.data-table td{padding:8px;border-bottom:1px solid var(--border);color:#C0C0C0}
+.footer{border-top:1px solid var(--border);padding:20px 0;margin-top:24px;text-align:center}
+.footer-brand{font-size:12px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.footer-disclaimer{font-size:10px;color:var(--dim);max-width:600px;margin:0 auto;line-height:1.6}
+.footer a{color:var(--cyan);text-decoration:none}.footer a:hover{text-decoration:underline}
+@media(max-width:600px){.commodity-title{font-size:24px}.data-value{font-size:16px}.data-grid{grid-template-columns:1fr 1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["WebPage", "Article"],
+  "name": "Chromium Terminal — Live Ferrochrome & Chrome Ore Price Tracker",
+  "headline": "Chromium Terminal: Live Ferrochrome Prices with Stainless Steel Supply Chain Analysis",
+  "description": "Live ferrochrome and chrome ore price tracking. South Africa produces 44% of global chromite ore. Stainless steel consumes 72% of chromium output.",
+  "url": "https://www.gotcommodities.com/chromium",
+  "keywords": "chromium price, ferrochrome price, chrome ore, chromite, stainless steel, South Africa chromium, GOT Commodities",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-03",
+  "about": {
+    "@type": "Thing",
+    "name": "Chromium",
+    "sameAs": "https://www.wikidata.org/wiki/Q725"
+  },
+  "mentions": [
+    {
+      "@type": "Place",
+      "name": "South Africa",
+      "sameAs": "https://www.wikidata.org/wiki/Q258"
+    },
+    {
+      "@type": "Thing",
+      "name": "Stainless steel",
+      "sameAs": "https://www.wikidata.org/wiki/Q172587"
+    }
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "GOT Commodities",
+    "url": "https://www.gotcommodities.com",
+    "logo": "https://www.gotcommodities.com/favicon.ico"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GOT Commodities",
+    "url": "https://www.gotcommodities.com"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".header h1", ".header .subtitle", ".section:first-of-type p"]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.gotcommodities.com/chromium"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the current ferrochrome price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "High-carbon ferrochrome (charge chrome) trades near $1.20 per pound Cr contained as of late 2026. European benchmark ferrochrome is set quarterly through producer-consumer negotiations, while spot prices fluctuate on the South African export market. Chrome ore (40-42% Cr2O3) trades around $160-180 per tonne CIF China."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does South Africa dominate chromium production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "South Africa holds approximately 70% of the world's known chromite reserves in the Bushveld Complex, the largest layered igneous intrusion on Earth. This geological advantage, combined with established mining infrastructure and proximity to export ports, makes South Africa the world's largest chromite ore producer at roughly 44% of global output. However, South Africa's unreliable electricity supply (Eskom load-shedding) has constrained ferrochrome smelting, pushing some processing to China and India."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is chromium connected to stainless steel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chromium is the defining element in stainless steel — a minimum of 10.5% chromium content is required for steel to be classified as stainless. The chromium forms a passive oxide layer on the surface that prevents rust and corrosion. Stainless steel production consumes approximately 72% of all chromium produced globally, making stainless steel output the primary demand driver for ferrochrome and chrome ore prices."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="header-top">
+      <div class="brand"><a href="https://www.gotcommodities.com">GOT Commodities</a> · Intelligence Terminal</div>
+      <div class="live-tag"><span class="live-dot"></span> LIVE</div>
+    </div>
+    <h1 class="commodity-title">Chromium</h1>
+    <div class="commodity-subtitle">Ferrochrome / Chrome Ore · The Stainless Essential</div>
+
+    <div class="price-hero-block" style="margin:20px 0 4px;">
+      <div id="live-price" style="font-size:2.5rem;color:#FFF;font-weight:700;">Loading...</div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px;">
+        <span id="live-tag" style="font-size:.7rem;padding:2px 8px;border:1px solid var(--amber);border-radius:3px;color:var(--amber);text-transform:uppercase;letter-spacing:1px;">—</span>
+        <span id="live-day" style="font-size:.9rem;font-weight:600;color:var(--dim);">—</span>
+        <span id="live-monthly" style="font-size:.75rem;color:var(--dim);">—</span>
+      </div>
+      <div id="live-source" style="font-size:.65rem;color:var(--dim);margin-top:8px;">Loading from GOT Daily Desk...</div>
+      <div id="live-date" style="font-size:.6rem;color:var(--dim);margin-top:2px;">—</div>
+    </div>
+  </header>
+
+  <!-- KEY DATA -->
+  <div class="card">
+    <div class="card-header">Key Data</div>
+    <div class="data-grid">
+      <div class="data-item">
+        <div class="data-label">Ferrochrome</div>
+        <div class="data-value amber">~$1.20/lb</div>
+        <div class="data-note">High-carbon charge chrome</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Chrome Ore</div>
+        <div class="data-value">~$170/t</div>
+        <div class="data-note">40-42% Cr2O3 CIF China</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Status</div>
+        <div class="data-value"><span class="tag tag-steady">STEADY</span></div>
+        <div class="data-note">Stainless demand holds</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Global Ore Output</div>
+        <div class="data-value">~44M t/yr</div>
+        <div class="data-note">Chromite ore production</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">Stainless Share</div>
+        <div class="data-value">~72%</div>
+        <div class="data-note">Of total Cr demand</div>
+      </div>
+      <div class="data-item">
+        <div class="data-label">SA Reserve Share</div>
+        <div class="data-value">~70%</div>
+        <div class="data-note">Bushveld Complex dominance</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY IT MATTERS -->
+  <div class="card">
+    <div class="card-header">Why Chromium Matters</div>
+    <div class="prose">
+      <p>Chromium is the <strong>indispensable element in stainless steel</strong> — without at least 10.5% chromium content, steel cannot be classified as stainless. This single end-use consumes approximately 72% of all chromium produced globally, making ferrochrome prices a direct function of stainless steel production cycles. Global stainless steel output exceeds 60 million tonnes per year, with China producing over half.</p>
+      <p><strong>South Africa's Bushveld Complex</strong> — the largest layered igneous intrusion on Earth — holds roughly 70% of known global chromite reserves and supplies approximately 44% of mine production. However, chronic electricity shortages from Eskom's load-shedding have constrained South African ferrochrome smelting for years, pushing an increasing share of chrome ore exports to China and India for processing. This creates a supply chain vulnerability: ore supply concentrates in South Africa while smelting concentrates in China.</p>
+      <p>Beyond stainless steel, chromium is critical for <strong>superalloys in jet engines</strong>, corrosion-resistant coatings, refractory bricks for industrial furnaces, and chrome plating. The metal has no viable substitute in stainless steel — there is no chromium-free stainless — making it one of the most structurally irreplaceable industrial metals. Recycling of stainless steel scrap provides a significant secondary supply, with roughly 80-85% of chromium in end-of-life stainless steel being recovered.</p>
+    </div>
+  </div>
+
+  <!-- SUPPLY CHAIN -->
+  <div class="card">
+    <div class="card-header">Chromite Ore Production Concentration</div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>South Africa</span><span>~44%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:44%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Turkey</span><span>~13%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:13%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Kazakhstan</span><span>~10%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:10%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>India</span><span>~8%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:8%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Finland</span><span>~4%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:4%"></div></div>
+    </div>
+    <div class="supply-bar-container">
+      <div class="supply-bar-label"><span>Rest of World</span><span>~21%</span></div>
+      <div class="supply-bar"><div class="supply-bar-fill" style="width:21%"></div></div>
+    </div>
+
+    <table class="data-table" style="margin-top:16px">
+      <thead>
+        <tr><th>End Use</th><th>Share</th><th>Application</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Stainless steel</td><td>~72%</td><td>Austenitic (300 series), ferritic, duplex grades</td></tr>
+        <tr><td>Non-ferrous alloys</td><td>~12%</td><td>Superalloys for jet engines, gas turbines</td></tr>
+        <tr><td>Refractory</td><td>~8%</td><td>Chrome-magnesite bricks for furnace linings</td></tr>
+        <tr><td>Chemicals</td><td>~5%</td><td>Chrome plating, pigments, leather tanning</td></tr>
+        <tr><td>Foundry</td><td>~3%</td><td>Chromite sand for casting moulds</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CURATED LINKS -->
+  <div class="card">
+    <div class="section-num">01</div>
+    <div class="section-title">Market Prices</div>
+    <ul class="link-list">
+      <li><a href="https://tradingeconomics.com/commodity/chromium" target="_blank" rel="noopener">Trading Economics — Chromium</a><div class="link-desc">Ferrochrome price charts, historical data, and forecasts</div></li>
+      <li><a href="https://www.fastmarkets.com/metals-and-mining/chrome/" target="_blank" rel="noopener">Fastmarkets — Chrome</a><div class="link-desc">Ferrochrome and chrome ore benchmark pricing and market reports</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-num">02</div>
+    <div class="section-title">Industry & Producers</div>
+    <ul class="link-list">
+      <li><a href="https://www.icdacr.com/" target="_blank" rel="noopener">ICDA — International Chromium Development Association</a><div class="link-desc">Industry body promoting sustainable chromium use and market data</div></li>
+      <li><a href="https://www.glencore.com/what-we-do/metals-and-minerals/ferroalloys" target="_blank" rel="noopener">Glencore — Ferroalloys</a><div class="link-desc">Major ferrochrome producer with operations in South Africa</div></li>
+      <li><a href="https://www.samancor.com/" target="_blank" rel="noopener">Samancor Chrome</a><div class="link-desc">South Africa · One of the world's largest integrated chrome ore and ferrochrome producers</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-num">03</div>
+    <div class="section-title">Expert Analysis</div>
+    <ul class="link-list">
+      <li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf" target="_blank" rel="noopener">USGS — Chromium Mineral Commodity Summary 2026</a><div class="link-desc">US government data: production, imports, prices, reserves, and uses</div></li>
+      <li><a href="https://www.worldstainless.org/" target="_blank" rel="noopener">World Stainless Association</a><div class="link-desc">Global stainless steel production data and demand outlook — key driver for chromium</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-num">04</div>
+    <div class="section-title">News</div>
+    <ul class="link-list">
+      <li><a href="https://www.mining.com/?s=chromium" target="_blank" rel="noopener">Mining.com — Chromium News</a><div class="link-desc">Latest chromium and ferrochrome mining developments and market updates</div></li>
+      <li><a href="https://www.reuters.com/business/energy/" target="_blank" rel="noopener">Reuters — Metals & Mining</a><div class="link-desc">Global metals market news including ferrochrome and stainless steel</div></li>
+    </ul>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-brand">GOT Commodities</div>
+    <div class="footer-disclaimer">
+      Data sourced from Fastmarkets, ICDA, USGS, and Trading Economics. Prices are indicative and may not reflect real-time trading. This page is for informational purposes only and does not constitute investment advice.<br>
+      <a href="https://www.gotcommodities.com">gotcommodities.com</a>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var COMMODITY_ID = 'chromium';
+  var DATA_URL = 'https://gotcommodities.github.io/got-homepage/data.json';
+
+  function updatePrice(){
+    fetch(DATA_URL, {cache:'no-cache'})
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        var item = null;
+        for(var i=0; i<data.desk.length; i++){
+          if(data.desk[i].id === COMMODITY_ID){ item = data.desk[i]; break; }
+        }
+        if(!item) return;
+
+        var heroEl = document.getElementById('live-price');
+        if(heroEl) heroEl.textContent = item.v + (item.u.charAt(0)==='/' ? item.u : ' ' + item.u);
+
+        var tagEl = document.getElementById('live-tag');
+        if(tagEl){
+          tagEl.textContent = item.tag;
+          var tagColors = {
+            'Strong':'var(--green)','Surging':'var(--magenta)','Firm':'var(--green)',
+            'Critical':'var(--red)','Restricted':'var(--magenta)','Crisis':'var(--red)',
+            'Weak':'var(--red)','Soft':'var(--amber)','Correcting':'var(--amber)',
+            'Volatile':'var(--amber)','Stabilising':'var(--cyan)','Steady':'var(--cyan)',
+            'Mixed':'var(--amber)','Elevated':'var(--magenta)'
+          };
+          tagEl.style.color = tagColors[item.tag] || 'var(--amber)';
+          tagEl.style.borderColor = tagColors[item.tag] || 'var(--amber)';
+        }
+
+        var mEl = document.getElementById('live-monthly');
+        if(mEl) mEl.textContent = item.m;
+
+        var dayEl = document.getElementById('live-day');
+        if(dayEl && item.day !== null){
+          var sign = item.day >= 0 ? '+' : '';
+          dayEl.textContent = sign + item.day + '%';
+          dayEl.style.color = item.day >= 0 ? 'var(--green)' : 'var(--red)';
+        } else if(dayEl && item.day === null){
+          dayEl.textContent = '—';
+          dayEl.style.color = 'var(--dim)';
+        }
+
+        var srcEl = document.getElementById('live-source');
+        if(srcEl) srcEl.textContent = 'Source: ' + item.src + ' · via GOT Daily Desk';
+
+        var dateEl = document.getElementById('live-date');
+        if(dateEl && data.edition) dateEl.textContent = data.edition.sessionCovered || data.edition.date;
+      })
+      .catch(function(e){ console.log('GOT live price fetch error:', e); });
+  }
+
+  updatePrice();
+  setInterval(updatePrice, 1800000);
+})();
+</script>
+
+</body>
+</html>
