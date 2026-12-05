@@ -1,83 +1,83 @@
 {
   "edition": {
-    "date": "Friday, December 4, 2026",
-    "statusDate": "FRI 4 DEC 2026 · 07:30 IST",
-    "sessionCovered": "Thu, Dec 3 (gold $3,732 (+2.0%) · silver $45.92 (+3.1%) · Brent $93 (-2.5%) · copper $5.67 (+1.4%) · BTC ~$52,500 (-11.8%) · ETH ~$1,600 (-4.0%) · Bitcoin crashes 12% on quantum/AI fears · record US oil output 14.09M bpd · Hormuz tanker mine explosion · Day 277 · NFP 64K · FOMC Dec 8–9)",
-    "fomc": "Next: 8–9 Dec (25bp hike expected ~92%; NFP Nov +64K, unemployment at 4-yr high; ADP Nov 76K; ISM services hiring weak; initial claims 57-year low; policy rate 3.75–4.00%; BTC crash rotation into gold; Fed outlook shifting)",
-    "stripNote": "Thu 3 Dec. Thursday's session was dominated by a historic cryptocurrency crash: Bitcoin plunged approximately 12% to around $52,500 — its worst single-day loss since February — after the NSA, CISA and the White House National Cyber Director warned on December 2 that AI companies had disclosed discoveries affecting the security of some cryptographic systems. Eight major tech companies including Amazon, Google, Anthropic and OpenAI urged faster migration to post-quantum cryptography. Cloudflare CEO Matthew Prince specifically flagged elliptic-curve systems — the encryption underpinning Bitcoin. Over $2 billion in liquidations followed. The crash accelerated rotation into physical precious metals: gold rallied 2.0% to $3,732 per ounce and silver surged 3.1% to $45.92, compressing the gold-silver ratio toward 81. Brent crude reversed Wednesday's gains, falling 2.5% to $92.94 per barrel after the EIA reported record US crude output of 14.09 million barrels per day — the sixth consecutive weekly record — while the Strategic Petroleum Reserve hit 270.5 million barrels, its lowest since August 1982. In the Strait of Hormuz on Day 277, Iran's Revolutionary Guards reported a tanker exploded after striking a sea mine while exiting on an unauthorized route. The Saudi-led coalition intercepted Houthi cruise missiles and drones targeting Riyadh and the eastern regions. LME base metals were mixed: copper rallied to approximately $5.67 per pound on tight supply, while nickel held near $15,900. CBOT grains gave back Wednesday's short-covering gains: corn flat at 465 cents, wheat fell 0.8% to 589.5 cents, soybeans declined 0.9% to 1,262 cents. Henry Hub natural gas settled up 3% at $3.66 per MMBtu. The November employment report released Friday December 4 showed 64,000 nonfarm payrolls — well below expectations — with the unemployment rate rising to a four-year high, adding to the case for the Fed to pause or slow hikes at the December 8–9 FOMC.",
-    "scoreboardCaption": "Thu 3 Dec session; crypto 24h as of Thu 3 Dec. Ranked best to worst.",
-    "commodleHint": "Bitcoin crashed 12% to approximately $52,500 on fears that AI advances could _____ the elliptic-curve cryptography securing digital assets — the NSA and eight major tech companies urged faster migration to quantum-resistant standards",
-    "commodleAnswer": "CRACK"
+    "date": "Saturday, December 5, 2026",
+    "statusDate": "SAT 5 DEC 2026 · 07:30 IST",
+    "sessionCovered": "Fri, Dec 4 (gold $3,784 (+1.4%) · silver $44.54 (-3.0%) · Brent $92 (-1.4%) · copper $5.55 (-1.6%) · BTC ~$48,000 (-8.6%) · ETH ~$1,520 (-5.0%) · NFP Nov -6K (first contraction since Aug) · 3 tankers struck mines in Hormuz · Day 278 · FOMC Dec 8–9)",
+    "fomc": "Next: 8–9 Dec (25bp hike probability falling sharply after NFP -6K; Nov payrolls -6,000 first contraction since Aug; consensus was +90K; unemployment 4.0%; 10yr yield fell 7bp to 5.02%; policy rate 3.75–4.00%; BTC crash below $50K; gold volatile; Fed path repricing)",
+    "stripNote": "Fri 4 Dec. Friday's session was dominated by a devastating November employment report: the US economy lost 6,000 nonfarm payrolls — the first contraction since August and far below consensus expectations of approximately +90,000. The shock reverberated across all asset classes. Bitcoin's crash deepened as it broke below $50,000 for the first time since February 2024, trading near $48,000 by early evening — extending an eighth consecutive weekly decline with the crypto Fear & Greed index hitting a record low of 4/100. The S&P 500 fell 1.47% to 7,297 and the VIX surged 17% to 21.67. Gold had an extraordinarily volatile session: falling as low as approximately $3,650 in early trade on a firm dollar and risk-off selling, then reversing sharply after the NFP report as markets repriced Fed hiking expectations, closing up approximately 1.4% near $3,784. Silver's rebound from Thursday was erased, falling 3.0% to $44.54 as the gold-silver ratio widened back toward 85. Brent crude settled at $91.63, down 1.4% for a second consecutive daily decline, while WTI settled at $83.15. In the Strait of Hormuz on Day 278, Iran's Revolutionary Guard Navy claimed three tankers struck mines while transiting since Thursday night, though the claims could not be independently verified. A US F-16 crashed near the Strait with the pilot rescued by CENTCOM. LME copper fell 1.6% to approximately $12,229 per tonne. CBOT grains were lower: March corn fell 1.0% to 460.25 cents, March wheat fell approximately 0.8% to 585 cents, and January soybeans eased 0.3% to 1,258 cents. The 10-year Treasury yield fell 7 basis points to 5.02%, adding urgency to the Fed's rate decision at the December 8–9 FOMC meeting — which now takes on critical importance with the labour market contracting for the first time since summer.",
+    "scoreboardCaption": "Fri 4 Dec session; crypto 24h as of Fri 4 Dec. Ranked best to worst.",
+    "commodleHint": "The November employment report delivered a _____ to markets when nonfarm payrolls fell by 6,000 — the first contraction since August — against consensus expectations of +90,000, sending the VIX surging 17% and forcing a wholesale repricing of the Fed's rate path",
+    "commodleAnswer": "SHOCK"
   },
   "overview": [
-    "Thursday's session was dominated by a historic cryptocurrency crash: Bitcoin plunged approximately 12% to around $52,500 — its worst single-day loss since February — after the NSA, CISA and the White House National Cyber Director warned on December 2 that AI companies had disclosed discoveries affecting the security of some cryptographic systems in use. Eight major tech companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement backing the guidance and calling for NIST post-quantum standards to be adopted urgently. Cloudflare CEO Matthew Prince specifically flagged elliptic-curve cryptography, which Bitcoin uses for key ownership. Over $2 billion in liquidations followed, with global crypto market capitalisation falling below $2 trillion. The crash accelerated the rotation into physical precious metals: gold rallied 2.0% to $3,732 per ounce and silver surged 3.1% to $45.92, compressing the gold-silver ratio toward 81. US economic data was mixed: initial jobless claims fell to a nearly 57-year low, but the ISM services report showed weak hiring. Brent crude reversed Wednesday's gains, falling 2.5% to $92.94 per barrel after the EIA reported record US crude output of 14.09 million barrels per day — the sixth consecutive weekly record. The Strategic Petroleum Reserve fell to 270.5 million barrels, its lowest since August 1982.",
-    "In the Strait of Hormuz on Day 277, Iran's Revolutionary Guards reported a tanker exploded after striking a sea mine while exiting the Strait on an unauthorised route — the latest in a string of shipping incidents. The Saudi-led coalition intercepted Houthi cruise missiles and drones targeting Riyadh and the eastern regions, underscoring the broader regional instability. Gulf crude exports remained above 80% of pre-war levels. LME base metals were mixed: copper rallied to approximately $5.67 per pound ($12,500 per tonne) on tight physical supply, while nickel held near $15,900. CBOT grains gave back Wednesday's short-covering gains: March corn was essentially flat at 465 cents, March wheat fell 0.8% to 589.5 cents, and January soybeans declined 0.9% to 1,262 cents. Cobalt held near $44,000 as the DRC export ban, now in its fourth day, continued to constrain supply. Henry Hub natural gas settled up 3% at $3.66 per MMBtu. The November employment report released Friday December 4 showed just 64,000 nonfarm payrolls — well below expectations — with the unemployment rate rising to a four-year high, further complicating the outlook ahead of the December 8–9 FOMC meeting."
+    "Friday's session was dominated by a devastating November employment report: the US economy lost 6,000 nonfarm payrolls — the first contraction since August and far below consensus expectations of approximately +90,000. The shock reverberated across all asset classes. Bitcoin's crash deepened as it broke below $50,000 for the first time since February 2024, trading near $48,000 by early evening — extending an eighth consecutive weekly decline with the crypto Fear & Greed index hitting a record low of 4/100 on CoinMarketCap. The S&P 500 fell 1.47% to 7,297 and the VIX surged 17% to 21.67. Gold had an extraordinarily volatile session: falling as low as approximately $3,650 in early trade on a firm dollar and global tech selloff, then reversing sharply after the NFP report as markets repriced Fed hiking expectations, closing up approximately 1.4% near $3,784. Silver's Thursday rebound was entirely erased, falling 3.0% to $44.54 as the gold-silver ratio widened back toward 85. Brent crude settled at $91.63, down 1.4% for a second consecutive daily decline, while WTI settled at $83.15 — record US output of 14.09 million barrels per day and the demand shock from the NFP miss overwhelming the ongoing Strait of Hormuz supply risks. The 10-year Treasury yield fell 7 basis points to 5.02%.",
+    "In the Strait of Hormuz on Day 278, Iran's Revolutionary Guard Navy claimed three tankers struck mines while transiting since Thursday night — marking the most significant mine incident since the crisis began — though the claims could not be independently verified by AP. Two additional tankers reportedly turned back toward the Persian Gulf. Separately, a US F-16 crashed near the Strait with the pilot rescued by CENTCOM, and the broader regional instability continued with Houthi missile and drone attacks. Gulf crude exports remained above 80% of pre-war levels. LME base metals fell broadly: copper dropped 1.6% to approximately $12,229 per tonne ($5.55 per pound), while nickel, tin and zinc all declined 1.5–2% on the demand-shock signal from the NFP. CBOT grains were lower: March corn fell 1.0% to 460.25 cents, March wheat fell approximately 0.8% to 585 cents, and January soybeans eased 0.3% to 1,258 cents. Cobalt held near $44,000 as the DRC export ban entered its fifth day. The December 8–9 FOMC meeting now takes on critical importance: with the labour market contracting for the first time since summer and the unemployment rate steady at 4.0%, the probability of a 25bp hike — previously near 92% — has fallen sharply, and markets are debating whether the Fed may hold or even signal a pivot."
   ],
   "watchItems": [
     {
-      "title": "Bitcoin crashes 12% after NSA warns AI discoveries threaten cryptographic systems — worst day since February",
-      "text": "Bitcoin plunged approximately 12% to around $52,500 on Thursday — its worst single-day loss since February and its lowest level since August 2024. The crash was triggered by a December 2 joint statement from the NSA, CISA and the White House National Cyber Director warning that AI companies had disclosed discoveries affecting the security of some cryptographic systems. The agencies urged faster migration to post-quantum cryptography. Eight major tech companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement backing the guidance. Cloudflare CEO Matthew Prince specifically flagged elliptic-curve systems, which Bitcoin uses for key ownership. Over $2 billion in liquidations followed. Bitcoin developer Hunter Beast, author of BIP-360 (a quantum-resistant proposal), disclosed he had sold some holdings. Several dormant Satoshi-era addresses from 2009 began moving coins to newer wallets. Bitcoin Core developers have promised quantum-fix proposals by the end of January 2027. A joint statement from the agencies noted the discoveries do not present an 'immediate and widespread threat' to cryptography currently in use."
+      "title": "US economy loses 6,000 jobs in November — first NFP contraction since August sends shockwaves ahead of FOMC",
+      "text": "The November employment report released Friday December 4 showed nonfarm payrolls fell by 6,000 — the first contraction since August and dramatically below consensus expectations of approximately +90,000. The unemployment rate held at 4.0%. The S&P 500 fell 1.47% to 7,297, the VIX surged 17% to 21.67, and the 10-year Treasury yield fell 7 basis points to 5.02%. Gold had an extraordinarily volatile session: falling as low as $3,650 in early trade before reversing sharply to close up 1.4% near $3,784 as markets repriced Fed hiking expectations. The probability of a 25bp hike at the December 8–9 FOMC — previously near 92% — has fallen sharply. The NFP shock raises the stakes: the Fed now faces contracting employment, elevated inflation, and a Strait of Hormuz crisis simultaneously."
     },
     {
-      "title": "Gold surges 2% to $3,732 as crypto crash drives historic rotation into physical precious metals",
-      "text": "Gold rallied 2.0% to $3,732 per ounce on Thursday — its strongest daily gain in weeks — as Bitcoin's 12% crash drove a sharp rotation from digital into physical safe-haven assets. Silver surged 3.1% to $45.92, compressing the gold-silver ratio toward 81. The move was supported by mixed US economic data: initial jobless claims fell to a nearly 57-year low, but the ISM services report showed weak hiring, reinforcing expectations that the Fed may slow the pace of hikes. Phillip Streible of Blue Line Futures noted that Bitcoin and altcoins were being reallocated into traditional real assets. The precious metals rally came despite a Nasdaq gain of 0.3%, suggesting the rotation was specifically out of crypto and into metals rather than a broader risk-off move. November nonfarm payrolls released Friday showed 64,000 jobs — well below expectations — adding to the near-term bull case for gold ahead of the December 8–9 FOMC."
+      "title": "Bitcoin crashes below $50,000 for the first time since February 2024 — Fear & Greed hits record low of 4/100",
+      "text": "Bitcoin broke below $50,000 on Friday December 4 for the first time since February 2024, trading near $48,000 by early evening — down approximately 8.6% on the session. The CoinMarketCap crypto Fear & Greed index hit a record low of 4/100, the lowest in its published history. Bitcoin has now declined for eight consecutive weeks, losing over 60% from its October 2025 all-time high of $126,080. Ethereum fell to approximately $1,520, down 5.0%. US spot Bitcoin ETFs saw record $6.2 billion in net outflows in November. The crash continued to be driven by quantum computing fears, the broader risk-off environment, and the November NFP shock. Ethereum developers reportedly shelved a major anti-censorship feature for the Hegotá upgrade, shifting focus toward quantum-resistant signatures. Polymarket showed 92.8% probability that Bitcoin would be below $50,000 on December 5."
     },
     {
-      "title": "Record US crude output at 14.09 million bpd sends Brent down 2.5% — SPR hits lowest since 1982",
-      "text": "Brent crude fell 2.5% to $92.94 per barrel on Thursday as record US crude production overwhelmed ongoing Strait of Hormuz supply risks. The EIA reported domestic output at 14.09 million barrels per day — the sixth consecutive weekly record. US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to November 27. Refined fuel stocks also increased. The US Strategic Petroleum Reserve fell 3 million barrels to 270.5 million, its lowest since August 1982, as the government continued releasing emergency oil to ease price impacts from Middle East disruptions. WTI settled at $84.36, down 3.0%. Mizuho's Bob Yawger cited record output plus rising inventories as the proximate cause. The IEA expects global supply to exceed demand in Q4 as Middle Eastern exports recover faster than consumption. Russia's petrol output fell 24% in November from October due to Ukrainian drone attacks on refineries."
+      "title": "Iran claims three tankers struck mines in Strait of Hormuz — most significant mine incident since crisis began",
+      "text": "Iran's Revolutionary Guard Navy claimed on Friday December 4 that three tankers struck mines while transiting the Strait of Hormuz since Thursday night, causing fires and explosions. AP could not independently verify the claims. Two additional tankers travelling alongside reportedly turned back toward the Persian Gulf. The incidents — if confirmed — would mark the most significant mine episode since the Hormuz crisis began in March 2026. Separately, a US F-16 crashed near the Strait with the pilot rescued by CENTCOM, adding to the military complexity. The crisis is now on Day 278 with no diplomatic resolution in sight. Oil continued lower despite the escalation: Brent settled at $91.63, down 1.4%, as record US production and the NFP demand shock overwhelmed supply fears. Iran's vessel blacklist stands at approximately 270 ships."
     },
     {
-      "title": "Tanker explodes after hitting mine exiting Hormuz — Houthi missiles intercepted over Riyadh",
-      "text": "The Strait of Hormuz crisis continued to escalate on Day 277. Iran's Revolutionary Guards reported a tanker exploded after striking a sea mine while exiting the Strait on an unauthorised route — the latest in a string of incidents following the LNG carrier Glasgow attack on December 2 and the crude tanker Leader drone strike on December 1. Separately, the Saudi-led coalition intercepted Houthi cruise missiles and drones targeting Riyadh and the eastern regions, expanding the zone of conflict beyond the Strait itself. Iran's vessel blacklist stands at approximately 270 ships. Gulf crude, condensate and refined product exports remained above 80% of pre-war levels in November. Western ministers meeting on Friday December 4 are due to consider expanded inspections of Russia's shadow-fleet tankers. The crisis has now entered its tenth month with no diplomatic resolution in sight."
+      "title": "FOMC December 8–9 becomes the most consequential meeting in months as Fed faces contracting labour market",
+      "text": "The December 8–9 FOMC meeting — just three days away — has become the most consequential in months after Friday's shocking -6,000 NFP report. The Fed was widely expected to deliver a 25bp rate hike to 4.00–4.25%, but the first jobs contraction since August has forced a wholesale repricing. Markets now face a trilemma: the labour market is contracting, the Strait of Hormuz crisis keeps energy prices elevated (Brent still above $91), and the crypto crash is raising systemic concerns about the digital asset ecosystem. The 10-year Treasury yield's 7bp decline to 5.02% suggests bond markets are pulling forward rate-cut expectations. Gold's intraday reversal from $3,650 to $3,784 on Friday — a $134 swing — was itself a vote on the Fed's next move. Fed officials enter their blackout period having last spoken when the market still expected a hike with near-certainty."
     }
   ],
   "desk": [
     {
       "id": "gold",
       "name": "Gold",
-      "v": "$3,732",
+      "v": "$3,784",
       "u": "/oz",
-      "day": 1.8,
-      "m": "2nd consecutive daily gain · BTC crash drove rotation into physical metals · ISM services hiring weak · initial claims 57-yr low · G/S ratio compressed to ~81 · FOMC Dec 8–9 · NFP Nov 64K",
-      "tag": "Strong",
-      "sum": "Gold rallied 1.8% to $3,732 per ounce on Thursday — its strongest daily gain in weeks — as Bitcoin's 12% crash on quantum/AI security fears drove a sharp rotation from digital into physical safe-haven assets. The move was reinforced by mixed US economic data: initial jobless claims fell to a nearly 57-year low, but ISM services showed weak hiring. The November nonfarm payrolls report released Friday showed just 64,000 jobs, further supporting the case for the Fed to slow hikes. The gold-silver ratio compressed toward 81 as silver outperformed. Key support at $3,700; resistance at $3,760–$3,780.",
-      "src": "Longbridge · Kitco · WGC · Reuters",
+      "day": 1.4,
+      "m": "Extraordinarily volatile session · fell to ~$3,650 intraday on strong dollar · reversed sharply on NFP -6K · closed up ~1.4% · G/S ratio widened to ~85 · 10yr fell 7bp to 5.02% · FOMC Dec 8–9 repricing",
+      "tag": "Volatile",
+      "sum": "Gold had an extraordinarily volatile session on Friday, falling as low as approximately $3,650 in early trade as a firm dollar and global tech selloff hammered precious metals, then reversing sharply after the November NFP report showed the economy lost 6,000 jobs — far below consensus of +90,000. Gold closed up approximately 1.4% near $3,784 per ounce as markets repriced Fed hiking expectations. The 10-year Treasury yield fell 7 basis points to 5.02%. The intraday range of approximately $134 was the widest in weeks. Key support at $3,650 (intraday low); resistance at $3,820.",
+      "src": "Kitco · USAGOLD · Reuters · Rio Times",
       "srcUrl": "https://www.gotcommodities.com/gold"
     },
     {
       "id": "silver",
       "name": "Silver",
-      "v": "$45.92",
+      "v": "$44.54",
       "u": "/oz",
-      "day": 3.1,
-      "m": "Outperformed gold for 3rd straight session · G/S ratio compressed to ~81 from 82.4 · BTC crash rotation into metals · silver's higher beta amplifying · industrial demand underpins",
-      "tag": "Strong",
-      "sum": "Silver surged 3.1% to $45.92 per ounce on Thursday, outperforming gold as the gold-silver ratio compressed toward 81 from 82.4. The Bitcoin crash drove aggressive rotation into physical precious metals, and silver's higher beta amplified the move. Silver has now rallied for three consecutive sessions to open December after November's steep decline. The ISM services weak hiring print further supported the precious metals complex. Key support at $45; resistance at $47.",
-      "src": "Longbridge · Kitco · Reuters",
+      "day": -3.0,
+      "m": "Thursday's 3.1% rally entirely erased · fell to session low ~$43.50 in London · G/S ratio widened from ~81 back to ~85 · failed to hold $45 support · industrial demand concerns on NFP -6K",
+      "tag": "Weak",
+      "sum": "Silver fell 3.0% to $44.54 per ounce on Friday, entirely erasing Thursday's 3.1% rally. Silver underperformed gold sharply as its industrial demand component weighed on prices after the shocking -6,000 NFP report signalled a weakening economy. The London open saw silver drop to approximately $43.50, down 6.2% from Thursday's close, before recovering modestly. The gold-silver ratio widened from approximately 81 back toward 85. Key support at $43.50 (session low); resistance at $46.",
+      "src": "Kitco · USAGOLD · Reuters · Rio Times",
       "srcUrl": "https://www.gotcommodities.com/silver"
     },
     {
       "id": "oil",
       "name": "Oil",
-      "v": "$93",
+      "v": "$92",
       "u": "Brent Feb /bbl",
-      "day": -2.5,
-      "m": "Feb front-month $92.94 · WTI $84.36 (-3.0%) · record US output 14.09M bpd (6th straight weekly record) · SPR 270.5M bbl (lowest since Aug 1982) · crude stocks +3.3M bbl · IEA: supply > demand in Q4 · Russia petrol output -24% MoM · Hormuz Day 277",
+      "day": -1.4,
+      "m": "Feb front-month $91.63 · WTI $83.15 (-1.4%) · 2nd consecutive daily decline · Brent intraday low $90.02 · record US output 14.09M bpd · NFP -6K demand shock · SPR 270.5M bbl · nat gas storage -24 Bcf · Hormuz Day 278 · 3 tankers struck mines",
       "tag": "Soft",
-      "sum": "Brent crude fell 2.5% to $92.94 per barrel on Thursday, reversing Wednesday's gains, while WTI settled at $84.36, down 3.0%. Record US crude production of 14.09 million barrels per day — the sixth consecutive weekly record — overwhelmed Strait of Hormuz supply fears. US crude inventories rose 3.3 million barrels to 422.2 million. The Strategic Petroleum Reserve fell to 270.5 million barrels, its lowest since August 1982. Mizuho cited record output plus rising inventories. The IEA expects global supply to exceed demand in Q4. Russia's petrol output fell 24% in November from October due to Ukrainian drone attacks on refineries. Brent's 52-week range is $58.66 to $120.88.",
-      "src": "Nation Thailand · Reuters · ICE · EIA",
+      "sum": "Brent crude settled at $91.63 per barrel on Friday, down 1.4% for a second consecutive daily decline, while WTI settled at $83.15, down 1.4%. Brent hit an intraday low of $90.02 — briefly touching below $90 for the first time in a week. Record US crude production of 14.09 million barrels per day continued to overwhelm Strait of Hormuz supply fears, and the shocking -6,000 NFP report added demand-destruction concerns. US crude inventories rose 3.3 million barrels to 422.2 million. The SPR remains at 270.5 million barrels, its lowest since August 1982. Despite Iran claiming three tankers struck mines on Day 278, oil could not hold above $92.",
+      "src": "EnergyNow · Library Estate · DTN · Reuters · ICE · EIA",
       "srcUrl": "https://www.gotcommodities.com/oil"
     },
     {
       "id": "copper",
       "name": "Copper",
-      "v": "$5.67",
+      "v": "$5.55",
       "u": "/lb",
-      "day": 1.4,
-      "m": "LME ~$12,500/t · 3rd consecutive daily gain · Asia stock outflows pointing to tight supply · LME stocks near 352,000t · copper intraday high $12,567 · still down ~14% QTD · dollar easing supportive",
-      "tag": "Firm",
-      "sum": "Copper rallied 1.4% to approximately $5.67 per pound ($12,500 per tonne LME) on Thursday, posting a third consecutive daily gain as the recovery from November's rout continued. Reuters cited a tech rebound and Asia stock outflows pointing to tight physical supply as drivers. LME copper hit an intraday high of approximately $12,567 per tonne. LME copper stocks remain near 352,000 tonnes. The dollar continued to ease after mixed US economic data, providing support for dollar-denominated commodities. Key support at $5.55/lb; resistance at $5.75/lb.",
-      "src": "Brecorder · Reuters · Longbridge · LME · Fastmarkets",
+      "day": -1.6,
+      "m": "LME ~$12,229/t · gave back Thu gains · NFP -6K demand-shock signal · still down ~16% QTD · dollar eased 0.12% but not enough to offset risk-off · cathode import premium $405/t · China inventories 35,000t (from 433,000t in Mar)",
+      "tag": "Soft",
+      "sum": "Copper fell 1.6% to approximately $5.55 per pound ($12,229 per tonne LME) on Friday, giving back Thursday's gains as the shocking -6,000 NFP report sent a demand-shock signal through the base metals complex. The dollar eased 0.12% but not enough to offset the risk-off environment. China cathode import premiums remain elevated at $405 per tonne, and Chinese inventories have drawn down sharply to 35,000 tonnes from 433,000 tonnes in March. Key support at $5.45/lb ($12,000/t); resistance at $5.65/lb.",
+      "src": "Bloomberg · Library Estate · LME · Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/copper"
     },
     {
@@ -86,94 +86,94 @@
       "v": "$152",
       "u": "/t Newcastle",
       "day": null,
-      "m": "Flat at $152 · Brent -2.5% but energy complex still elevated · tanker mine explosion Dec 3 · LNG supply crisis intact · up ~42% YTD · Hormuz Day 277 · Asia thermal coal demand robust",
+      "m": "Flat at $152 · Brent -1.4% but energy complex still elevated · 3 tankers struck mines Dec 4 · LNG supply crisis intact · up ~42% YTD · Hormuz Day 278 · Asia thermal coal demand robust",
       "tag": "Firm",
-      "sum": "Newcastle coal holds at approximately $152 per tonne. The broader energy complex remains elevated despite Thursday's oil pullback, with Brent still near $93. The continued Strait of Hormuz crisis — Day 277 with a tanker mine explosion on December 3 — reinforces the LNG supply disruption that underpins thermal coal demand across Asia. Coal is up approximately 42% year to date. The IEA's coal mid-year update noted Asian demand remains structurally elevated by the LNG shortfall.",
+      "sum": "Newcastle coal holds at approximately $152 per tonne. The broader energy complex remains elevated despite Brent's decline to $91.63 on Friday. The continued Strait of Hormuz crisis — Day 278 with three tankers reportedly striking mines on December 4 — reinforces the LNG supply disruption that underpins thermal coal demand across Asia. Coal is up approximately 42% year to date. The IEA's coal mid-year update noted Asian demand remains structurally elevated by the LNG shortfall.",
       "src": "Trading Economics · ICE · IEA",
       "srcUrl": "https://www.gotcommodities.com/coal"
     },
     {
       "id": "platinum",
       "name": "Platinum",
-      "v": "$1,355",
+      "v": "$1,310",
       "u": "/oz",
-      "day": 1.4,
-      "m": "Recovered with PM complex · BTC crash rotation into metals · 3rd consecutive daily gain · Nov -11% · all-time high $2,924 in Jan 2026 · SA supply constrained · hydrogen demand structural",
-      "tag": "Firm",
-      "sum": "Platinum gained approximately 1.4% to $1,355 per ounce on Thursday, rising with the broader precious metals complex as the Bitcoin crash drove rotation into physical metals. This marks a third consecutive daily gain, extending the recovery from November's 11% decline — a sharp correction from January 2026's all-time high of $2,924. South African mine supply remains constrained, and hydrogen electrolysis demand provides structural long-term support. The move was more modest than gold (+1.8%) and silver (+3.1%) but confirms the precious metals recovery trend. Key support at $1,330; resistance at $1,375.",
-      "src": "USAGOLD · Trading Economics · Reuters · WPIC",
+      "day": -3.3,
+      "m": "Gave back 3 days of gains · industrial demand concerns on NFP -6K · down ~55% from Jan 2026 ATH $2,924 · SA supply constrained · hydrogen demand structural · FXEmpire: weak vehicle demand limiting gains",
+      "tag": "Weak",
+      "sum": "Platinum fell approximately 3.3% to $1,310 per ounce on Friday, giving back several days of gains as the shocking -6,000 NFP report raised industrial demand concerns. Platinum's dual precious-industrial nature left it exposed: while gold rallied after the NFP shock, platinum's catalytic converter and industrial applications weighed on the recovery. The metal is now down approximately 55% from its January 2026 all-time high of $2,924. FX Empire noted weak vehicle demand continues to cap the rebound. South African mine supply remains constrained. Key support at $1,260; resistance at $1,360.",
+      "src": "FX Empire · Trading Economics · Reuters · WPIC",
       "srcUrl": "https://www.gotcommodities.com/platinum"
     },
     {
       "id": "palladium",
       "name": "Palladium",
-      "v": "$960",
+      "v": "$935",
       "u": "/oz",
-      "day": 0.5,
-      "m": "Consolidation after Wed's 6.7% surge · opened higher but faded to close near session low · BTC crash rotation modest for Pd · EV transition headwind persists · ~$920 support held",
-      "tag": "Mixed",
-      "sum": "Palladium edged up approximately 0.5% to $960 per ounce on Thursday, consolidating after Wednesday's 6.7% surge. March palladium futures opened higher near $965 but faded through the session, closing near its daily low. The Bitcoin crash rotation into precious metals was more muted for palladium than for gold and silver, reflecting the structural EV-transition headwind on catalytic converter demand. The $920 level that was reclaimed on Wednesday held as support. Key support at $940; resistance at $980.",
-      "src": "USAGOLD · Trading Economics · Reuters · GoldStock Canada",
+      "day": -2.6,
+      "m": "NFP -6K hit auto demand narrative · Wednesday's 6.7% surge now fully reversed · EV transition headwind persists · FXEmpire: monthly close below $850 opens drop to $450–500",
+      "tag": "Weak",
+      "sum": "Palladium fell approximately 2.6% to $935 per ounce on Friday, nearly fully reversing Wednesday's 6.7% surge. The shocking -6,000 NFP report directly hit the auto demand narrative, as palladium's primary use is in catalytic converters for internal combustion engines. FX Empire warned that a monthly close below $850 could open a drop toward $450–500. The EV transition headwind persists structurally. Key support at $900 (critical pivot zone); resistance at $960.",
+      "src": "FX Empire · Trading Economics · Reuters",
       "srcUrl": "https://www.gotcommodities.com/palladium"
     },
     {
       "id": "hormuz",
       "name": "Hormuz Terminal",
       "v": "Closed",
-      "u": "Day 277 · tanker mine explosion Dec 3",
+      "u": "Day 278 · 3 tankers struck mines Dec 4",
       "day": null,
-      "m": "Day 277 · tanker exploded after hitting mine Dec 3 · Houthi cruise missiles intercepted over Riyadh · Glasgow LNG carrier struck Dec 2 · Leader tanker droned Dec 1 · Iran threatens regional energy facilities · ~270 vessels blacklisted · 3 US carriers in Gulf · Brent $93",
+      "m": "Day 278 · Iran claims 3 tankers struck mines since Thu night · 2 tankers turned back · AP could not verify claims · US F-16 crashed near Strait, pilot rescued · CENTCOM sea drone strike · ~270 vessels blacklisted · 3 US carriers in Gulf · Brent $92",
       "tag": "Critical",
-      "sum": "The Strait of Hormuz crisis continues on Day 277 with further escalation. Iran's Revolutionary Guards reported a tanker exploded after striking a sea mine while exiting the Strait on an unauthorised route on December 3 — the third tanker incident in three days following the LNG carrier Glasgow projectile strike on December 2 and the crude tanker Leader drone attack on December 1. Separately, the Saudi-led coalition intercepted Houthi cruise missiles and drones targeting Riyadh and the eastern regions, expanding the conflict beyond the Strait. Gulf exports remained above 80% of pre-war levels in November. Iran's vessel blacklist stands at approximately 270 ships. Western ministers meeting December 4 to discuss expanded Russia shadow-fleet inspections.",
-      "src": "gCaptain · UKMTO · Reuters · Saudi Gazette · Shafaq News",
+      "sum": "The Strait of Hormuz crisis continued to escalate on Day 278. Iran's Revolutionary Guard Navy claimed three tankers struck mines while transiting since Thursday night — the most significant mine incident since the crisis began in March 2026 — though AP could not independently verify the claims. Two additional tankers reportedly turned back toward the Persian Gulf. A US F-16 crashed near the Strait with the pilot rescued by CENTCOM, and the broader regional instability continued. Gulf crude exports remained above 80% of pre-war levels. Iran's vessel blacklist stands at approximately 270 ships. Oil continued lower despite the escalation, with record US production overwhelming supply fears.",
+      "src": "AP · KSAT · gCaptain · UKMTO · Reuters",
       "srcUrl": "https://www.gotcommodities.com/hormuzterminal"
     },
     {
       "id": "corn",
       "name": "Corn",
-      "v": "465¢",
+      "v": "460¢",
       "u": "/bu Mar",
-      "day": 0.0,
-      "m": "March contract · flat on session · short-covering exhausted · oil -2.5% · ethanol margins narrowing · harvest complete · USDA Nov yield 179.6 bu/acre · NFP 64K Dec 4",
-      "tag": "Steady",
-      "sum": "March corn was essentially flat at 465 cents per bushel on Thursday, gaining just one-quarter of a cent as the short-covering rally from the prior two sessions lost momentum. Oil's 2.5% decline was modestly negative for ethanol economics. US harvest is complete. The November jobs report released Friday showed 64,000 nonfarm payrolls — below expectations — which could weigh on the demand outlook. The FOMC meeting December 8–9 frames the near-term macro backdrop. Key support at 458 cents (March); resistance at 472 cents.",
-      "src": "Brownfield · CME · Barchart · Library Estate",
+      "day": -1.0,
+      "m": "March contract · closed $4.60¼ · down 4.75¢ · week: down 2.75¢ · NFP -6K demand-side negative · harvest 97% complete · May corn $4.69¾ · CFTC: managed-money net short deepened 12,588 to 85,425",
+      "tag": "Soft",
+      "sum": "March corn closed at 460.25 cents per bushel on Friday, down 4.75 cents (-1.0%) as the shocking -6,000 NFP report added demand-side concerns to the grains complex. The May contract settled at $4.69¾. US corn harvest is 97% complete. The CFTC Commitments of Traders report (as of Tuesday December 1) showed managed-money corn net short positions deepened by 12,588 to 85,425 contracts. Key support at 456 cents (March); resistance at 468 cents.",
+      "src": "Library Estate · DTN · CME · CFTC",
       "srcUrl": "https://www.gotcommodities.com/corn"
     },
     {
       "id": "wheat",
       "name": "Wheat",
-      "v": "590¢",
+      "v": "585¢",
       "u": "/bu Mar",
-      "day": -0.6,
-      "m": "March contract · gave back Wednesday gains · down 3.5¢ · winter wheat 91% emerged · condition 57% G/E · SovEcon: Russia 36Mt · Argentine harvest est. 23.4Mt",
-      "tag": "Mixed",
-      "sum": "March SRW wheat fell 0.6% to 589.5 cents per bushel on Thursday, giving back Wednesday's short-covering gains with a 3.5-cent decline. US winter wheat is 91% emerged with condition rated 57% good to excellent. Buenos Aires Grain Exchange estimates the Argentine wheat crop at 23.4 million tonnes, down from 27.8 million last season. SovEcon's Russian wheat export estimate of 36 million tonnes remains below the USDA forecast. Key support at 582 cents (March); resistance at 598 cents.",
-      "src": "Brownfield · CME · Barchart · USDA · Library Estate",
+      "day": -0.8,
+      "m": "March contract · closed ~$5.84½ · down ~5¢ · week: down 6.5¢ · KC March $6.27 (-6.25¢) · winter wheat 91% emerged · condition 57% G/E · Argentina crop est. 23.4Mt · SovEcon Russia 36Mt",
+      "tag": "Soft",
+      "sum": "March SRW wheat fell approximately 0.8% to around 584.5 cents per bushel on Friday, down approximately 5 cents. Kansas City March wheat fell 6.25 cents to $6.27. The NFP shock added macro pressure on top of the bearish demand signal. US winter wheat is 91% emerged with condition rated 57% good to excellent. Statistics Canada reported 2026-27 wheat production at 37.3 million tonnes, down from 40.6 million in 2025-26. Key support at 578 cents (March); resistance at 598 cents.",
+      "src": "Library Estate · DTN · CME · Statistics Canada",
       "srcUrl": "https://www.gotcommodities.com/wheat"
     },
     {
       "id": "soybean",
       "name": "Soybean",
-      "v": "1,262¢",
+      "v": "1,258¢",
       "u": "/bu Jan",
-      "day": -0.9,
-      "m": "Jan contract · down 11.25¢ on session · gave back Wednesday gains · export commitments ~80% above YoY · Conab: Brazil 181.6Mt · soybean meal -$7.80 · oil -48 pts",
-      "tag": "Soft",
-      "sum": "January soybeans fell 0.9% to 1,262 cents per bushel on Thursday, declining 11.25 cents as the grains complex gave back Wednesday's short-covering gains. Soybean meal fell $7.80 to $352.90, and soybean oil dropped 48 points. Export demand fundamentals remain intact — US soybean export commitments are approximately 80% above year-ago levels. Conab estimates the Brazilian 2026/27 soybean crop at approximately 181.6 million tonnes. Oil's 2.5% decline weighed on the oilseed complex. Key support at 1,245 cents; resistance at 1,280 cents.",
-      "src": "Brownfield · CME · Barchart · USDA · Conab · Library Estate",
+      "day": -0.3,
+      "m": "Jan contract · closed $12.58 · down 4¢ · week: down 8.25¢ · March $12.59 (-5.5¢) · export commitments ~80% above YoY · Conab Brazil 181.6Mt · CFTC: managed-money net long up 18,657 to 146,347",
+      "tag": "Mixed",
+      "sum": "January soybeans fell 0.3% to 1,258 cents per bushel on Friday, declining 4 cents. March soybeans fell 5.5 cents to $12.59. The decline was modest compared to corn and wheat, supported by strong export demand — US soybean export commitments remain approximately 80% above year-ago levels. The CFTC report showed managed-money net long positions rose 18,657 to 146,347 contracts, the most bullish positioning of the CBOT grains complex. Key support at 1,244 cents; resistance at 1,290 cents.",
+      "src": "Library Estate · DTN · CME · CFTC · Conab",
       "srcUrl": "https://www.gotcommodities.com/soybean"
     },
     {
       "id": "crypto",
       "name": "Cryptocurrencies",
-      "v": "$52,500",
+      "v": "$48,000",
       "u": "BTC",
-      "day": -11.8,
-      "m": "ETH ~$1,600 (-4.0%) · BTC crashed to 8-month low on quantum/AI fears · NSA warned Dec 2 · 8 tech companies backed guidance · Cloudflare CEO flagged elliptic-curve · >$2B liquidations · crypto market cap below $2T · Satoshi-era wallets moving · BTC Core: quantum-fix proposals by Jan 2027 · 58.3% below ATH $126,080",
+      "day": -8.6,
+      "m": "ETH ~$1,520 (-5.0%) · BTC crashed below $50K for first time since Feb 2024 · 8th consecutive weekly decline · Fear & Greed 4/100 record low · >$1.79B liquidations Fri · record $6.2B ETF outflows in Nov · BTC >60% below ATH $126,080 · Polymarket: 92.8% chance sub-$50K · Ethereum shelved anti-censorship feature for quantum-resistant work",
       "tag": "Weak",
-      "sum": "Bitcoin crashed approximately 12% to around $52,500 on Thursday — its worst single-day loss since February and its lowest since August 2024 — after the NSA, CISA and the White House National Cyber Director warned that AI companies had disclosed discoveries affecting the security of cryptographic systems. Eight major tech companies issued a joint statement urging faster migration to post-quantum cryptography. Cloudflare CEO Matthew Prince specifically flagged elliptic-curve systems used by Bitcoin. Over $2 billion in liquidations followed. Several dormant Satoshi-era addresses began moving coins to newer wallets. Bitcoin Core developers promised quantum-fix proposals by January 2027. BTC is now 58.3% below its October 2025 ATH of $126,080. Ethereum fell 4.0% to approximately $1,600.",
-      "src": "CoinDesk · Motley Fool · Forbes · Euronews · NBC News",
+      "sum": "Bitcoin crashed below $50,000 for the first time since February 2024, trading near $48,000 by early evening — down approximately 8.6% on the session and extending an eighth consecutive weekly decline. The CoinMarketCap crypto Fear & Greed index hit a record low of 4/100. Over $1.79 billion in liquidations occurred on Friday alone. US spot Bitcoin ETFs saw record $6.2 billion in net outflows in November. Bitcoin is now more than 60% below its October 2025 all-time high of $126,080. Ethereum fell to approximately $1,520, down 5.0%. Ethereum developers reportedly shelved a major anti-censorship feature for the Hegotá upgrade, shifting focus toward quantum-resistant signatures. Polymarket showed 92.8% probability of BTC being below $50,000 on December 5.",
+      "src": "Yahoo Finance · Motley Fool · CoinDesk · CoinGlass · Polymarket",
       "srcUrl": "https://www.gotcommodities.com/cryptocurrencies"
     },
     {
@@ -182,10 +182,10 @@
       "v": "$28",
       "u": "/MMBtu JKM",
       "day": null,
-      "m": "JKM holds near 4-year high ~$28 · winter demand season · tanker mine explosion Dec 3 · Glasgow LNG carrier struck Dec 2 · Henry Hub $3.66 (+3%) · QatarEnergy FM continues · Hormuz Day 277",
+      "m": "JKM holds near 4-year high ~$28 · winter demand season · 3 tankers struck mines Dec 4 · Henry Hub ~$3.61 (-1.5%) · QatarEnergy FM continues · Hormuz Day 278",
       "tag": "Firm",
-      "sum": "The Asian LNG spot JKM holds near $28 per MMBtu at close to a four-year high. The Strait of Hormuz crisis continues to threaten LNG supply chains: on December 3 a tanker exploded after hitting a mine, one day after the LNG carrier Glasgow was struck by a projectile. Henry Hub natural gas settled up 3% at $3.66 per MMBtu on Thursday. QatarEnergy's force majeure extends through at least end-December 2026. Asia remains in peak winter demand season. The Strait handled roughly one-fifth of global LNG trade before the war.",
-      "src": "S&P Global Platts · gCaptain · Global LNG Hub · Trading Economics",
+      "sum": "The Asian LNG spot JKM holds near $28 per MMBtu at close to a four-year high. The Strait of Hormuz crisis continued to escalate: Iran claimed three tankers struck mines on December 4 while two others turned back. Henry Hub natural gas eased approximately 1.5% to around $3.61 per MMBtu on Friday. QatarEnergy's force majeure extends through at least end-December 2026. Asia remains in peak winter demand season. Natural gas storage drew down 24 Bcf to 3,834 Bcf.",
+      "src": "S&P Global Platts · gCaptain · Library Estate · Trading Economics",
       "srcUrl": "https://tradingeconomics.com/commodity/lng"
     },
     {
@@ -194,9 +194,9 @@
       "v": "$1,200",
       "u": "/t CFR SE Asia",
       "day": null,
-      "m": "FOB Kuwait ~$765 · Hormuz Day 277 · tanker mine explosion Dec 3 · nickel HPAL: each $100/t sulfur rise adds ~$1,000/t to costs · 600,000t battery-nickel capacity at risk · ~270 vessels blacklisted",
+      "m": "FOB Kuwait ~$765 · Hormuz Day 278 · 3 tankers struck mines Dec 4 · nickel HPAL: each $100/t sulfur rise adds ~$1,000/t to costs · 600,000t battery-nickel capacity at risk · ~270 vessels blacklisted",
       "tag": "Critical",
-      "sum": "Sulfur remains elevated at approximately $1,200 per tonne CFR Southeast Asia. The Strait of Hormuz crisis on Day 277 — with a tanker mine explosion on December 3 and the Glasgow LNG carrier strike on December 2 — adds further risk to Middle Eastern sulfur logistics. The sulfur price surge continues to cascade: each $100/t rise adds approximately $1,000/t to Indonesian HPAL nickel production costs, and Wood Mackenzie puts more than 600,000 tonnes of battery-nickel capacity at risk. Canada may overtake Saudi Arabia as top sulfur supplier by 2027 as Hormuz diversions persist.",
+      "sum": "Sulfur remains elevated at approximately $1,200 per tonne CFR Southeast Asia. The Strait of Hormuz crisis on Day 278 — with Iran claiming three tankers struck mines on December 4 — adds further risk to Middle Eastern sulfur logistics. The sulfur price surge continues to cascade: each $100/t rise adds approximately $1,000/t to Indonesian HPAL nickel production costs, and Wood Mackenzie puts more than 600,000 tonnes of battery-nickel capacity at risk. Canada may overtake Saudi Arabia as top sulfur supplier by 2027 as Hormuz diversions persist.",
       "src": "SMM · Argus Media · Red Door Research · Wood Mackenzie",
       "srcUrl": "https://www.argusmedia.com/en/news/sulphur"
     },
@@ -206,9 +206,9 @@
       "v": "$358",
       "u": "/t MOP CFR Brazil",
       "day": null,
-      "m": "BPC India $383 CFR · China benchmark ~$348 · grains gave back Dec 3 gains · corn flat · wheat -0.6% · soybeans -0.9% · NFP 64K may weigh on demand outlook",
+      "m": "BPC India $383 CFR · China benchmark ~$348 · grains lower Dec 4 · corn -1.0% · wheat -0.8% · soybeans -0.3% · NFP -6K may weigh on ag demand outlook",
       "tag": "Steady",
-      "sum": "Muriate of potash (MOP) CFR Brazil holds at approximately $358 per tonne. BPC's India contract remains approximately $25 above China's 2026 benchmark at $383 per tonne CFR. CBOT grains gave back Wednesday's gains on Thursday — corn flat, wheat -0.6%, soybeans -0.9% — which dampened the near-term demand signal for fertilisers. The November payrolls report released Friday (64,000 jobs) may further weigh on the demand outlook. Belarus and Russia still account for about 40% of global supply despite Western sanctions.",
+      "sum": "Muriate of potash (MOP) CFR Brazil holds at approximately $358 per tonne. BPC's India contract remains approximately $25 above China's 2026 benchmark at $383 per tonne CFR. CBOT grains fell on Friday after the -6,000 NFP shock — corn -1.0%, wheat -0.8%, soybeans -0.3% — which dampened the near-term demand signal for fertilisers. Belarus and Russia still account for about 40% of global supply despite Western sanctions.",
       "src": "World Bank · Argus Media",
       "srcUrl": "https://www.worldbank.org/en/research/commodity-markets"
     },
@@ -218,9 +218,9 @@
       "v": "¥92,000",
       "u": "/t #1 ingot China",
       "day": null,
-      "m": "Market weakening per SMM · rally short-lived · China extension to Jan 27, 2027 · Rotterdam ~$18,300–19,000/t · Korea Zinc Clarksville smelter planned · downstream demand weak",
+      "m": "Market weakening per SMM · China extension to Jan 27, 2027 · Rotterdam ~$18,300–19,000/t · Korea Zinc Clarksville smelter planned · downstream demand weak · NFP -6K negative for industrial metals",
       "tag": "Mixed",
-      "sum": "Chinese antimony (#1 ingot) holds near ¥92,000 per tonne, though SMM reports the market remains weak on soft downstream demand. China's export-control extension to January 27, 2027 remains in place. Overseas antimony sits at approximately $18,300–19,000 per tonne in Rotterdam. Korea Zinc's planned Clarksville, Tennessee smelter — which would produce gallium, germanium and antimony — has construction slated for 2027. The licensing regime continues to constrain volumes to Western buyers.",
+      "sum": "Chinese antimony (#1 ingot) holds near ¥92,000 per tonne, though SMM reports the market remains weak on soft downstream demand. China's export-control extension to January 27, 2027 remains in place. Overseas antimony sits at approximately $18,300–19,000 per tonne in Rotterdam. The shocking -6,000 NFP report adds to the demand-side weakness narrative for industrial metals. Korea Zinc's planned Clarksville, Tennessee smelter — which would produce gallium, germanium and antimony — has construction slated for 2027.",
       "src": "SMM · Fastmarkets · Benchmark Minerals",
       "srcUrl": "https://www.gotcommodities.com/terminals/antimony"
     },
@@ -242,9 +242,9 @@
       "v": "$5.30",
       "u": "/lb V₂O₅",
       "day": null,
-      "m": "Steady at $5.30 · upstream tightness · VRFB adoption timeline uncertain · China-Russia-SA control 90%+ · LME base metals mixed Dec 3",
+      "m": "Steady at $5.30 · upstream tightness · VRFB adoption timeline uncertain · China-Russia-SA control 90%+ · base metals broadly lower Dec 4",
       "tag": "Steady",
-      "sum": "Vanadium pentoxide (V₂O₅) holds at approximately $5.30 per pound in Europe, supported by persistent upstream tightness. The long-term bull case rests on vanadium redox flow batteries (VRFBs) for grid-scale energy storage, but adoption timing remains uncertain. China, Russia and South Africa control over 90% of supply. The broader LME base metals were mixed on December 3. The Bitcoin crash and rotation into physical assets had limited impact on the niche metals complex.",
+      "sum": "Vanadium pentoxide (V₂O₅) holds at approximately $5.30 per pound in Europe, supported by persistent upstream tightness. The long-term bull case rests on vanadium redox flow batteries (VRFBs) for grid-scale energy storage, but adoption timing remains uncertain. China, Russia and South Africa control over 90% of supply. The broader base metals complex fell on Friday after the NFP shock, but vanadium's niche supply-demand dynamics remain intact.",
       "src": "Fastmarkets · SP Angel",
       "srcUrl": "https://www.gotcommodities.com/terminals/vanadium"
     },
@@ -254,10 +254,10 @@
       "v": "$5,200",
       "u": "/t ICE Mar",
       "day": null,
-      "m": "Mar contract front-month · Ivory Coast dryness persists · ICE stocks 3.896M bags 2.5-year high · Ivory Coast arrivals -46% YoY · S&P GSCI cutting 2027 weighting >50% · Ecuador flooding · Ghana 650kt crop est.",
+      "m": "Mar contract front-month · ICE stocks hit multi-year high per CropGPT · Ivory Coast arrivals -46% YoY · S&P GSCI cutting 2027 weighting >50% · Ecuador flooding · Ghana 650kt crop est.",
       "tag": "Mixed",
-      "sum": "ICE March cocoa holds near $5,200 per tonne. The Ivory Coast dryness that reduced soil moisture continues to frame the near-term supply picture — 2026/27 arrivals are down 46% year on year. Near-term headwinds remain: ICE warehouse inventories at a 2.5-year high of 3.896 million bags, and S&P GSCI's planned reduction of cocoa's 2027 index weighting by more than half. Ecuador's flooding damage from extreme rainfall adds to the tight supply picture. Cocoa remains range-bound between inventory surplus signals and production shortfall concerns.",
-      "src": "Wisevoter · Barchart · Trading Economics · ICE",
+      "sum": "ICE March cocoa holds near $5,200 per tonne. ICE cocoa inventories have hit a multi-year high, adding near-term headwinds. However, the Ivory Coast's 2026/27 arrivals remain down 46% year on year, and Ecuador flooding damage adds to the tight supply picture. S&P GSCI's planned reduction of cocoa's 2027 index weighting by more than half continues to weigh on positioning. Cocoa remains range-bound between inventory surplus signals and production shortfall concerns.",
+      "src": "CropGPT · Barchart · Trading Economics · ICE",
       "srcUrl": "https://www.gotcommodities.com/terminals/cocoa"
     },
     {
@@ -266,9 +266,9 @@
       "v": "$44,000",
       "u": "/t",
       "day": null,
-      "m": "Holding near $44,000 · DRC ban Day 4 · Chinese refined cobalt above ¥350,000/mt per SMM · Wuxi contract rising · DRC mined 230,000 of 310,000t global in 2025 · 4-month review does not auto-end ban · Glencore output -52% YoY",
+      "m": "Holding near $44,000 · DRC ban Day 5 · Chinese refined cobalt above ¥350,000/mt per SMM · Wuxi contract rising · DRC mined 230,000 of 310,000t global in 2025 · 4-month review does not auto-end ban · Glencore output -52% YoY",
       "tag": "Volatile",
-      "sum": "Cobalt holds near $44,000 per tonne internationally as the DRC export ban enters its fourth day. Chinese refined cobalt is trading above ¥350,000 per tonne on the Wuxi contract per SMM, up from ¥280,000 before the ban. The DRC mined approximately 230,000 of the world's 310,000 tonnes of cobalt in 2025, and the ban covers previously authorised shipments. BMO analysts note the four-month review does not automatically end the ban — exports can resume only after a separate regulatory decision. Glencore's cobalt production fell 52% year on year through September.",
+      "sum": "Cobalt holds near $44,000 per tonne internationally as the DRC export ban enters its fifth day. Chinese refined cobalt is trading above ¥350,000 per tonne on the Wuxi contract per SMM. The DRC mined approximately 230,000 of the world's 310,000 tonnes of cobalt in 2025, and the ban covers previously authorised shipments. BMO analysts note the four-month review does not automatically end the ban — exports can resume only after a separate regulatory decision. Glencore's cobalt production fell 52% year on year through September.",
       "src": "Northern Miner · BMO · Reuters · Kitco · Fastmarkets · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/cobalt"
     },
@@ -280,7 +280,7 @@
       "day": null,
       "m": "Edging up per SMM · stabilising above cash cost ¥84,601 · destocking accelerating · SMM range est. ¥82,000–105,000 · DRC cobalt ban may redirect to LFP · Goldman: 444kt global surplus by 2028 · lithium hydroxide spot ¥77,000–80,000",
       "tag": "Mixed",
-      "sum": "Chinese battery-grade lithium carbonate is edging up to approximately ¥87,500 per tonne, stabilising above the cash cost of production from purchased spodumene at ¥84,601. SMM reported lithium carbonate inventory destocking accelerating, providing modest near-term support. Lithium hydroxide spot remains at ¥77,000–80,000 per tonne, flat month on month. SMM's range estimate is ¥82,000 to ¥105,000 per tonne. The DRC's cobalt export ban may redirect battery supply chain focus toward LFP chemistries that use lithium but not cobalt. Goldman Sachs still projects a 444,000-tonne global surplus by 2028.",
+      "sum": "Chinese battery-grade lithium carbonate is edging up to approximately ¥87,500 per tonne, stabilising above the cash cost of production from purchased spodumene at ¥84,601. SMM reported lithium carbonate inventory destocking accelerating, providing modest near-term support. Lithium hydroxide spot remains at ¥77,000–80,000 per tonne. The DRC's cobalt export ban may redirect battery supply chain focus toward LFP chemistries that use lithium but not cobalt. Goldman Sachs still projects a 444,000-tonne global surplus by 2028.",
       "src": "Trading Economics · SMM · Mysteel",
       "srcUrl": "https://www.gotcommodities.com/terminals/lithium"
     },
@@ -290,9 +290,9 @@
       "v": "$2,550",
       "u": "/t approx RSS3",
       "day": null,
-      "m": "$2.55/kg · SE Asia supply tight · fungal blight ongoing · Brent $93 · oil easing slightly for synthetic costs · auto demand solid · dollar easing mildly supportive",
+      "m": "$2.55/kg · SE Asia supply tight · fungal blight ongoing · Brent $92 · NFP -6K negative for auto demand · dollar easing mildly supportive",
       "tag": "Mixed",
-      "sum": "Natural rubber (RSS3) trades near $2,550 per tonne ($2.55/kg), range-bound. Southeast Asian supply remains tight, with Thailand, Indonesia and Malaysia producing 70% of global latex and still affected by Pestalotiopsis fungal leaf blight. Brent's settlement near $93 is marginally easing synthetic rubber production cost dynamics after the December 3 pullback. The dollar's continued easing was mildly supportive for dollar-denominated commodity prices. Auto-sector demand remains solid.",
+      "sum": "Natural rubber (RSS3) trades near $2,550 per tonne ($2.55/kg), range-bound. Southeast Asian supply remains tight, with Thailand, Indonesia and Malaysia producing 70% of global latex and still affected by Pestalotiopsis fungal leaf blight. The shocking -6,000 NFP report is negative for the auto demand outlook, while the dollar's easing was mildly supportive for dollar-denominated commodity prices.",
       "src": "Trading Economics · SunSirs",
       "srcUrl": "https://www.gotcommodities.com/terminals/rubber"
     },
@@ -304,8 +304,8 @@
       "day": null,
       "m": "TradeTech spot $89 · mid-term $95 · long-term $99 (near record) · KHNP tender volume +50% to 13.32Mlb after $101 ceiling removed · 78 reactors under construction · miners sliding despite price",
       "tag": "Firm",
-      "sum": "Uranium spot holds at $89 per pound U₃O₈ per TradeTech, as the sector-wide equity de-rating continues to weigh on sentiment despite firm fundamentals. The mid-term indicator is $95 and the long-term indicator stands at $99 — near a nominal record. KHNP's major tender saw volume rise 50% to 13.32 million pounds after the $101 per pound price ceiling was removed. The IAEA counts 78 reactors under construction worldwide. Despite spot holding near $90, uranium miners continue to underperform, reflecting the broader November-to-December risk-off environment.",
-      "src": "TradeTech · Wisevoter · Cameco · Trading Economics",
+      "sum": "Uranium spot holds at $89 per pound U₃O₈ per TradeTech, as the sector-wide equity de-rating continues to weigh on sentiment despite firm fundamentals. The mid-term indicator is $95 and the long-term indicator stands at $99 — near a nominal record. KHNP's major tender saw volume rise 50% to 13.32 million pounds after the $101 per pound price ceiling was removed. The IAEA counts 78 reactors under construction worldwide.",
+      "src": "TradeTech · Cameco · Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/terminals/uranium"
     },
     {
@@ -314,10 +314,10 @@
       "v": "NdPr $72",
       "u": "/kg oxide",
       "day": null,
-      "m": "Weak end-use demand impacting prices per SMM · downstream procurement cautious · export-control extension confirmed · rare earth controls pause runs to Jan 10, 2027 · ex-China heavy REs surging per Benchmark",
+      "m": "Weak end-use demand impacting prices per SMM · downstream procurement cautious · export-control extension confirmed · rare earth controls pause runs to Jan 10, 2027 · ex-China heavy REs surging per Benchmark · Treasury adopts S&P Global structural cost benchmarks for NdPr",
       "tag": "Soft",
-      "sum": "Neodymium-praseodymium (NdPr) oxide holds at approximately $72 per kilogram domestically in China. SMM's weekly review reports weak end-use demand continues to impact rare earth prices, with downstream procurement remaining cautious. China's export-control extension for gallium, germanium and antimony to January 27, 2027 has been confirmed, while China's separate rare earth controls pause runs to January 10, 2027. Benchmark Mineral Intelligence reports ex-China heavy rare earth prices continue surging, reflecting the bifurcated market.",
-      "src": "SMM · Benchmark Minerals · S&P Global",
+      "sum": "Neodymium-praseodymium (NdPr) oxide holds at approximately $72 per kilogram domestically in China. SMM's weekly review reports weak end-use demand continues to impact rare earth prices, with downstream procurement remaining cautious. The US Treasury has adopted S&P Global's structural cost benchmarks for gallium, germanium, tungsten, antimony and NdPr as official policy infrastructure. China's rare earth controls pause runs to January 10, 2027. Benchmark Mineral Intelligence reports ex-China heavy rare earth prices continue surging.",
+      "src": "SMM · Benchmark Minerals · S&P Global · Treasury",
       "srcUrl": "https://www.gotcommodities.com/terminals/rare-earths"
     },
     {
@@ -326,46 +326,46 @@
       "v": "$4.40",
       "u": "/dmtu ore 44% Mn",
       "day": null,
-      "m": "South Africa 37% · Gabon 18% · miners holding firm · CIF China flat · LME base metals mixed Dec 3 · copper +1.4% · BTC crash had limited base metals impact",
+      "m": "South Africa 37% · Gabon 18% · miners holding firm · CIF China flat · LME base metals lower Dec 4 · copper -1.6% · NFP -6K demand shock",
       "tag": "Steady",
-      "sum": "Manganese ore (44% Mn content) trades near $4.40 per dry metric tonne unit CIF China, flat. Miners continue holding a firm pricing stance. High-grade manganese ore prices have stabilised while low-grade prices drift lower. South Africa supplies about 37% of global ore and Gabon 18%. The LME base metals were mixed on December 3 — copper rallied 1.4% while nickel held near $15,900 — providing a neutral signal for steel demand sentiment.",
+      "sum": "Manganese ore (44% Mn content) trades near $4.40 per dry metric tonne unit CIF China, flat. Miners continue holding a firm pricing stance. South Africa supplies about 37% of global ore and Gabon 18%. The LME base metals fell broadly on Friday after the -6,000 NFP report — copper -1.6%, nickel and zinc lower — providing a weakening signal for steel demand sentiment.",
       "src": "Fastmarkets · SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/manganese"
     },
     {
       "id": "nickel",
       "name": "Nickel",
-      "v": "$15,900",
+      "v": "$15,500",
       "u": "/t LME",
-      "day": 0.5,
-      "m": "LME 3M ~$15,900 · rangebound $15,000–16,000 since late Sep · 65,712t warrants cancelled = 24% of stock · RKAB 2027: 750M wet tonnes applied · sulfur costs $1,200 CFR SE Asia impacting HPAL",
-      "tag": "Mixed",
-      "sum": "LME nickel held near $15,900 per tonne on Thursday, edging up approximately 0.5% in a session where the broader metals complex was supported by gold's rally and the dollar's easing. Nickel has traded mostly between $15,000 and $16,000 since late September. The 65,712 tonnes of cancelled warrants (24% of stock) remain in play, but the market is questioning whether the cancellations are structural or tactical. Indonesian RKAB 2027 applications total 750 million wet tonnes from 416 companies, but SMM expects H1 approvals below 300 million. The sulfur cost surge at $1,200 per tonne CFR Southeast Asia continues to pressure HPAL nickel production economics. Key support at $15,500; resistance at $16,100.",
-      "src": "Brecorder · LME · Reuters · SMM · Discovery Alert",
+      "day": -1.9,
+      "m": "LME 3M ~$15,500 · rangebound $15,000–16,000 since late Sep · 65,712t warrants cancelled = 24% of stock · RKAB 2027: 750M wet tonnes applied · sulfur costs $1,200 CFR SE Asia impacting HPAL · NFP -6K demand shock",
+      "tag": "Soft",
+      "sum": "LME nickel fell approximately 1.9% to around $15,500 per tonne on Friday, dragged lower by the -6,000 NFP demand shock that hit the entire base metals complex. Nickel has traded mostly between $15,000 and $16,000 since late September. The 65,712 tonnes of cancelled warrants (24% of stock) remain in play. Indonesian RKAB 2027 applications total 750 million wet tonnes from 416 companies, but SMM expects H1 approvals below 300 million. The sulfur cost surge at $1,200 per tonne CFR Southeast Asia continues to pressure HPAL nickel production economics. Key support at $15,200; resistance at $15,900.",
+      "src": "Library Estate · LME · Reuters · SMM · Discovery Alert",
       "srcUrl": "https://www.gotcommodities.com/terminals/nickel"
     },
     {
       "id": "tin",
       "name": "Tin",
-      "v": "$42,500",
+      "v": "$41,800",
       "u": "/t LME",
-      "day": 1.5,
-      "m": "LME 3M ~$42,500 · metals complex supportive · Myanmar Wa State ban constraining supply · Indonesia export licensing tight · gold +1.8% supporting complex · recovery from November rout continuing",
-      "tag": "Firm",
-      "sum": "LME tin rallied approximately 1.5% to around $42,500 per tonne on Thursday, supported by the broader precious and base metals complex rally. Structural supply constraints from Myanmar's Wa State mining ban and Indonesian export licensing tightness continue to underpin the market. The gold rally of 1.8% — driven by the Bitcoin crash rotation — was supportive for the metals complex. Tin's recovery from November's approximately 25% loss continues. Key support at $41,500; resistance at $43,500.",
-      "src": "Brecorder · LME · Reuters · Fastmarkets",
+      "day": -1.5,
+      "m": "LME 3M ~$41,800 · base metals broadly lower on NFP -6K · Myanmar Wa State ban constraining supply · Indonesia export licensing tight · recovery from November rout stalling",
+      "tag": "Mixed",
+      "sum": "LME tin fell approximately 1.5% to around $41,800 per tonne on Friday, dragged lower by the broad base metals selloff after the -6,000 NFP report. Thursday's LME official close was $42,458. Structural supply constraints from Myanmar's Wa State mining ban and Indonesian export licensing tightness continue to underpin the market, but the demand-side shock from the jobs data is weighing on the recovery from November's rout. Key support at $40,500; resistance at $42,500.",
+      "src": "Library Estate · LME · Reuters · Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/terminals/tin"
     },
     {
       "id": "zinc",
       "name": "Zinc",
-      "v": "$3,560",
+      "v": "$3,490",
       "u": "/t LME",
-      "day": -1.1,
-      "m": "LME 3M ~$3,560 · underperformed base metals complex · Nyrstar Budel permanently closed (160,000 t/yr) · TCs deeply negative · still up ~15% YoY · structural deficit intact",
+      "day": -1.8,
+      "m": "LME 3M ~$3,490 · base metals broadly lower on NFP -6K · Nyrstar Budel permanently closed (160,000 t/yr) · TCs deeply negative · still up ~15% YoY · structural deficit intact",
       "tag": "Mixed",
-      "sum": "LME zinc fell approximately 1.1% to around $3,560 per tonne on Thursday, underperforming the broader base metals complex which was supported by the gold rally and dollar weakness. The Nyrstar Budel closure — Europe's second-largest zinc plant with approximately 160,000 tonnes of annual capacity — has permanently removed significant refining capacity, maintaining the structural supply deficit signalled by deeply negative treatment charges. Zinc is up approximately 15% year on year. Key support at $3,500; resistance at $3,600.",
-      "src": "Brecorder · LME · Reuters · Fastmarkets",
+      "sum": "LME zinc fell approximately 1.8% to around $3,490 per tonne on Friday, with the base metals complex weakening after the -6,000 NFP report. Thursday's LME official close was $3,555.50. The Nyrstar Budel closure — Europe's second-largest zinc plant with approximately 160,000 tonnes of annual capacity — has permanently removed significant refining capacity, maintaining the structural supply deficit signalled by deeply negative treatment charges. Zinc is up approximately 15% year on year. Key support at $3,440; resistance at $3,560.",
+      "src": "Library Estate · LME · Reuters · Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/terminals/zinc"
     },
     {
@@ -374,10 +374,10 @@
       "v": "$2,750",
       "u": "/mtu APT Europe",
       "day": null,
-      "m": "APT stabilises above ¥500,000/mt China · European prices racing higher per SMM · 150% surge this year per SMM · supply tightness amid year-end maintenance · export-control extension confirmed",
+      "m": "APT stabilises above ¥500,000/mt China · European prices racing higher per SMM · 150% surge this year per SMM · supply tightness amid year-end maintenance · export-control extension confirmed · Treasury adopts S&P cost benchmarks",
       "tag": "Elevated",
-      "sum": "European tungsten APT holds at $2,750 per mtu in Rotterdam. SMM reports tungsten prices have surged 150% this year, with APT stabilising above ¥500,000 per tonne in China. Supply tightness is driving the price surge amid year-end maintenance at major Chinese producers. The export-control extension for gallium, germanium and antimony to January 27, 2027 has been confirmed. Major producers have raised long-term contract prices. The market continues to reflect severe East-West price fragmentation.",
-      "src": "Fastmarkets · SMM",
+      "sum": "European tungsten APT holds at $2,750 per mtu in Rotterdam. SMM reports tungsten prices have surged 150% this year, with APT stabilising above ¥500,000 per tonne in China. Supply tightness is driving the price surge amid year-end maintenance at major Chinese producers. The US Treasury has adopted S&P Global's structural cost benchmarks for tungsten as official policy infrastructure. Major producers have raised long-term contract prices.",
+      "src": "Fastmarkets · SMM · Treasury · S&P Global",
       "srcUrl": "https://www.gotcommodities.com/terminals/tungsten"
     },
     {
@@ -386,9 +386,9 @@
       "v": "$390",
       "u": "/Mcf Grade-A",
       "day": null,
-      "m": "Up ~360% YTD · Ras Laffan repair 3–5 years · Hormuz Day 277 · tanker mine explosion Dec 3 · Houthi missiles intercepted over Riyadh · ~270 vessels blacklisted",
+      "m": "Up ~360% YTD · Ras Laffan repair 3–5 years · Hormuz Day 278 · 3 tankers struck mines Dec 4 · ~270 vessels blacklisted",
       "tag": "Critical",
-      "sum": "Grade-A helium trades near $390 per thousand cubic feet, at critical levels. The Strait of Hormuz crisis on Day 277 — with a tanker mine explosion on December 3 and Houthi cruise missiles intercepted over Riyadh — adds further risk to supply routes carrying helium from Qatar's Ras Laffan facility, whose repairs remain estimated at 3–5 years. Helium is up approximately 360% year to date. The expansion of conflict to Saudi Arabian territory underlines the risk to all Qatari cargoes.",
+      "sum": "Grade-A helium trades near $390 per thousand cubic feet, at critical levels. The Strait of Hormuz crisis on Day 278 — with Iran claiming three tankers struck mines on December 4 — adds further risk to supply routes carrying helium from Qatar's Ras Laffan facility, whose repairs remain estimated at 3–5 years. Helium is up approximately 360% year to date.",
       "src": "Gasworld · Kornbluth Helium Consulting",
       "srcUrl": "https://www.gotcommodities.com/terminals/helium"
     },
@@ -398,22 +398,22 @@
       "v": "$120",
       "u": "/t rock FOB Morocco",
       "day": null,
-      "m": "OCP 30% global · DAP $560/t · sulfur cost surge pressuring economics ($1,200 CFR SE Asia) · grains gave back Dec 3 gains · fertiliser demand signal softened",
+      "m": "OCP 30% global · DAP $560/t · sulfur cost surge pressuring economics ($1,200 CFR SE Asia) · grains lower Dec 4 · fertiliser demand signal softened by NFP -6K",
       "tag": "Firm",
-      "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge at $1,200 per tonne CFR Southeast Asia continues to pressure phosphate production economics. CBOT grains gave back gains on December 3 — corn flat, wheat -0.6%, soybeans -0.9% — which softened the near-term fertiliser demand signal. The cascading effects of Hormuz sulfur disruption on fertiliser costs remain a key theme.",
+      "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge at $1,200 per tonne CFR Southeast Asia continues to pressure phosphate production economics. CBOT grains fell on Friday — corn -1.0%, wheat -0.8%, soybeans -0.3% — softening the near-term fertiliser demand signal.",
       "src": "World Bank · OCP",
       "srcUrl": "https://www.gotcommodities.com/terminals/phosphate"
     },
     {
       "id": "natural-gas",
       "name": "Natural Gas",
-      "v": "$3.66",
+      "v": "$3.61",
       "u": "/MMBtu",
-      "day": 3.0,
-      "m": "Henry Hub benchmark · settled up 3% Dec 3 · record US crude output 14.09M bpd · LNG export demand growing · winter storage drawdowns ahead · Hormuz LNG disruption intact",
-      "tag": "Firm",
-      "sum": "Henry Hub natural gas settled up 3% at $3.66 per MMBtu on Thursday. Record US crude production supported the energy complex narrative, while LNG export capacity continues expanding. Winter storage drawdowns are ahead with the heating season underway. The Strait of Hormuz LNG disruption — with the Glasgow LNG carrier struck on December 2 — continues to support international gas pricing.",
-      "src": "Library Estate · WSJ · Trading Economics",
+      "day": -1.5,
+      "m": "Henry Hub benchmark · eased ~1.5% Dec 4 · record US crude output 14.09M bpd · nat gas storage -24 Bcf to 3,834 Bcf · LNG export demand growing · CFTC: nat gas net short at 1st percentile since 2010 · Hormuz LNG disruption intact",
+      "tag": "Mixed",
+      "sum": "Henry Hub natural gas eased approximately 1.5% to around $3.61 per MMBtu on Friday. Natural gas storage fell 24 Bcf to 3,834 Bcf. The CFTC Commitments of Traders report showed natural gas net short positions deepened to 250,649 contracts — a first-percentile reading since 2010 — suggesting extreme bearish positioning. The Strait of Hormuz LNG disruption continues with Iran claiming three tankers struck mines on December 4. Winter storage drawdowns lie ahead with the heating season underway.",
+      "src": "Library Estate · DTN · CFTC · Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/natural-gas"
     },
     {
@@ -422,34 +422,34 @@
       "v": "$108",
       "u": "/t",
       "day": null,
-      "m": "62% Fe fines CFR China · steel output cuts vs stimulus · Australia/Brazil dominant · base metals mixed Dec 3",
+      "m": "62% Fe fines CFR China · steel output cuts vs stimulus · Australia/Brazil dominant · base metals lower Dec 4 · NFP -6K demand-side negative",
       "tag": "Mixed",
-      "sum": "Iron ore benchmark (62% Fe fines CFR Qingdao) holds near $108 per tonne. Chinese steel output dynamics and stimulus expectations continue to frame the demand outlook. Australia and Brazil remain the dominant suppliers.",
+      "sum": "Iron ore benchmark (62% Fe fines CFR Qingdao) holds near $108 per tonne. Chinese steel output dynamics and stimulus expectations continue to frame the demand outlook. The -6,000 NFP report added demand-side concerns across the commodity complex.",
       "src": "Trading Economics · Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/iron-ore"
     },
     {
       "id": "aluminum",
       "name": "Aluminum",
-      "v": "$2,810",
+      "v": "$2,800",
       "u": "/t",
       "day": null,
-      "m": "LME 3-month · Chinese smelter capacity cap nearing 45Mt · energy costs key · dollar easing supportive",
-      "tag": "Steady",
-      "sum": "Aluminum on the LME near $2,810 per tonne. China is nearing its 45 million tonne smelter capacity cap. The dollar's easing from its 20-month high was mildly supportive for LME-priced metals on Thursday.",
-      "src": "LME · Trading Economics · Brecorder",
+      "m": "LME 3-month · Chinese smelter capacity cap nearing 45Mt · energy costs key · dollar easing supportive · base metals broadly lower Dec 4 · LME backwardation narrowed",
+      "tag": "Mixed",
+      "sum": "Aluminum on the LME near $2,800 per tonne, with Thursday's LME settle at $2,839. China is nearing its 45 million tonne smelter capacity cap. The LME aluminium cash/three-month backwardation has been narrowing from recent extremes. Base metals fell broadly on Friday after the -6,000 NFP shock.",
+      "src": "LME · Trading Economics · Library Estate",
       "srcUrl": "https://www.gotcommodities.com/aluminum"
     },
     {
       "id": "lead",
       "name": "Lead",
-      "v": "$1,865",
+      "v": "$1,870",
       "u": "/t",
       "day": null,
-      "m": "LME 3-month · lead-acid battery recycling supplies ~60% · steady replacement demand",
+      "m": "LME 3-month · lead-acid battery recycling supplies ~60% · steady replacement demand · Thu LME settle $1,888",
       "tag": "Steady",
-      "sum": "Lead on the LME near $1,865 per tonne. Lead-acid batteries account for over 80% of demand. The dollar easing was mildly supportive.",
-      "src": "LME · Trading Economics · Brecorder",
+      "sum": "Lead on the LME near $1,870 per tonne, with Thursday's LME settle at $1,888. Lead-acid batteries account for over 80% of demand. The NFP shock weighed modestly on the base metals complex.",
+      "src": "LME · Trading Economics · Library Estate",
       "srcUrl": "https://www.gotcommodities.com/lead"
     },
     {
@@ -458,10 +458,10 @@
       "v": "88.70",
       "u": "¢/lb",
       "day": null,
-      "m": "ICE March · up 18 points Dec 3 · Chinese reserve releases · polyester competition",
+      "m": "ICE March · Thu close 88.68¢ · CFTC: net long up 13,971 · Chinese reserve releases · polyester competition",
       "tag": "Firm",
-      "sum": "March cotton futures closed at approximately 88.70 cents per pound on ICE on Thursday, up 18 points on the session. Chinese reserve releases and polyester competition continue to frame the market.",
-      "src": "ICE · USDA · Library Estate",
+      "sum": "March cotton futures closed at approximately 88.70 cents per pound on ICE on Thursday. The CFTC report showed managed-money cotton net long positions rose 13,971 contracts. Chinese reserve releases and polyester competition continue to frame the market.",
+      "src": "ICE · USDA · Library Estate · CFTC",
       "srcUrl": "https://www.gotcommodities.com/cotton"
     },
     {
@@ -470,10 +470,10 @@
       "v": "21.40",
       "u": "¢/lb",
       "day": null,
-      "m": "ICE No.11 raw sugar · Brazil Centre-South crush · India export policy",
-      "tag": "Firm",
-      "sum": "Raw sugar futures near 21.40 cents per pound on ICE.",
-      "src": "ICE · ISO",
+      "m": "ICE No.11 raw sugar · FAO food price index: sugar fell 9.7% in Nov · Brazil Centre-South crush · India export policy",
+      "tag": "Soft",
+      "sum": "Raw sugar futures near 21.40 cents per pound on ICE. The FAO food price index reported sugar prices fell 9.7% in November, the sharpest decline in the index's commodity sub-categories.",
+      "src": "ICE · ISO · FAO",
       "srcUrl": "https://www.gotcommodities.com/sugar"
     },
     {
@@ -563,84 +563,84 @@
   ],
   "tape": [
     [
-      "SILVER",
-      "$45.92",
-      3.1
-    ],
-    [
-      "NAT GAS",
-      "$3.66",
-      3.0
-    ],
-    [
       "GOLD",
-      "$3,732",
-      1.8
-    ],
-    [
-      "TIN",
-      "~$42,500/t",
-      1.5
-    ],
-    [
-      "PLAT",
-      "$1,355",
+      "$3,784",
       1.4
-    ],
-    [
-      "COPPER",
-      "$5.67/lb",
-      1.4
-    ],
-    [
-      "PALL",
-      "$960",
-      0.5
-    ],
-    [
-      "NICKEL",
-      "~$15,900/t",
-      0.5
-    ],
-    [
-      "CORN",
-      "465¢",
-      0.0
-    ],
-    [
-      "WHEAT",
-      "590¢",
-      -0.6
     ],
     [
       "SOY",
-      "1,262¢",
-      -0.9
+      "1,258¢",
+      -0.3
     ],
     [
-      "ZINC",
-      "~$3,560/t",
-      -1.1
+      "WHEAT",
+      "585¢",
+      -0.8
+    ],
+    [
+      "CORN",
+      "460¢",
+      -1.0
     ],
     [
       "BRENT",
-      "$93",
-      -2.5
+      "$92",
+      -1.4
     ],
     [
       "WTI",
-      "$84",
+      "$83",
+      -1.4
+    ],
+    [
+      "TIN",
+      "~$41,800/t",
+      -1.5
+    ],
+    [
+      "NAT GAS",
+      "$3.61",
+      -1.5
+    ],
+    [
+      "COPPER",
+      "$5.55/lb",
+      -1.6
+    ],
+    [
+      "ZINC",
+      "~$3,490/t",
+      -1.8
+    ],
+    [
+      "NICKEL",
+      "~$15,500/t",
+      -1.9
+    ],
+    [
+      "PALL",
+      "$935",
+      -2.6
+    ],
+    [
+      "SILVER",
+      "$44.54",
       -3.0
     ],
     [
+      "PLAT",
+      "$1,310",
+      -3.3
+    ],
+    [
       "ETH",
-      "~$1,600",
-      -4.0
+      "~$1,520",
+      -5.0
     ],
     [
       "BTC",
-      "~$52,500",
-      -11.8
+      "~$48,000",
+      -8.6
     ],
     [
       "LNG",
@@ -719,12 +719,12 @@
     ],
     [
       "ALUMINUM",
-      "$2,810",
+      "$2,800",
       null
     ],
     [
       "LEAD",
-      "$1,865",
+      "$1,870",
       null
     ],
     [
@@ -775,86 +775,86 @@
   ],
   "jumble": [
     [
-      "KARCC",
-      "CRACK",
-      "Bitcoin crashed 12% on fears that AI advances could _____ the elliptic-curve cryptography securing digital wallets, after the NSA urged faster migration to quantum-resistant standards",
-      "CRACK"
+      "CHOKS",
+      "SHOCK",
+      "The November employment report delivered a _____ when nonfarm payrolls fell by 6,000 — the first contraction since August — against consensus expectations of approximately +90,000",
+      "SHOCK"
     ],
     [
-      "GUERS",
-      "SURGE",
-      "Gold posted a 2% _____ to $3,732 per ounce as investors fled crashing cryptocurrencies and rotated into physical precious metals on Thursday",
-      "SURGE"
-    ],
-    [
-      "DAINR",
-      "DRAIN",
-      "The US Strategic Petroleum Reserve fell to 270.5 million barrels — its lowest since August 1982 — as the government continued to _____ emergency oil stocks",
-      "DRAIN"
-    ],
-    [
-      "DEILY",
-      "YIELD",
-      "The 10-year US Treasury _____ held above 5%, contributing to pressure on both cryptocurrencies and equity valuations heading into next week's FOMC meeting",
-      "YIELD"
+      "CAPNI",
+      "PANIC",
+      "Bitcoin's crypto Fear & Greed index hit a record low of 4/100 as _____ selling drove the eighth consecutive weekly decline below $50,000 for the first time since February 2024",
+      "PANIC"
     ],
     [
       "SENMI",
       "MINES",
-      "A tanker exploded after hitting naval _____ while leaving the Strait of Hormuz on an unauthorised route, Iran's Revolutionary Guards reported on December 3",
+      "Iran's Revolutionary Guard claimed three tankers struck _____ while transiting the Strait of Hormuz since Thursday night, though the reports could not be independently verified",
       "MINES"
     ],
     [
-      "RCUDE",
-      "CRUDE",
-      "Brent _____ fell 2.5% to $92.94 per barrel as record US production of 14.09 million barrels per day overwhelmed Strait of Hormuz supply fears",
-      "CRUDE"
+      "TVOIP",
+      "PIVOT",
+      "Markets debated whether the shocking -6,000 NFP would force the Federal Reserve to _____ from its rate-hiking stance at the December 8–9 FOMC meeting",
+      "PIVOT"
+    ],
+    [
+      "DEILY",
+      "YIELD",
+      "The 10-year US Treasury _____ fell 7 basis points to 5.02% after the November employment report revealed the economy lost jobs for the first time since summer",
+      "YIELD"
+    ],
+    [
+      "GWINS",
+      "SWING",
+      "Gold's intraday _____ of approximately $134 — from a low near $3,650 to a close near $3,784 — was the widest in weeks as markets repriced the Fed's rate path",
+      "SWING"
     ]
   ],
   "quiz": [
     [
-      "Bitcoin plunged approximately 12% to around $52,500 on Thursday — its worst single-day loss since February — after the NSA, CISA and the White House National Cyber Director warned that AI companies had disclosed discoveries affecting the security of some cryptographic systems.",
+      "The November employment report released Friday December 4 showed nonfarm payrolls fell by 6,000 — the first contraction since August — far below consensus expectations of approximately +90,000, while the unemployment rate held at 4.0%.",
       true,
       null
     ],
     [
-      "Silver crashed 5% to $42 per ounce on Thursday, dragged lower by collapsing cryptocurrency prices and a surging US dollar that reached a fresh 24-month high against major currencies.",
+      "Silver surged 5% to $48 per ounce on Friday, outperforming gold for a fourth consecutive session as the Bitcoin crash drove further rotation into physical precious metals and the gold-silver ratio compressed below 80.",
       false,
-      "Silver actually SURGED 3.1% to $45.92 per ounce on Thursday, outperforming gold. The Bitcoin crash drove rotation INTO precious metals, not away from them. The dollar eased, not strengthened. The gold-silver ratio compressed toward 81 from 82.4."
+      "Silver actually FELL 3.0% to $44.54 per ounce on Friday, entirely erasing Thursday's 3.1% rally. Silver's industrial demand component weighed on prices after the -6,000 NFP shock. The gold-silver ratio WIDENED from approximately 81 back toward 85, not compressed below 80."
     ],
     [
-      "Brent crude fell 2.5% to $92.94 per barrel on Thursday as the EIA reported record US crude output of 14.09 million barrels per day — the sixth consecutive weekly record — and the Strategic Petroleum Reserve fell to 270.5 million barrels, its lowest since August 1982.",
+      "Bitcoin broke below $50,000 for the first time since February 2024 on Friday December 4, trading near $48,000 by early evening — extending an eighth consecutive weekly decline with the crypto Fear & Greed index hitting a record low of 4/100.",
       true,
       null
     ],
     [
-      "Bitcoin rallied 8% to $65,000 on Thursday after the NSA issued guidance confirming that current encryption standards remain fully secure against quantum computing threats for at least the next decade.",
+      "Gold fell 4% to $3,580 per ounce on Friday as the strong US dollar surged to a 24-month high after the November jobs report showed 150,000 new jobs — well above expectations — reinforcing the case for continued Fed rate hikes.",
       false,
-      "Bitcoin actually CRASHED approximately 12% to around $52,500 on Thursday — its worst day since February 2026. The NSA and CISA urged faster migration to post-quantum cryptography, warning that AI companies had disclosed 'discoveries' affecting the security of some cryptographic systems. Eight major tech companies backed the guidance."
+      "Gold actually ROSE approximately 1.4% to $3,784 on Friday, despite falling as low as $3,650 in early trade. The November jobs report showed the economy LOST 6,000 jobs — the first contraction since August — not a gain of 150,000. Markets repriced the Fed's hiking path, which supported gold's reversal."
     ],
     [
-      "Iran's Revolutionary Guards reported a tanker exploded after striking a sea mine while exiting the Strait of Hormuz on an unauthorised route on December 3 — the third tanker incident in three days, following the Glasgow LNG carrier strike and the Leader drone attack.",
+      "Iran's Revolutionary Guard Navy claimed three tankers struck mines while transiting the Strait of Hormuz since Thursday night — the most significant mine incident since the crisis began — though AP could not independently verify the claims.",
       true,
       null
     ],
     [
-      "Iran announced a ceasefire in the Strait of Hormuz on December 3, withdrawing all mine-laying vessels and opening the Strait to unrestricted commercial traffic, sending Brent crude below $80 per barrel for the first time since September.",
+      "The Federal Reserve raised interest rates by 50 basis points at an emergency meeting on December 4 after the strong November employment report confirmed the economy remained overheated, bringing the policy rate to 4.25–4.50%.",
       false,
-      "Iran did NOT announce any ceasefire. The Strait of Hormuz crisis ESCALATED on December 3, with a tanker mine explosion and Houthi cruise missiles intercepted over Riyadh and the eastern regions. Brent crude settled at $92.94, down 2.5% — but due to record US output, not any easing of Hormuz tensions."
+      "There was no emergency Fed meeting on December 4. The next scheduled FOMC meeting is December 8–9. The November employment report was not strong — it showed the economy LOST 6,000 jobs, the first contraction since August. The policy rate remains at 3.75–4.00%, and the probability of a rate hike has fallen sharply."
     ],
     [
-      "Gold rallied approximately 2% to $3,732 per ounce on Thursday as the Bitcoin crash drove investors to rotate from digital assets into physical precious metals, with silver surging 3.1% to $45.92 and the gold-silver ratio compressing toward 81.",
+      "Brent crude settled at $91.63 per barrel on Friday, down 1.4% for a second consecutive daily decline, while WTI settled at $83.15, as record US production of 14.09 million barrels per day and the NFP demand shock overwhelmed Strait of Hormuz supply fears.",
       true,
       null
     ],
     [
-      "LME nickel surged 15% to $18,500 per tonne on Thursday as a fresh 100,000-tonne warrant cancellation drained Asian warehouses, with Indonesia announcing an immediate halt to all nickel ore exports starting January 2027.",
+      "LME copper surged 5% to $13,000 per tonne on Friday as the November payrolls miss sent the dollar sharply lower and Chinese copper inventories fell to a record low of just 10,000 tonnes, triggering a historic short squeeze.",
       false,
-      "LME nickel traded near $15,900 per tonne on Thursday, edging up approximately 0.5% — not surging 15%. There were no new warrant cancellations reported beyond the 65,712 tonnes from late November. Indonesia did not announce any export halt. RKAB 2027 applications total 750 million wet tonnes from 416 companies."
+      "LME copper actually FELL approximately 1.6% to $12,229 per tonne ($5.55/lb) on Friday. Chinese copper inventories are at approximately 35,000 tonnes — low but not 10,000 tonnes. The dollar fell only 0.12%, not 'sharply lower'. There was no short squeeze. The base metals complex fell broadly after the -6,000 NFP report."
     ]
   ],
   "commodle": {
-    "answer": "CRACK",
-    "hint": "Bitcoin crashed 12% to approximately $52,500 on fears that AI advances could _____ the elliptic-curve cryptography securing digital assets — the NSA and eight major tech companies urged faster migration to quantum-resistant standards"
+    "answer": "SHOCK",
+    "hint": "The November employment report delivered a _____ to markets when nonfarm payrolls fell by 6,000 — the first contraction since August — against consensus expectations of +90,000, sending the VIX surging 17% and forcing a wholesale repricing of the Fed's rate path"
   }
 }
