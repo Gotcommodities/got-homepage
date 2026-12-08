@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="copyright" content="© 2026 GOT Commodities. All rights reserved.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fluorspar | GOT Commodities</title>
 <meta name="description" content="Live fluorspar price tracking. China produces 60% of global output. Critical for hydrofluoric acid, steelmaking flux, and aluminum smelting.">
@@ -86,7 +87,8 @@
     </ul>
   </div>
 
-  <footer class="footer"><div class="footer-brand">GOT Commodities</div><div class="footer-disclaimer">Data sourced from USGS and industry reports. Prices are indicative. This page is for informational purposes only.<br><a href="https://www.gotcommodities.com">gotcommodities.com</a></div></footer>
+  <footer class="footer"><div class="footer-brand">GOT Commodities</div><div class="footer-disclaimer">Data sourced from USGS and industry reports. Prices are indicative. This page is for informational purposes only.<br><a href="https://www.gotcommodities.com">gotcommodities.com</a></div><div style="text-align:center;font-size:11px;opacity:.6;padding:8px 12px 16px">© 2026 GOT Commodities. All rights reserved. Content, data and design may not be copied or republished without permission.</div>
+</footer>
 </div>
 <script>
 (function(){var COMMODITY_ID='fluorspar';var DATA_URL='https://gotcommodities.github.io/got-homepage/data.json';function u(){fetch(DATA_URL,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){var item=null;for(var i=0;i<d.desk.length;i++){if(d.desk[i].id===COMMODITY_ID){item=d.desk[i];break;}}if(!item)return;var h=document.getElementById('live-price');if(h)h.textContent=item.v+(item.u.charAt(0)==='/'?item.u:' '+item.u);var t=document.getElementById('live-tag');if(t){t.textContent=item.tag;var c={'Strong':'var(--green)','Surging':'var(--magenta)','Firm':'var(--green)','Critical':'var(--red)','Weak':'var(--red)','Soft':'var(--amber)','Correcting':'var(--amber)','Volatile':'var(--amber)','Stabilising':'var(--cyan)','Steady':'var(--cyan)','Mixed':'var(--amber)','Elevated':'var(--magenta)'};t.style.color=c[item.tag]||'var(--amber)';t.style.borderColor=c[item.tag]||'var(--amber)';}var m=document.getElementById('live-monthly');if(m)m.textContent=item.m;var dy=document.getElementById('live-day');if(dy&&item.day!==null){dy.textContent=(item.day>=0?'+':'')+item.day+'%';dy.style.color=item.day>=0?'var(--green)':'var(--red)';}var s=document.getElementById('live-source');if(s)s.textContent='Source: '+item.src+' · via GOT Daily Desk';var dt=document.getElementById('live-date');if(dt&&d.edition)dt.textContent=d.edition.sessionCovered||d.edition.date;}).catch(function(e){console.log('GOT fetch error:',e);});}u();setInterval(u,1800000);})();

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="copyright" content="© 2026 GOT Commodities. All rights reserved.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Coffee | GOT Commodities</title>
 <meta name="description" content="Live coffee price tracking. Brazil produces 35% of global supply. Arabica and robusta beans fuel a $450B industry — frost risk, Vietnam harvests, and climate change drive volatile pricing.">
@@ -105,7 +106,8 @@
     </ul>
   </div>
 
-  <footer class="footer"><div class="footer-brand">GOT Commodities</div><div class="footer-disclaimer">Data sourced from ICE Futures, ICO, USDA, and Trading Economics. Prices are indicative and may not reflect real-time trading. This page is for informational purposes only and does not constitute investment advice.<br><a href="https://www.gotcommodities.com">gotcommodities.com</a></div></footer>
+  <footer class="footer"><div class="footer-brand">GOT Commodities</div><div class="footer-disclaimer">Data sourced from ICE Futures, ICO, USDA, and Trading Economics. Prices are indicative and may not reflect real-time trading. This page is for informational purposes only and does not constitute investment advice.<br><a href="https://www.gotcommodities.com">gotcommodities.com</a></div><div style="text-align:center;font-size:11px;opacity:.6;padding:8px 12px 16px">© 2026 GOT Commodities. All rights reserved. Content, data and design may not be copied or republished without permission.</div>
+</footer>
 </div>
 <script>
 (function(){var COMMODITY_ID='coffee';var DATA_URL='https://gotcommodities.github.io/got-homepage/data.json';function updatePrice(){fetch(DATA_URL,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(data){var item=null;for(var i=0;i<data.desk.length;i++){if(data.desk[i].id===COMMODITY_ID){item=data.desk[i];break}}if(!item)return;var heroEl=document.getElementById('live-price');if(heroEl)heroEl.textContent=item.v+(item.u.charAt(0)==='/'?item.u:' '+item.u);var tagEl=document.getElementById('live-tag');if(tagEl){tagEl.textContent=item.tag;var tc={'Strong':'var(--green)','Surging':'var(--magenta)','Firm':'var(--green)','Critical':'var(--red)','Restricted':'var(--magenta)','Crisis':'var(--red)','Weak':'var(--red)','Soft':'var(--amber)','Correcting':'var(--amber)','Volatile':'var(--amber)','Stabilising':'var(--cyan)','Mixed':'var(--amber)','Steady':'var(--cyan)','Elevated':'var(--magenta)'};tagEl.style.color=tc[item.tag]||'var(--amber)';tagEl.style.borderColor=tc[item.tag]||'var(--amber)'}var mEl=document.getElementById('live-monthly');if(mEl)mEl.textContent=item.m;var dayEl=document.getElementById('live-day');if(dayEl&&item.day!==null){dayEl.textContent=(item.day>=0?'+':'')+item.day+'%';dayEl.style.color=item.day>=0?'var(--green)':'var(--red)'}else if(dayEl){dayEl.textContent='—';dayEl.style.color='var(--dim)'}var srcEl=document.getElementById('live-source');if(srcEl)srcEl.textContent='Source: '+item.src+' · via GOT Daily Desk';var dateEl=document.getElementById('live-date');if(dateEl&&data.edition)dateEl.textContent=data.edition.sessionCovered||data.edition.date}).catch(function(e){console.log('GOT live price fetch error:',e)})}updatePrice();setInterval(updatePrice,1800000)})();
