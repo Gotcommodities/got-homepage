@@ -416,7 +416,9 @@ function updateClock(){
 updateClock();setInterval(updateClock,1000);
 
 /* ── HTML ESCAPE ── */
-function esc(t){const d=document.createElement('div');d.textContent=t;return d.innerHTML}
+function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+function safeUrl(u){u=String(u||'');return /^https?:\/\//i.test(u)?esc(u):'#'}
+function safeId(x){return String(x==null?'':x).replace(/[^A-Za-z0-9_-]/g,'')}
 
 /* ── LOAD DATA ── */
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(D=>{
@@ -455,8 +457,8 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     const maxMb=Math.max(...D.offlineByCountry.map(c=>c.mbpd));
     document.getElementById('offline-desc').textContent='~'+D.flows.offlineProduction.value+' b/d of Gulf crude production offline. By country:';
     document.getElementById('offline-bars').innerHTML=D.offlineByCountry.map(c=>{
-      const pct=Math.round(c.mbpd/maxMb*100);
-      return `<div class="bar-row"><div class="bar-label"><span class="name">${esc(c.country)}</span><span class="val">${c.mbpd}M b/d</span></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:linear-gradient(90deg,var(--red)88,var(--red))"></div></div></div>`;
+      const pct=Math.round(Number(c.mbpd)/maxMb*100)||0;
+      return `<div class="bar-row"><div class="bar-label"><span class="name">${esc(c.country)}</span><span class="val">${esc(c.mbpd)}M b/d</span></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:linear-gradient(90deg,var(--red)88,var(--red))"></div></div></div>`;
     }).join('');
   }
 
@@ -486,10 +488,10 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     const tabsEl=document.getElementById('region-tabs');
     const panelsEl=document.getElementById('region-panels');
     tabsEl.innerHTML=D.regionalExposure.map((r,i)=>
-      `<button class="region-tab${i===0?' active':''}" onclick="showRegion('${r.id}',this)">${r.flag} ${esc(r.name)}</button>`
+      `<button class="region-tab${i===0?' active':''}" onclick="showRegion('${safeId(r.id)}',this)">${esc(r.flag)} ${esc(r.name)}</button>`
     ).join('');
     panelsEl.innerHTML=D.regionalExposure.map((r,i)=>
-      `<div class="card region-panel${i===0?' active':''}" id="panel-${r.id}">${r.items.map(it=>'<div class="ei">▸ '+esc(it)+'</div>').join('')}</div>`
+      `<div class="card region-panel${i===0?' active':''}" id="panel-${safeId(r.id)}">${r.items.map(it=>'<div class="ei">▸ '+esc(it)+'</div>').join('')}</div>`
     ).join('');
   }
 
@@ -505,7 +507,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     const el=document.getElementById(containerId);
     if(!items||!items.length){el.innerHTML='<div class="news-loading">No headlines available.</div>';return;}
     el.innerHTML=items.map(n=>{
-      const link=n.url?`<a href="${esc(n.url)}" target="_top" rel="noopener">${esc(n.title)}</a>`:`<span style="color:var(--text)">${esc(n.title)}</span>`;
+      const link=n.url?`<a href="${safeUrl(n.url)}" target="_top" rel="noopener">${esc(n.title)}</a>`:`<span style="color:var(--text)">${esc(n.title)}</span>`;
       return `<div class="news-item">${link}<div class="news-meta">${esc(n.source)} · ${esc(n.date)}</div></div>`;
     }).join('');
   }

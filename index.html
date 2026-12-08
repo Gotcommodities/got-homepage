@@ -238,6 +238,9 @@ footer .nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--f-mono);f
   function cls(x){return x>0?"up":x<0?"down":"flat";}
   function pct(x){return (x>0?"▲ ":x<0?"▼ ":"■ ")+Math.abs(x).toFixed(2)+"%";}
   function tagCls(t){return /Strong|Firm/.test(t)?"up":/Weak|Escalating/.test(t)?"down":"flat";}
+  function esc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
+  function safeUrl(u){u=String(u||"");return /^https?:\/\//i.test(u)?esc(u):"#";}
+  function num(x){x=Number(x);return isFinite(x)?x:0;}
 
   fetch("data.json").then(function(r){return r.json();}).then(function(D){
     var ed=D.edition, DESK=D.desk, TAPE=D.tape;
@@ -252,37 +255,37 @@ footer .nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--f-mono);f
     document.getElementById("sb-caption").textContent=ed.scoreboardCaption;
 
     // Overview
-    document.getElementById("overview-body").innerHTML=D.overview.map(function(p){return "<p>"+p+"</p>";}).join("");
+    document.getElementById("overview-body").innerHTML=D.overview.map(function(p){return "<p>"+esc(p)+"</p>";}).join("");
 
     // Watch items
-    var wh=D.watchItems.map(function(w){return "<div><h4>"+w.title+"</h4><p>"+w.text+"</p></div>";});
+    var wh=D.watchItems.map(function(w){return "<div><h4>"+esc(w.title)+"</h4><p>"+esc(w.text)+"</p></div>";});
     var half=Math.ceil(wh.length/2);
     document.getElementById("watch-left").innerHTML=wh.slice(0,half).join("");
     document.getElementById("watch-right").innerHTML=wh.slice(half).join("");
 
     // Tape
-    var tp=TAPE.map(function(t){return '<span class="tk"><span class="s">'+t[0]+'</span>'+t[1]+' <span class="'+cls(t[2])+'">'+pct(t[2])+'</span></span>';}).join("");
+    var tp=TAPE.map(function(t){var c=num(t[2]);return '<span class="tk"><span class="s">'+esc(t[0])+'</span>'+esc(t[1])+' <span class="'+cls(c)+'">'+pct(c)+'</span></span>';}).join("");
     document.getElementById("tape").innerHTML=tp+tp;
 
     // Rail
-    document.getElementById("rail").innerHTML='<a href="#overview"><b>A1</b>Overview</a>'+DESK.map(function(d){return '<a href="#'+d.id+'">'+d.name+'</a>';}).join("")+'<a href="#D1"><b>D1</b>Puzzles</a>';
+    document.getElementById("rail").innerHTML='<a href="#overview"><b>A1</b>Overview</a>'+DESK.map(function(d){return '<a href="#'+esc(d.id)+'">'+esc(d.name)+'</a>';}).join("")+'<a href="#D1"><b>D1</b>Puzzles</a>';
 
     // Desk cards
     document.getElementById("deskgrid").innerHTML=DESK.map(function(d){
-      var url=B+d.id; if(d.id==="hormuz") url=B+"hormuzterminal";
+      var url=B+encodeURIComponent(d.id); if(d.id==="hormuz") url=B+"hormuzterminal";
       if(d.id==="crypto") url=B+"cryptocurrencies";
-      var dayHtml=d.day===null?'':'<span class="d '+cls(d.day)+'">'+pct(d.day)+' d/d</span>';
-      return '<article class="card" id="'+d.id+'"><div class="top"><h3><a href="'+url+'" target="_top">'+d.name+'</a></h3><a class="go" href="'+url+'" target="_top">Open page →</a></div>'+
-        '<div class="px num"><span class="v">'+d.v+'</span><span class="u">'+d.u+'</span>'+dayHtml+'<span class="m">'+d.m+'</span></div>'+
-        '<span class="tag '+tagCls(d.tag)+'">'+d.tag+'</span><p>'+d.sum+'</p><div class="src">Source: <a href="'+d.srcUrl+'" target="_blank" rel="noopener">'+d.src+' ↗</a></div></article>';
+      var dayHtml=d.day===null?'':'<span class="d '+cls(num(d.day))+'">'+pct(num(d.day))+' d/d</span>';
+      return '<article class="card" id="'+esc(d.id)+'"><div class="top"><h3><a href="'+url+'" target="_top">'+esc(d.name)+'</a></h3><a class="go" href="'+url+'" target="_top">Open page →</a></div>'+
+        '<div class="px num"><span class="v">'+esc(d.v)+'</span><span class="u">'+esc(d.u)+'</span>'+dayHtml+'<span class="m">'+esc(d.m)+'</span></div>'+
+        '<span class="tag '+tagCls(d.tag)+'">'+esc(d.tag)+'</span><p>'+esc(d.sum)+'</p><div class="src">Source: <a href="'+safeUrl(d.srcUrl)+'" target="_blank" rel="noopener">'+esc(d.src)+' ↗</a></div></article>';
     }).join("");
 
     // Scoreboard
-    var ranked=DESK.filter(function(d){return d.day!==null;}).sort(function(a,b){return b.day-a.day;});
+    var ranked=DESK.filter(function(d){return d.day!==null&&isFinite(Number(d.day));}).map(function(d){var o={};for(var k in d)o[k]=d[k];o.day=Number(d.day);return o;}).sort(function(a,b){return b.day-a.day;});
     var mx=Math.max.apply(null,ranked.map(function(d){return Math.abs(d.day);}));
     document.getElementById("scoreboard").innerHTML='<div class="sb num">'+ranked.map(function(d){
       var w=(Math.abs(d.day)/mx*50).toFixed(1), pos=d.day>=0;
-      return '<a href="#'+d.id+'">'+d.name+'</a><span class="'+cls(d.day)+'">'+(d.day>0?'+':'')+d.day.toFixed(2)+'%</span><div class="bar2"><i style="'+(pos?'left:50%;':'right:50%;')+'width:'+w+'%;background:var(--'+(pos?'up':'down')+')"></i></div>';
+      return '<a href="#'+esc(d.id)+'">'+esc(d.name)+'</a><span class="'+cls(d.day)+'">'+(d.day>0?'+':'')+d.day.toFixed(2)+'%</span><div class="bar2"><i style="'+(pos?'left:50%;':'right:50%;')+'width:'+w+'%;background:var(--'+(pos?'up':'down')+')"></i></div>';
     }).join("")+'</div>';
 
     // Commodle
@@ -296,7 +299,7 @@ footer .nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--f-mono);f
       kb.appendChild(d);
     });
     function markKey(L,st){if(!keyState[L]||rank[st]>rank[keyState[L]]){keyState[L]=st;document.getElementById("k"+L).className=st;}}
-    document.getElementById("wgive").addEventListener("click",function(){if(done)return;done=true;document.getElementById("wmsg").innerHTML='The answer was <span class="amber">'+ANSWER+'</span>.';});
+    document.getElementById("wgive").addEventListener("click",function(){if(done)return;done=true;document.getElementById("wmsg").innerHTML='The answer was <span class="amber">'+esc(ANSWER)+'</span>.';});
     for(var i=0;i<30;i++){grid.appendChild(document.createElement("div"));}
     document.getElementById("wform").addEventListener("submit",function(e){
       e.preventDefault(); if(done) return;
@@ -308,13 +311,13 @@ footer .nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--f-mono);f
       for(k=0;k<5;k++){var c=cells[tries*5+k]; c.textContent=g[k]; c.className=res[k]; markKey(g[k],res[k]);}
       tries++; inp.value="";
       if(g===ANSWER){done=true;msg.innerHTML='<span class="up">Solved in '+tries+'/6.</span>';}
-      else if(tries>=6){done=true;msg.innerHTML='<span class="down">Out of tries. The answer was '+ANSWER+'.</span>';}
+      else if(tries>=6){done=true;msg.innerHTML='<span class="down">Out of tries. The answer was '+esc(ANSWER)+'.</span>';}
       else msg.textContent=(6-tries)+" tries left.";
     });
 
     // Jumble
     var J=D.jumble, jl=document.getElementById("jumble");
-    jl.innerHTML=J.map(function(j,i){return '<li><span class="w">'+j[0]+'</span><span class="h">'+j[2]+'</span><div class="ans"><label for="j'+i+'" style="position:absolute;left:-9999px">Answer '+(i+1)+'</label><input type="text" id="j'+i+'" maxlength="10"><span class="ok" id="jo'+i+'"></span></div></li>';}).join("");
+    jl.innerHTML=J.map(function(j,i){return '<li><span class="w">'+esc(j[0])+'</span><span class="h">'+esc(j[2])+'</span><div class="ans"><label for="j'+i+'" style="position:absolute;left:-9999px">Answer '+(i+1)+'</label><input type="text" id="j'+i+'" maxlength="10"><span class="ok" id="jo'+i+'"></span></div></li>';}).join("");
     document.getElementById("jcheck").addEventListener("click",function(){
       J.forEach(function(j,i){var v=document.getElementById("j"+i).value.trim().toUpperCase(),o=document.getElementById("jo"+i);
         if(!v){o.textContent="";return;} o.textContent=v===j[1]?"✓":"✗"; o.className="ok "+(v===j[1]?"up":"down");});
@@ -325,17 +328,17 @@ footer .nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--f-mono);f
 
     // Quiz
     var R=D.quiz, ros=document.getElementById("ros"), answered=0, right=0;
-    ros.innerHTML=R.map(function(r,i){return '<li><div class="q">'+r[0]+'</div><div class="opts"><button type="button" data-i="'+i+'" data-v="1">True</button><button type="button" class="ghost" data-i="'+i+'" data-v="0">False</button><span class="res" id="rr'+i+'"></span></div></li>';}).join("");
+    ros.innerHTML=R.map(function(r,i){return '<li><div class="q">'+esc(r[0])+'</div><div class="opts"><button type="button" data-i="'+i+'" data-v="1">True</button><button type="button" class="ghost" data-i="'+i+'" data-v="0">False</button><span class="res" id="rr'+i+'"></span></div></li>';}).join("");
     ros.addEventListener("click",function(e){
       var b=e.target.closest("button"); if(!b) return;
       var i=+b.dataset.i, out=document.getElementById("rr"+i); if(out.dataset.done) return;
       var ok=(b.dataset.v==="1")===R[i][1]; out.dataset.done=1; answered++; if(ok) right++;
-      out.innerHTML='<span class="'+(ok?'up':'down')+'">'+(ok?'Correct':'Wrong')+'.</span> '+(R[i][1]?'True.':'False. '+(R[i][2]||''));
+      out.innerHTML='<span class="'+(ok?'up':'down')+'">'+(ok?'Correct':'Wrong')+'.</span> '+(R[i][1]?'True.':'False. '+esc(R[i][2]||''));
       if(answered===R.length) document.getElementById("rosScore").innerHTML='Score: <span class="amber">'+right+'/'+R.length+'</span>. '+(right===R.length?'Perfect score.':'Answers are in this edition.');
     });
 
   }).catch(function(err){
-    document.querySelector("main").innerHTML='<div style="padding:40px;font-family:var(--f-mono);color:var(--down)">Failed to load data: '+err.message+'</div>';
+    document.querySelector("main").innerHTML='<div style="padding:40px;font-family:var(--f-mono);color:var(--down)">Failed to load data: '+esc(err.message)+'</div>';
   });
 })();
 </script>
