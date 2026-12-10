@@ -176,7 +176,7 @@ body{font-family:'JetBrains Mono','Fira Code','Courier New',monospace;background
 </div>
 <script>
 (function(){
-  var COMMODITY_ID='iron-ore';var DATA_URL='https://gotcommodities.github.io/got-homepage/data.json';
+  var COMMODITY_ID='iron-ore';var DATA_URL='https://terminals.gotcommodities.com/data.json';
   function u(){fetch(DATA_URL,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){var item=null;for(var i=0;i<d.desk.length;i++){if(d.desk[i].id===COMMODITY_ID){item=d.desk[i];break}}if(!item)return;var h=document.getElementById('live-price');if(h)h.textContent=item.v+(item.u.charAt(0)==='/'?item.u:' '+item.u);var t=document.getElementById('live-tag');if(t){t.textContent=item.tag;var c={'Strong':'var(--green)','Surging':'var(--magenta)','Firm':'var(--green)','Critical':'var(--red)','Restricted':'var(--magenta)','Crisis':'var(--red)','Weak':'var(--red)','Soft':'var(--amber)','Correcting':'var(--amber)','Volatile':'var(--amber)','Stabilising':'var(--cyan)'};t.style.color=c[item.tag]||'var(--amber)';t.style.borderColor=c[item.tag]||'var(--amber)'}var m=document.getElementById('live-monthly');if(m)m.textContent=item.m;var dy=document.getElementById('live-day');if(dy&&item.day!==null){dy.textContent=(item.day>=0?'+':'')+item.day+'%';dy.style.color=item.day>=0?'var(--green)':'var(--red)'}else if(dy){dy.textContent='—';dy.style.color='var(--dim)'}var s=document.getElementById('live-source');if(s)s.textContent='Source: '+item.src+' · via GOT Daily Desk';var dt=document.getElementById('live-date');if(dt&&d.edition)dt.textContent=d.edition.sessionCovered||d.edition.date}).catch(function(e){console.log('GOT fetch error:',e)})}u();setInterval(u,1800000)})();
 </script>
 </body>
