@@ -1,83 +1,83 @@
 {
   "edition": {
-    "date": "Friday, December 11, 2026",
-    "statusDate": "FRI 11 DEC 2026 · 07:30 IST",
-    "sessionCovered": "Thu, Dec 10 (gold ~$3,695 (-3.4%) · silver ~$43.75 (-6.9%) · Brent $90 (+0.5%) · copper $5.55 (-0.9%) · BTC ~$47,300 (-3.5%) · ETH ~$1,463 (-1.1%) · Nov CPI: -0.1% m/m, 3.7% y/y, core 2.9% · DXY surges to 105.75 · 10yr 4.93% · S&P 500 -2.91% to 7,047 · VIX 26.34 · WASDE: corn stocks raised to 1.858B bu · Day 284 · Iran claims US drone downed over Qeshm · PCE due Dec 23)",
-    "fomc": "FOMC 8–9 Dec decision Wed 9 Dec: 25bp hike to 4.00–4.25% (unanimous 12–0); prior 3.75–4.00%; SEP median end-2027 4.6% (up from 4.1%); Nov CPI Thu Dec 10: headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y (up from 2.6%); gasoline -8.6% m/m; food +0.5% m/m; shelter +0.4% m/m; DXY surged to 105.75 (highest since Apr 2025); 10yr at 4.93% (briefly 4.99%); S&P 500 -2.91% to 7,047 (9.9% below Oct 6 record 7,819); VIX 26.34; initial claims 193K; PCE and GDP due Dec 23; next FOMC Jan 27, 2027; Polymarket: ~65% odds of Jan hike",
-    "stripNote": "Thu 10 Dec. The November CPI report showed headline consumer prices falling 0.1% month on month — the first monthly decline this year — driven by an 8.6% drop in gasoline. The annual rate held at 3.7%, matching September and roughly in line with consensus of 3.8%. Core CPI excluding food and energy rose 0.2% month on month but the annual rate ticked up to 2.9% from 2.6% — confirming the stickiness that underpinned the Federal Reserve's hawkish dot plot the day before. The DXY dollar index surged 1.1% to 105.75, its highest level since April 2025, as markets priced in the Fed's signalled path of two to three more rate hikes in 2027. Gold plunged approximately 3.4% to around $3,695 per ounce — its biggest daily decline since October 30 — giving back all of Wednesday's post-FOMC gains. Silver crashed approximately 6.9% to around $43.75 per ounce. Platinum fell 5.9% to approximately $1,313 and palladium dropped 2.7% to approximately $922. US equities suffered their worst session in months: the S&P 500 fell 2.91% to 7,047, ending just 10 points from official correction territory at 9.88% below its October 6 record close of 7,819. The Dow dropped 3.13% to 49,149. The Nasdaq Composite fell 3.03% to 23,334. Nvidia fell 5.5% on AI data-centre funding concerns, Apple shed 3.1%, and Microsoft dropped 3.6%. The VIX spiked to 26.34. The 10-year Treasury yield briefly touched 4.99% after the CPI release before settling at approximately 4.93%. Bitcoin fell approximately 3.5% to around $47,300, surrendering Wednesday's push above $50,000. Ethereum declined approximately 1.1% to around $1,463. Brent crude bucked the risk-off trend, closing at approximately $90 per barrel (+0.5%) as Strait of Hormuz geopolitical risk offset the stronger dollar. The EIA reported US commercial crude inventories rose 2.4 million barrels to 424.6 million for the week ending December 4. The Strait of Hormuz crisis entered Day 284 with Iran's military claiming to have downed a US drone over Qeshm Island — a significant escalation if confirmed. The United States pushed shipping companies and oil traders to increase traffic through the strait while offering no additional military support. France and China called for a swift unconditional reopening. Ship-to-ship transfers are moving from Fujairah toward Oman. Only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. The USDA December WASDE report raised US corn ending stocks to 1.858 billion bushels after cutting exports by 100 million bushels — above the trade average of 1.785 billion. Soybean stocks were unchanged at 300 million bushels. Wheat stocks rose 5 million to 748 million bushels. Cotton production was cut 530,000 bales with ending stocks falling to 3.0 million — the tightest in years. US sugar carryout fell to a seven-year low. LME copper fell 0.9% to $5.55 per pound. Zinc dropped 0.7% to approximately $3,510 per tonne. Initial jobless claims rose to 193,000, above the 188,000 forecast. The PCE inflation report and GDP data are due December 23 — the last major release before the January 27 FOMC meeting.",
-    "scoreboardCaption": "Thu 10 Dec session; crypto 24h as of Thu 10 Dec. Ranked best to worst.",
-    "commodleHint": "Gold prices suffered a _____ of 3.4% to $3,695 on Thursday December 10 — their biggest daily decline since October 30 — as the DXY dollar index surged to 105.75",
-    "commodleAnswer": "SLIDE"
+    "date": "Saturday, December 12, 2026",
+    "statusDate": "SAT 12 DEC 2026 \u00b7 07:30 IST",
+    "sessionCovered": "Fri, Dec 11 (oil crash: Brent $84.77 (-6.0%) \u00b7 WTI $77.20 (-5.75%) \u00b7 gold ~$3,727 (+0.9%) \u00b7 silver ~$43.67 \u00b7 copper ~$5.40 (-2.7%) \u00b7 BTC ~$47,100 \u00b7 ETH ~$1,450 \u00b7 S&P 500 7,066 (+0.28%) \u00b7 Nasdaq +1.09% \u00b7 Dow -0.31% \u00b7 VIX 23.25 \u00b7 10yr 4.88% \u00b7 House votes 213-208 to curb Iran war involvement \u00b7 Eisenkot succeeds Netanyahu \u00b7 Day 285)",
+    "fomc": "FOMC 8\u20139 Dec decision Wed 9 Dec: 25bp hike to 4.00\u20134.25% (unanimous 12\u20130); prior 3.75\u20134.00%; SEP median end-2027 4.6% (up from 4.1%); Nov CPI Thu Dec 10: headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y (up from 2.6%); Fri Dec 11: oil crashed 6% on Iran peace hopes; 10yr eased from 4.93% to 4.88%; VIX fell to 23.25 from 26.23; Brent $84.77 (lowest since Aug); next FOMC Jan 27, 2027; Polymarket: ~65% odds of Jan hike",
+    "stripNote": "Fri 11 Dec. Friday's session was dominated by a historic oil sell-off that stripped approximately 6% from crude benchmarks in a single day \u2014 the largest daily decline since August. Brent February 2027 futures settled at $84.77 per barrel, down $5.41 (-6.00%) from Thursday's $90.18. WTI January 2027 futures settled at $77.20, down $4.71 (-5.75%). Both benchmarks hit their lowest levels since August. For the week Brent lost 7.49% and WTI fell 7.16%. The collapse was driven by two developments late on Wednesday and Thursday: the US House of Representatives voted 213\u2013208 to curb American military involvement in Iran, and Gadi Eisenkot succeeded Benjamin Netanyahu as Israeli Prime Minister on Thursday \u2014 a move viewed as opening the door to diplomatic engagement. Analysts characterised the market as 'pricing in the possibility of peace, not peace itself' given that the Strait of Hormuz remains physically closed. The energy sector was the day's biggest casualty: Chevron fell 5.53% and the broader energy sector lost nearly 5%. Despite this drag, the broader market recovered from Thursday's rout: the S&P 500 rose 0.28% to 7,066.17 (+19.60 points), the Nasdaq climbed 1.09% to 23,587.96 led by Broadcom's 8.72% surge, while the Dow slipped 0.31% to 48,993.88 (-154.71 points). The VIX fear gauge fell to 23.25 from 26.23 on Thursday. The 10-year Treasury yield eased from 4.93% to 4.88% as plunging oil tempered inflation expectations; the 2-year fell to 4.74% and the 30-year to 5.26%. Despite Friday's recovery the S&P 500 posted a 3.16% weekly loss \u2014 its second straight \u2014 and remains approximately 9.6% below its October 6 record close of 7,819. Gold rebounded approximately 0.9% to around $3,727 per ounce after Thursday's 3.4% plunge, supported by easing yields and lower energy costs. Kitco reported spot gold at $3,727.10 at 5:02 PM ET, up $44.90 (+1.22%) from their previous close. Silver steadied near $43.67 per ounce. Platinum fell to approximately $1,285 and palladium eased to around $910. LME base metals were broadly weaker: copper fell an estimated 2.7% to approximately $5.40 per pound; nickel declined approximately 1.0% to around $15,200 per tonne; zinc dropped an estimated 1.4% to around $3,460 per tonne. CBOT grains extended post-WASDE declines with March corn settling at 444.00 cents per bushel, January soybeans at 1,264.25 cents, and March wheat at 560.25 cents. Bitcoin held near $47,100 \u2014 roughly flat \u2014 while Ethereum eased to approximately $1,450. The Strait of Hormuz crisis entered Day 285 with the most significant political shift since its onset. The physical situation remains unchanged: only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. Ship-to-ship transfers off Fujairah continue to shift toward Oman. The DRC cobalt export ban continued on approximately its twelfth day. Natural gas fell to approximately $3.30 per MMBtu on continued warm December forecasts. The PCE inflation report and GDP data are due December 23 \u2014 the last major release before the January 27 FOMC meeting.",
+    "scoreboardCaption": "Fri 11 Dec session; crypto 24h as of Fri 11 Dec. Ranked best to worst.",
+    "commodleHint": "Oil prices plunged 6% on Friday as markets priced in the possibility of _____ after the US House voted 213-208 to curb involvement in Iran and Israeli PM Eisenkot signalled diplomatic openness",
+    "commodleAnswer": "PEACE"
   },
   "overview": [
-    "Thursday's session saw a dramatic risk-off move across global markets as the full weight of the Federal Reserve's hawkish 2027 rate path hit asset prices. Gold plunged approximately 3.4% to around $3,695 per ounce — its biggest daily decline since October 30 — as the DXY dollar index surged 1.1% to 105.75, its highest since April 2025. Silver crashed 6.9% to approximately $43.75 per ounce, giving back all of Wednesday's 4.7% gain and then some. Platinum fell 5.9% to around $1,313 and palladium dropped 2.7% to approximately $922. The November CPI report released at 8:30 a.m. ET showed headline inflation at 3.7% year on year with prices falling 0.1% month on month — the first monthly decline this year — driven by an 8.6% drop in gasoline. Core CPI rose to 2.9% year on year from 2.6%, reinforcing the hawkish rate outlook. US equities suffered their worst session in months: the S&P 500 fell 2.91% to 7,047 — ending just 10 points from official correction territory at 9.88% below its October 6 record — while the Dow dropped 3.13% to 49,149 and the Nasdaq fell 3.03% to 23,334. Nvidia fell 5.5% on AI data-centre funding concerns. The VIX spiked to 26.34. The 10-year Treasury yield briefly touched 4.99% after the CPI release before settling at approximately 4.93%. LME copper fell 0.9% to $5.55 per pound. Zinc declined 0.7% to approximately $3,510 per tonne.",
-    "The Strait of Hormuz crisis entered Day 284 with Iran's military claiming to have downed a US drone over Qeshm Island — a significant escalation if confirmed. The United States pushed shipping companies and oil traders to increase Hormuz traffic while offering no additional military support per gCaptain. France and China called for a swift unconditional reopening of the strait. Ship-to-ship transfers off Fujairah are moving toward Oman as attacks continue. Only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. Brent crude bucked the risk-off trend, closing at approximately $90 per barrel (+0.5%) as geopolitical risk offset the stronger dollar. Bitcoin fell approximately 3.5% to around $47,300, surrendering Wednesday's push above $50,000, while Ethereum declined an estimated 1.1% to around $1,463 amid quantum computing security fears. The USDA December WASDE report raised US corn ending stocks to 1.858 billion bushels — above the trade average of 1.785 billion — after cutting exports by 100 million bushels. Soybean stocks were unchanged at 300 million bushels. Wheat stocks rose slightly to 748 million. Cotton production was cut 530,000 bales with ending stocks falling to 3.0 million — the tightest in years — pushing the farm price up 2 cents. US sugar carryout fell to a seven-year low. Initial jobless claims rose to 193,000, above the 188,000 forecast. The DRC cobalt export ban continued with no end date. The PCE inflation report and GDP data due December 23 are the final major releases before the January 27 FOMC meeting."
+    "Friday's session was dominated by a historic oil sell-off as markets began pricing in the possibility of a de-escalation in the Iran\u2013Hormuz conflict. Brent crude plunged 6.0% to $84.77 per barrel and WTI crashed 5.75% to $77.20 \u2014 both hitting their lowest settlements since August \u2014 after the US House voted 213\u2013208 to curb American military involvement in Iran and Gadi Eisenkot succeeded Benjamin Netanyahu as Israeli Prime Minister. The Dow fell 0.31% to 48,994 as energy stocks dropped nearly 5%, but the broader market recovered: the S&P 500 rose 0.28% to 7,066 and the Nasdaq climbed 1.09% to 23,588, led by Broadcom's 8.72% surge. The VIX fell to 23.25 from Thursday's 26.23. The 10-year Treasury yield eased from 4.93% to 4.88% as plunging oil tempered inflation expectations. Despite Friday's modest recovery, the S&P 500 posted a 3.16% weekly loss \u2014 its second straight \u2014 and remains approximately 9.6% below its October 6 record close of 7,819. Gold rebounded approximately 0.9% to around $3,727 per ounce as lower energy costs and easing yields supported the metal after Thursday's 3.4% plunge. Silver steadied near $43.67 per ounce. LME base metals were broadly weaker with copper falling an estimated 2.7% to approximately $5.40 per pound.",
+    "The Strait of Hormuz crisis entered Day 285 with the most significant political development since its onset: the House vote and Israeli leadership change stripped approximately 6% from oil's geopolitical risk premium in a single session, though analysts emphasised the market was 'pricing in the possibility of peace, not peace itself' as the strait remained physically closed. Only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. Ship-to-ship transfers off Fujairah continue to shift toward Oman. Bitcoin held near $47,100, roughly flat on the session, while Ethereum eased to around $1,450. CBOT grains extended post-WASDE declines: March corn settled at 444 cents per bushel, March wheat fell to 560 cents, and January soybeans dropped to 1,264 cents. Natural gas fell to approximately $3.30 per MMBtu as warm December forecasts continued to pressure prices. The DRC cobalt export ban continued on approximately its twelfth day with prices remaining elevated near $50,000 per tonne. Weekly losses were substantial across risk assets: the S&P 500 fell 3.2%, the Dow shed 3.5%, and Brent crude lost 7.5% for the week \u2014 the worst weekly performance for oil since the initial Hormuz escalation."
   ],
   "watchItems": [
     {
-      "title": "November CPI: core rises to 2.9% as annual inflation holds at 3.7% — PCE due Dec 23",
-      "text": "The November CPI report confirmed sticky inflation with the annual rate holding at 3.7% and core CPI rising to 2.9% year on year from 2.6%. While headline prices fell 0.1% month on month — the first monthly decline this year — driven by an 8.6% drop in gasoline, food prices rose 0.5% and shelter climbed 0.4%. The core reading reinforces the Fed's hawkish Summary of Economic Projections which raised the 2027 core PCE forecast to 2.7% from 2.3%. The PCE inflation report and GDP data due December 23 are the final major data before the January 27 FOMC meeting. Polymarket shows approximately 65% odds of another hike in January."
+      "title": "Oil crashes 6% as House vote and Eisenkot succession signal path toward Iran de-escalation",
+      "text": "Brent crude plunged 6.0% to $84.77 and WTI crashed 5.75% to $77.20 on Friday \u2014 their worst day since August and lowest settlements since the initial Hormuz escalation phase. The sell-off was triggered by two developments: the US House voted 213\u2013208 on Wednesday evening to curb American military involvement in Iran, and Gadi Eisenkot succeeded Benjamin Netanyahu as Israeli Prime Minister on Thursday, a move seen as opening the door to diplomacy. For the week Brent lost 7.49% and WTI fell 7.16%. The energy sector was hit hardest, with Chevron falling 5.53% and the broader sector losing nearly 5%. Analysts cautioned the market is pricing in hope, not reality \u2014 the Strait of Hormuz remains physically closed."
     },
     {
-      "title": "S&P 500 ends 10 points from correction as VIX spikes to 26.34",
-      "text": "US equities suffered their worst session in months on Thursday with the S&P 500 falling 2.91% to 7,047 — just 10 points from official correction territory defined as 10% below the October 6 record close of 7,819. The Dow dropped 3.13% to 49,149 and the Nasdaq fell 3.03% to 23,334. The VIX fear gauge spiked to 26.34, up 5.61 points. Technology led losses with Nvidia down 5.5% on AI data-centre funding concerns, Apple shedding 3.1%, Microsoft falling 3.6%, and Alphabet down 3.7%. Materials fell 3.9%. The DXY dollar surge to 105.75 — its highest since April 2025 — created a feedback loop pressuring equities, commodities and crypto simultaneously."
+      "title": "Hormuz Day 285: political shift but physical reality unchanged \u2014 strait remains closed",
+      "text": "The Strait of Hormuz crisis reached its most significant political inflection point on Day 285. The House vote and Eisenkot succession have created the first genuine diplomatic momentum since the crisis began in late February. However, the physical situation remains unchanged: only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. Ship-to-ship transfers continue moving from Fujairah toward Oman. Iran's 'Persian Gulf Strait Authority' has blacklisted approximately 270 vessels. The gap between the political signal and physical reality means energy supply chains remain disrupted for LNG, oil and helium while markets debate the timeline for any potential reopening."
     },
     {
-      "title": "Iran claims US drone downed over Qeshm Island — Hormuz Day 284",
-      "text": "The Strait of Hormuz crisis escalated as Iran's military claimed to have downed a US drone over Qeshm Island. The United States pushed shipping companies and oil traders to increase traffic through the strait while offering no additional military support per gCaptain, sparking pushback over seafarer safety. France and China called for a swift unconditional reopening. Ship-to-ship transfers off Fujairah are moving toward Oman as attacks continue. Only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. Brent crude held near $90 as geopolitical risk supported prices despite the broader risk-off. The situation remains at critical levels for global energy and helium supply routes."
+      "title": "S&P 500 posts 3.2% weekly loss \u2014 second straight \u2014 and sits 29 points from correction",
+      "text": "Despite Friday's 0.28% recovery, the S&P 500 posted a 3.16% weekly loss to close at 7,066 \u2014 approximately 9.6% below its October 6 record close of 7,819 and just 29 points above the 10% correction threshold. The Dow lost 3.5% for the week and the Nasdaq fell 2.5%. The VIX eased to 23.25 from 26.23 on Friday but remains elevated. Technology found support in Broadcom (+8.72%) and semiconductors (+4.2%), but energy dragged with Chevron down 5.53%. The 10-year Treasury yield easing to 4.88% from 4.93% offers a modest tailwind, but the PCE report on December 23 looms as the next catalyst."
     },
     {
-      "title": "WASDE raises corn stocks to 1.858 billion bushels — bearish surprise for grains",
-      "text": "The USDA December WASDE report raised US corn ending stocks to 1.858 billion bushels from 1.758 billion, well above the trade average of 1.785 billion, after cutting exports by 100 million bushels to 3.175 billion. September through November corn shipments are running more than 200 million bushels behind last year. Soybean ending stocks were unchanged at 300 million bushels. Wheat stocks rose 5 million to 748 million. The report was most bullish for cotton, with production cut 530,000 bales and ending stocks falling to 3.0 million — the tightest in years — pushing the farm price up 2 cents to 78 cents per pound. US sugar carryout fell to a seven-year low of 1.678 million short tons."
+      "title": "PCE inflation data due December 23 \u2014 last major release before January 27 FOMC",
+      "text": "The November PCE report and GDP data on December 23 represent the final major data points before the January 27 FOMC meeting. November CPI already showed core inflation rising to 2.9% year on year from 2.6%, reinforcing the Fed's hawkish dot plot. However, Friday's oil crash \u2014 if sustained \u2014 could significantly temper December inflation readings. The 10-year yield eased to 4.88% from 4.93% on the oil decline. Polymarket still shows approximately 65% odds of another rate hike in January, but this may fall if oil remains near $85 and the Iran de-escalation continues."
     }
   ],
   "desk": [
     {
       "id": "gold",
       "name": "Gold",
-      "v": "$3,695",
+      "v": "$3,727",
       "u": "/oz",
-      "day": -3.4,
-      "m": "Biggest daily drop since Oct 30 · gave back all of Wed's post-FOMC rally · USAGOLD: $3,697.60 (-$135.25, -3.53%) · Babypips: $3,694 (-3.41%) · DXY surged to 105.75 (highest since Apr 2025) · 10yr hit 4.99% briefly, settled 4.93% · Nov CPI: 3.7% y/y, core 2.9% · S&P 500 -2.91% · PCE due Dec 23",
-      "tag": "Weak",
-      "sum": "Gold plunged approximately 3.4% to around $3,695 per ounce on Thursday — its biggest daily decline since October 30 — as the DXY dollar index surged 1.1% to 105.75, its highest level since April 2025. The selloff erased all of Wednesday's post-FOMC gains as the November CPI report confirmed sticky core inflation at 2.9% year on year. The 10-year Treasury yield briefly touched 4.99% before settling at 4.93%. PCE data on December 23 is the next major catalyst before the January 27 FOMC meeting.",
-      "src": "USAGOLD · Babypips · Trading Economics",
+      "day": 0.9,
+      "m": "Rebounded from Thu's 3.4% plunge \u00b7 Kitco spot 5:02 PM ET: $3,727.10, +$44.90 (+1.22%) \u00b7 day high $3,741, low $3,641 \u00b7 oil crash tempered inflation expectations \u00b7 10yr eased from 4.93% to 4.88% \u00b7 VIX fell to 23.25 \u00b7 Fool futures: $3,745.30 (-0.01%) \u00b7 DXY likely softened from 105.75 \u00b7 weekly still down \u00b7 PCE due Dec 23",
+      "tag": "Firm",
+      "sum": "Gold rebounded approximately 0.9% to around $3,727 per ounce on Friday, recovering from Thursday's 3.4% plunge as the oil crash tempered inflation expectations and eased Treasury yields. Kitco reported spot gold at $3,727.10 at 5:02 PM ET, up $44.90. The 10-year yield dropped from 4.93% to 4.88% on the oil decline. The recovery was modest relative to Thursday's loss, and gold remains well below Wednesday's post-FOMC levels. PCE data on December 23 is the next major catalyst.",
+      "src": "Kitco \u00b7 Motley Fool \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/gold"
     },
     {
       "id": "silver",
       "name": "Silver",
-      "v": "$43.75",
+      "v": "$43.67",
       "u": "/oz",
-      "day": -6.9,
-      "m": "Crashed 6.9% — worst performer on the desk · gave back all of Wed's 4.7% rally · USAGOLD: $43.76, -$3.25 (-6.91%) · G/S ratio widened to ~84.5 from ~81 · DXY surged to 105.75 · industrial demand concerns amid equity selloff · S&P 500 -2.91% · VIX 26.34 · NVIDIA -5.5%",
-      "tag": "Weak",
-      "sum": "Silver crashed approximately 6.9% to around $43.75 per ounce on Thursday — the worst performer on the commodity desk — giving back all of Wednesday's 4.7% gain. The gold-silver ratio widened sharply to approximately 84.5 from 81 as industrial metal fears joined the precious metals rout. The DXY surge to 105.75 and equity selloff (S&P 500 -2.91%) drove risk-off selling across the complex. Silver now sits near its lowest since mid-November.",
-      "src": "USAGOLD · Babypips · Trading Economics",
+      "day": -0.2,
+      "m": "Steadied after Thu's 6.9% crash \u00b7 Kitco spot 5:02 PM ET: $43.670, +$0.660 (+1.52% from Kitco prev close) \u00b7 day high $44.59, low $43.22 \u00b7 DailyMetalPrice: $43.44 \u00b7 GSM: ~$43.40 (+0.6%) \u00b7 G/S ratio ~85 \u00b7 DXY likely softened \u00b7 oil crash mixed signal for industrial metals",
+      "tag": "Steady",
+      "sum": "Silver steadied near $43.67 per ounce on Friday after Thursday's brutal 6.9% crash. Kitco reported spot silver at $43.670 at 5:02 PM ET, with a session high of $44.59 and low of $43.22. The gold-silver ratio widened further to approximately 85. The oil crash provided mixed signals: lower energy costs support industrial activity but the reduced geopolitical premium weighs on commodity sentiment broadly. Silver remains well below Wednesday's post-FOMC levels.",
+      "src": "Kitco \u00b7 DailyMetalPrice \u00b7 Golden State Mint",
       "srcUrl": "https://www.gotcommodities.com/silver"
     },
     {
       "id": "oil",
       "name": "Oil",
-      "v": "$90",
+      "v": "$84.77",
       "u": "Brent Feb /bbl",
-      "day": 0.5,
-      "m": "Brent Feb ~$90 (+0.5%) per Nation Thailand close · bucked risk-off trend on Hormuz support · WTI ~$82 (flat) · EIA: crude +2.4M bbl to 424.6M (wk ending Dec 4) · gasoline +4.4M bbl · distillates +5.9M bbl · Day 284 · Iran claims US drone downed over Qeshm · US pushing shipping traffic · 2027 surplus outlook · Chinese demand down ~8% in 2026 · SPR at record low 267.1M bbl",
-      "tag": "Steady",
-      "sum": "Brent crude bucked the broader risk-off trend on Thursday, closing at approximately $90 per barrel (+0.5%) as Strait of Hormuz geopolitical risk supported prices despite the DXY surge to 105.75. Iran's military claimed to have downed a US drone over Qeshm Island, a fresh escalation. WTI settled near $82, roughly flat. EIA data showed US crude inventories rose 2.4 million barrels to 424.6 million, with gasoline stocks up 4.4 million. The surplus outlook for 2027 caps gains.",
-      "src": "Nation Thailand · EIA · Trading Economics · Reuters",
+      "day": -6.0,
+      "m": "Brent Feb $84.77 (-$5.41, -6.00%) per EnergyNow \u00b7 lowest since August \u00b7 WTI Jan $77.20 (-$4.71, -5.75%) \u00b7 weekly: Brent -7.49%, WTI -7.16% \u00b7 House voted 213-208 to curb Iran involvement \u00b7 Eisenkot succeeds Netanyahu \u00b7 'pricing in peace, not peace itself' \u00b7 Hormuz still closed \u00b7 Day 285 \u00b7 Chevron -5.53% \u00b7 energy sector -4.8%",
+      "tag": "Weak",
+      "sum": "Brent crude plunged 6.0% to $84.77 per barrel on Friday \u2014 its lowest settlement since August \u2014 while WTI crashed 5.75% to $77.20. EnergyNow confirmed both benchmarks hit their lowest levels since August. For the week Brent lost 7.49% and WTI fell 7.16%. The collapse was driven by the US House voting 213\u2013208 to curb involvement in Iran and Gadi Eisenkot succeeding Netanyahu as Israeli PM, stripping the geopolitical risk premium from crude. The Strait of Hormuz remains physically closed on Day 285.",
+      "src": "EnergyNow \u00b7 Nation Thailand \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/oil"
     },
     {
       "id": "copper",
       "name": "Copper",
-      "v": "$5.55",
+      "v": "$5.40",
       "u": "/lb",
-      "day": -0.9,
-      "m": "LME 3-mo $12,247/t (-0.9%) per Business Recorder · DXY surged to 105.75 · 'death cross' flagged (50-day MA below 200-day MA) · Yangshan premium $420/t (down from record $500) · AI data-centre funding concerns pressuring demand outlook · NVIDIA -5.5% · Nov CPI: core 2.9% · rate path weighing on growth outlook",
+      "day": -2.7,
+      "m": "DailyMetalPrice: $5.39/lb (Dec 11) \u00b7 down from $5.55 on Thu \u00b7 base metals broadly weaker despite oil-led VIX decline \u00b7 DXY eased from 105.75 \u00b7 'death cross' flagged on Thu \u00b7 Yangshan premium $420/t \u00b7 oil crash mixed for copper demand outlook \u00b7 10yr eased to 4.88%",
       "tag": "Soft",
-      "sum": "Copper fell 0.9% to approximately $5.55 per pound on Thursday as the DXY dollar index surged to 105.75. Reuters via Business Recorder reported a 'death cross' forming with the 50-day moving average crossing below the 200-day for the first time since the November selloff. The Yangshan copper premium eased to $420 per tonne, down from a record $500 last month. AI data-centre funding concerns weighed on the demand outlook after Nvidia fell 5.5%. Key support at $5.42/lb.",
-      "src": "Business Recorder · Reuters · Trading Economics · LME",
+      "sum": "Copper fell an estimated 2.7% to approximately $5.40 per pound on Friday, extending Thursday's losses despite the VIX declining to 23.25. DailyMetalPrice reported copper at $5.39 per pound. The broader base metals complex weakened further as the oil crash raised questions about global demand, though easing Treasury yields (10-year to 4.88%) and a potentially softer dollar provided partial support. The 'death cross' flagged on Thursday continues to weigh on technical sentiment.",
+      "src": "DailyMetalPrice \u00b7 Reuters \u00b7 LME",
       "srcUrl": "https://www.gotcommodities.com/copper"
     },
     {
@@ -86,106 +86,106 @@
       "v": "$158",
       "u": "/t Newcastle",
       "day": null,
-      "m": "Holding at highest since Sep 2023 · Chinese mine safety shutdowns continue · LNG-to-coal switching ongoing · Hormuz Day 284 · attacks spreading to Gulf of Oman · up ~48% YTD · DXY surged to 105.75 · stronger dollar modest headwind",
+      "m": "Holding near $158 \u00b7 oil crash could reduce coal-switching demand if Hormuz reopening lowers LNG costs \u00b7 but physical strait still closed \u00b7 Chinese mine safety shutdowns continue \u00b7 Day 285 \u00b7 House vote and Eisenkot succession first real peace signal \u00b7 up ~48% YTD",
       "tag": "Strong",
-      "sum": "Newcastle coal held near $158 per tonne — the highest since September 2023 — driven by continued Chinese mine safety shutdowns and ongoing LNG-to-coal switching amid the Strait of Hormuz crisis on Day 284. The stronger dollar at 105.75 provided a modest headwind for dollar-denominated commodities. Coal is now up approximately 48% year to date.",
-      "src": "Trading Economics · ICE · IEA",
+      "sum": "Newcastle coal held near $158 per tonne. The oil crash on Friday raises the question of whether coal's Hormuz-driven premium could unwind: if peace prospects lead to eventual reopening, LNG supply normalisation would reduce LNG-to-coal switching. However, the strait remains physically closed on Day 285 and Chinese mine safety shutdowns continue to constrain domestic supply. Coal is up approximately 48% year to date.",
+      "src": "Trading Economics \u00b7 ICE \u00b7 IEA",
       "srcUrl": "https://www.gotcommodities.com/coal"
     },
     {
       "id": "platinum",
       "name": "Platinum",
-      "v": "$1,313",
+      "v": "$1,285",
       "u": "/oz",
-      "day": -5.9,
-      "m": "USAGOLD: $1,313.10, -$82.95 (-5.94%) · gave back all of Wed's 3.7% rally · still down ~55% from Jan 2026 ATH $2,924 · SA supply constrained · DXY surged to 105.75 · rate path hawkish · PCE due Dec 23",
+      "day": -2.1,
+      "m": "DailyMetalPrice: $1,282.90 (Dec 11) \u00b7 GSM: ~$1,285 (-0.3% intraday) \u00b7 extended Thu's 5.9% selloff \u00b7 still down ~56% from Jan 2026 ATH $2,924 \u00b7 SA supply constrained \u00b7 10yr eased to 4.88% \u00b7 oil crash mixed signal for PGMs",
       "tag": "Weak",
-      "sum": "Platinum fell 5.9% to approximately $1,313 per ounce on Thursday, giving back all of Wednesday's 3.7% post-FOMC gain. The USAGOLD ticker showed $1,313.10, down $82.95. Platinum remains approximately 55% below its January 2026 all-time high of $2,924 per ounce. South African mine supply remains constrained, but the stronger dollar and hawkish rate outlook continue to dominate price action. Key support at $1,290; resistance at $1,350.",
-      "src": "USAGOLD · Trading Economics",
+      "sum": "Platinum fell approximately 2.1% to around $1,285 per ounce on Friday, extending Thursday's 5.9% selloff. DailyMetalPrice reported $1,282.90. The metal remains approximately 56% below its January 2026 all-time high of $2,924. The oil crash provided mixed signals for PGMs: lower energy costs support industrial use but the reduced risk premium weighs broadly. South African supply remains constrained. Key support at $1,250; resistance at $1,310.",
+      "src": "DailyMetalPrice \u00b7 Golden State Mint \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/platinum"
     },
     {
       "id": "palladium",
       "name": "Palladium",
-      "v": "$922",
+      "v": "$910",
       "u": "/oz",
-      "day": -2.7,
-      "m": "Profile News: $923.60 (-2.7%) · fell with the broader precious metals complex · EV transition headwind · below 50-day and 200-day MAs · DXY surged to 105.75 · rate path weighing on auto demand outlook",
+      "day": -1.3,
+      "m": "DailyMetalPrice: $909 (Dec 11) \u00b7 GSM: ~$910 \u00b7 extended Thu's 2.7% decline \u00b7 EV transition headwind continues \u00b7 below 50-day and 200-day MAs \u00b7 10yr eased to 4.88% \u00b7 auto demand still rate-sensitive",
       "tag": "Weak",
-      "sum": "Palladium fell approximately 2.7% to around $922 per ounce on Thursday, joining the broader precious metals rout driven by the DXY surge to 105.75. Profile News cited palladium at $923.60. The EV transition headwind and hawkish rate path continue to weigh on palladium's demand outlook from the auto sector. Key support at $900; resistance at $945.",
-      "src": "Profile News · Trading Economics",
+      "sum": "Palladium fell approximately 1.3% to around $910 per ounce on Friday, extending Thursday's 2.7% decline. DailyMetalPrice reported $909. The EV transition continues to erode catalytic converter demand, palladium's primary use case. The easing of Treasury yields to 4.88% is a modest positive for auto financing but the hawkish rate path still weighs on vehicle sales. Key support at $890; resistance at $930.",
+      "src": "DailyMetalPrice \u00b7 Golden State Mint \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/palladium"
     },
     {
       "id": "hormuz",
       "name": "Hormuz Terminal",
       "v": "Closed",
-      "u": "Day 284 · Iran claims US drone downed over Qeshm",
+      "u": "Day 285 \u00b7 House vote & Eisenkot succession",
       "day": null,
-      "m": "Day 284 · Iran's military claims downed US drone over Qeshm Island · US pushing shipowners to increase traffic, offering no extra military support per gCaptain · France & China call for swift unconditional reopening · STS transfers moving from Fujairah toward Oman · 2 transits on Dec 6 vs 85/day baseline · ~270 vessels blacklisted · Iran's 'Persian Gulf Strait Authority' lists 250+ non-compliant ships · Brent held $90 on geopolitical risk",
-      "tag": "Critical",
-      "sum": "The Strait of Hormuz crisis entered Day 284 with Iran's military claiming to have downed a US drone over Qeshm Island — a significant escalation if confirmed. The United States pushed shipping companies and oil traders to increase traffic through the strait while offering no additional military support per gCaptain, drawing pushback over seafarer safety. France and China called for a swift unconditional reopening. Ship-to-ship transfers off Fujairah are moving toward Oman. Only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day. Brent held near $90 on geopolitical risk.",
-      "src": "Straits.live · gCaptain · Splash247 · Reuters",
+      "m": "Day 285 \u00b7 MAJOR POLITICAL SHIFT: US House voted 213-208 to curb military involvement in Iran (Wed evening) \u00b7 Gadi Eisenkot succeeded Netanyahu as Israeli PM (Thu) \u00b7 oil crashed 6% on 'peace hopes' \u00b7 but strait physically UNCHANGED \u00b7 2 transits Dec 6 vs 85/day baseline \u00b7 STS transfers moving from Fujairah to Oman \u00b7 ~270 vessels blacklisted \u00b7 'pricing in peace, not peace itself' \u00b7 Islamabad Talks referenced \u00b7 Wikipedia: '2026 Iran war ceasefire' article exists",
+      "tag": "Escalating",
+      "sum": "The Strait of Hormuz crisis reached its most significant political inflection point on Day 285. The US House voted 213\u2013208 to curb American military involvement in Iran, and Gadi Eisenkot succeeded Netanyahu as Israeli PM \u2014 a combination that stripped approximately 6% from oil's risk premium in a single session. However, the physical reality is unchanged: the strait remains closed with only two vessel transits on December 6 versus 85 per day baseline. Analysts emphasise markets are 'pricing in the possibility of peace, not peace itself.' The gap between political signal and operational reality remains wide.",
+      "src": "EnergyNow \u00b7 Reuters \u00b7 gCaptain \u00b7 Splash247",
       "srcUrl": "https://www.gotcommodities.com/hormuzterminal"
     },
     {
       "id": "corn",
       "name": "Corn",
-      "v": "448¢",
+      "v": "444\u00a2",
       "u": "/bu Mar",
-      "day": -1.5,
-      "m": "WASDE bearish: ending stocks raised to 1.858B bu (from 1.758B) · above trade avg 1.785B · exports cut 100M bu to 3.175B · Sep-Nov shipments running 200M+ behind last year · stocks-to-use 11.5% · farm price $4.60 unchanged · managed-money shorts remain large · PCE Dec 23",
+      "day": -0.9,
+      "m": "Mar-27 settled 444.00\u00a2 per IndexBox (Dec 11) \u00b7 Dec-26 settled 427.25\u00a2 \u00b7 continued post-WASDE selling \u00b7 ending stocks 1.858B bu (above trade avg) \u00b7 exports cut 100M bu \u00b7 Sep-Nov shipments running 200M+ behind \u00b7 oil crash potentially positive for ethanol margins \u00b7 DXY likely softened",
       "tag": "Weak",
-      "sum": "March corn fell an estimated 1.5% to approximately 448 cents per bushel on Thursday after the USDA December WASDE report raised ending stocks to 1.858 billion bushels — above the trade average of 1.785 billion — by cutting exports 100 million bushels to 3.175 billion. September through November corn shipments are running more than 200 million bushels behind last year. The bearish report pushed the stocks-to-use ratio to 11.5%. The season-average farm price was unchanged at $4.60.",
-      "src": "USDA · CME · Ag Optimus · McKeany-Flavell",
+      "sum": "March corn settled at 444.00 cents per bushel on Friday per IndexBox, extending post-WASDE declines. The bearish USDA report raising ending stocks to 1.858 billion bushels \u2014 above the trade average \u2014 continues to weigh. Exports were cut 100 million bushels to 3.175 billion as shipments run more than 200 million behind last year. The oil crash could modestly support ethanol demand by improving blending economics at lower energy costs. December 2026 corn settled at 427.25 cents.",
+      "src": "IndexBox \u00b7 USDA \u00b7 CME",
       "srcUrl": "https://www.gotcommodities.com/corn"
     },
     {
       "id": "wheat",
       "name": "Wheat",
-      "v": "573¢",
+      "v": "560\u00a2",
       "u": "/bu Mar",
-      "day": -1.2,
-      "m": "WASDE: stocks +5M bu to 748M · imports +5M · farm price cut 10¢ to $6.10 · world production +1.7 MMT to 829.2 MMT (India, Argentina, Canada raised) · world carryout +2.1 MMT to 282.9 MMT · global supply ample · DXY surged to 105.75 · stuck near 5½-month lows",
+      "day": -2.3,
+      "m": "Mar-27 CBOT SRW settled 560.25\u00a2 per IndexBox (Dec 11) \u00b7 Dec-26 at 534.75\u00a2 \u00b7 KCBT Mar 606.25\u00a2 \u00b7 MGE Mar 624.50\u00a2 \u00b7 extended post-WASDE decline \u00b7 global production +1.7 MMT to 829.2 MMT \u00b7 world carryout +2.1 MMT to 282.9 MMT \u00b7 DXY likely softened but grain fundamentals bearish",
       "tag": "Weak",
-      "sum": "March Chicago SRW wheat fell an estimated 1.2% to approximately 573 cents per bushel on Thursday after the USDA WASDE report raised global wheat production 1.7 million tonnes to 829.2 million and increased world carryout 2.1 million tonnes to 282.9 million. US ending stocks rose 5 million bushels to 748 million. The season-average farm price was cut 10 cents to $6.10. US stocks remain 19% below last year despite the increase. Key support at 565 cents; resistance at 585 cents.",
-      "src": "USDA · CME · American Ag Network",
+      "sum": "March Chicago SRW wheat fell an estimated 2.3% to 560.25 cents per bushel on Friday per IndexBox, extending the post-WASDE selloff. The USDA raised global wheat production 1.7 million tonnes to 829.2 million and increased world carryout 2.1 million tonnes to 282.9 million. KCBT March wheat settled at 606.25 cents and MGE at 624.50 cents. The ample global supply outlook continues to cap prices despite US stocks remaining 19% below last year.",
+      "src": "IndexBox \u00b7 USDA \u00b7 CME",
       "srcUrl": "https://www.gotcommodities.com/wheat"
     },
     {
       "id": "soybean",
       "name": "Soybean",
-      "v": "1,279¢",
+      "v": "1,264\u00a2",
       "u": "/bu Jan",
-      "day": 0.9,
-      "m": "WASDE neutral: ending stocks unchanged at 300M bu · crush cut 20M to 2.76B · exports raised 20M to 1.74B · oil production cut 60M lb · oil ending stocks 1.69B lb · Brazil 186 MMT · Argentina 50 MMT · McKeany: Jan-27 near $12.79 post-WASDE · farm price $12.10 unchanged · soybean oil 68¢/lb",
-      "tag": "Mixed",
-      "sum": "January soybeans rose an estimated 0.9% to approximately 1,279 cents per bushel on Thursday after the USDA December WASDE report left ending stocks unchanged at 300 million bushels. Crush was cut 20 million bushels to 2.76 billion while exports were raised 20 million to 1.74 billion. McKeany-Flavell reported January soybeans near $12.79 post-WASDE. Brazil's production estimate holds at 186 million tonnes. Soybean oil ending stocks were cut to 1.69 billion pounds.",
-      "src": "USDA · CME · McKeany-Flavell · Ag Optimus",
+      "day": -1.2,
+      "m": "Jan-27 settled 1,264.25\u00a2 per IndexBox (Dec 11) \u00b7 Mar-27 at 1,261.25\u00a2 \u00b7 continued post-WASDE decline \u00b7 ending stocks unchanged at 300M bu \u00b7 crush cut 20M \u00b7 exports +20M \u00b7 Brazil 186 MMT \u00b7 soybean oil ending stocks cut \u00b7 oil crash potentially supports crush margins",
+      "tag": "Soft",
+      "sum": "January soybeans fell approximately 1.2% to 1,264.25 cents per bushel on Friday per IndexBox, extending post-WASDE selling. The USDA left ending stocks unchanged at 300 million bushels. March soybeans settled at 1,261.25 cents. Brazil's production estimate holds at 186 million tonnes. The oil crash could modestly support crush margins by lowering energy costs for soybean processors. Central Illinois cash bids were reported at $12.39 per bushel.",
+      "src": "IndexBox \u00b7 USDA \u00b7 CME",
       "srcUrl": "https://www.gotcommodities.com/soybean"
     },
     {
       "id": "crypto",
       "name": "Cryptocurrencies",
-      "v": "$47,300",
+      "v": "$47,100",
       "u": "BTC",
-      "day": -3.5,
-      "m": "ETH ~$1,463 (-1.1%) · surrendered Wed's push above $50K · Motley Fool: BTC $47,337 (-6.1% 24h) · quantum computing security fears · spot ETF outflows: IBIT -5.7%, FBTC -5.6%, ETHA -2.7% · S&P 500 -2.91% · VIX 26.34 · DXY 105.75 · still >62% below ATH $126,198 · Fear & Greed deep in extreme fear",
-      "tag": "Weak",
-      "sum": "Bitcoin fell approximately 3.5% from the previous session to around $47,300 on Thursday, surrendering Wednesday's push above $50,000 as the broader risk-off accelerated. Motley Fool reported BTC at $47,337 (-6.1% over 24 hours). Ethereum declined an estimated 1.1% to around $1,463. Quantum computing security fears added to the pressure alongside the hawkish rate outlook. Spot ETF outflows were heavy: IBIT fell 5.7% and FBTC 5.6%. Bitcoin remains more than 62% below its October 2025 all-time high of $126,198.",
-      "src": "Motley Fool · Babypips · CoinGecko",
+      "day": -0.4,
+      "m": "ETH ~$1,450 (-0.9%) \u00b7 Fortune 8 AM ET: BTC $46,685 (-3.2%) \u00b7 Fool late-day ticker: $47,145 (+0.5%) \u00b7 CoinStats early AM: $46,691 (-4.3% 24h) \u00b7 Fear & Greed: 5 (extreme fear) \u00b7 oil crash positive for risk \u00b7 10yr eased to 4.88% \u00b7 still >62% below ATH $126,198 \u00b7 ETH exit queue 1.4M ETH",
+      "tag": "Mixed",
+      "sum": "Bitcoin held near $47,100 on Friday \u2014 roughly flat \u2014 after recovering from early-session lows near $46,500. The Motley Fool late-day ticker showed $47,145 (+0.5%). Ethereum eased to approximately $1,450. The oil crash and declining Treasury yields provided modest support to risk sentiment, but the Fear & Greed index remained at an extreme-fear reading of 5. The Ethereum staking exit queue swelled to 1.4 million ETH. Bitcoin remains more than 62% below its October 2025 all-time high of $126,198.",
+      "src": "Fortune \u00b7 Motley Fool \u00b7 CoinStats",
       "srcUrl": "https://www.gotcommodities.com/cryptocurrencies"
     },
     {
       "id": "lng",
       "name": "LNG",
-      "v": "$27",
+      "v": "$26",
       "u": "/MMBtu JKM",
       "day": null,
-      "m": "JKM volatile $24–27 · GlobalLNG Hub Dec 4: low-$24s for Jan delivery · Dec 7 LNG carrier attack pushed prices higher · attacks spreading to Gulf of Oman · Qatar shipments ~2/3 pre-war levels per Kpler · Henry Hub ~$3.45 · TTF ~$26.7 on Dec 4 · EU gas storage ~62% (decade low, down 16% YoY) · Day 284 · Iran claims drone downing",
+      "m": "JKM volatile $24\u201327 \u00b7 oil crash and peace hopes could push JKM lower if Hormuz reopening materialises \u00b7 strait physically unchanged \u00b7 attacks spreading to Gulf of Oman \u00b7 Qatar shipments ~2/3 pre-war levels per Kpler \u00b7 Henry Hub ~$3.30 (5-week low) \u00b7 TTF ~$25\u201327 \u00b7 EU gas storage ~62% (decade low) \u00b7 Day 285",
       "tag": "Critical",
-      "sum": "Asian LNG spot prices remain volatile near $24–27 per MMBtu for January delivery. The GlobalLNG Hub weekly report showed JKM at the low-$24s on December 4 before the LNG carrier attack on December 7 likely pushed prices higher. The Strait of Hormuz crisis entered Day 284 with Iran claiming to have downed a US drone. EU gas storage at approximately 62% is a decade low, down 16% year on year. Qatar LNG shipments remain at approximately two-thirds of pre-war levels per Kpler.",
-      "src": "GlobalLNG Hub · S&P Global Platts · Reuters · Kpler",
+      "sum": "Asian LNG spot prices remain volatile with JKM estimated near $26 per MMBtu. The oil crash on Friday raises the prospect that an eventual Hormuz reopening could normalise LNG supply routes \u2014 a bearish scenario for JKM. However, the strait remains physically closed on Day 285, with Qatar LNG shipments at approximately two-thirds of pre-war levels per Kpler. EU gas storage at approximately 62% is a decade low. The House vote and Eisenkot succession represent the first real political catalyst for potential de-escalation.",
+      "src": "GlobalLNG Hub \u00b7 S&P Global Platts \u00b7 Reuters \u00b7 Kpler",
       "srcUrl": "https://tradingeconomics.com/commodity/lng"
     },
     {
@@ -194,10 +194,10 @@
       "v": "$1,200",
       "u": "/t CFR SE Asia",
       "day": null,
-      "m": "FOB Kuwait ~$765 · Hormuz Day 284 · Iran claims US drone downed over Qeshm · STS transfers moving from Fujairah to Oman · 2 transits Dec 6 vs 85/day baseline · nickel HPAL: each $100/t sulfur rise adds ~$1,000/t to costs · 600,000t battery-nickel capacity at risk · ~270 vessels blacklisted",
+      "m": "FOB Kuwait ~$765 \u00b7 Hormuz Day 285 \u00b7 MAJOR: House vote & Eisenkot succession \u2192 oil crashed 6% \u00b7 peace hopes could eventually ease sulfur supply routes \u00b7 but strait physically unchanged \u00b7 STS transfers moving to Oman \u00b7 ~270 vessels blacklisted \u00b7 HPAL nickel costs elevated",
       "tag": "Critical",
-      "sum": "Sulfur remains elevated at approximately $1,200 per tonne CFR Southeast Asia. The Strait of Hormuz crisis continues on Day 284 with Iran claiming to have downed a US drone over Qeshm Island. Ship-to-ship transfers are moving from Fujairah toward Oman. Only two vessels transited on December 6 versus 85 per day baseline. The sulfur price surge continues to cascade through the battery supply chain: each $100 per tonne rise adds approximately $1,000 per tonne to Indonesian HPAL nickel production costs.",
-      "src": "SMM · Argus Media · Red Door Research · Wood Mackenzie",
+      "sum": "Sulfur remains elevated at approximately $1,200 per tonne CFR Southeast Asia. The Hormuz peace hopes that crashed oil 6% on Friday could eventually ease sulfur supply routes if the strait reopens \u2014 but the physical reality is unchanged on Day 285 with the strait still closed. Ship-to-ship transfers continue moving from Fujairah toward Oman. The sulfur price surge continues to cascade through the battery supply chain, adding approximately $1,000 per tonne to Indonesian HPAL nickel costs for each $100 rise.",
+      "src": "SMM \u00b7 Argus Media \u00b7 Red Door Research",
       "srcUrl": "https://www.argusmedia.com/en/news/sulphur"
     },
     {
@@ -206,22 +206,22 @@
       "v": "$358",
       "u": "/t MOP CFR Brazil",
       "day": null,
-      "m": "BPC India $383 CFR · China benchmark ~$348 · WASDE: corn stocks raised to 1.858B bu · soybeans unchanged · wheat stocks +5M · cotton tightened · fertiliser demand signals mixed · DXY surged to 105.75 · PCE Dec 23",
+      "m": "BPC India $383 CFR \u00b7 China benchmark ~$348 \u00b7 grain prices extending post-WASDE declines \u00b7 corn stocks bearish \u00b7 oil crash could lower input costs for fertiliser logistics \u00b7 DXY likely softened from 105.75",
       "tag": "Steady",
-      "sum": "Muriate of potash (MOP) CFR Brazil holds at approximately $358 per tonne. BPC's India contract remains approximately $25 above China's 2026 benchmark at $383 per tonne CFR. The USDA WASDE report on Thursday showed mixed signals for fertiliser demand: corn stocks were raised bearishly while cotton tightened. The stronger dollar at 105.75 provides a modest headwind for fertiliser imports.",
-      "src": "World Bank · Argus Media",
+      "sum": "Muriate of potash (MOP) CFR Brazil holds at approximately $358 per tonne. BPC's India contract remains at $383 per tonne CFR. Grain prices extending their post-WASDE declines provide mixed signals for fertiliser demand: lower crop prices could reduce farmer purchasing power, but the oil crash \u2014 if sustained \u2014 would lower logistics costs for fertiliser distribution.",
+      "src": "World Bank \u00b7 Argus Media",
       "srcUrl": "https://www.worldbank.org/en/research/commodity-markets"
     },
     {
       "id": "antimony",
       "name": "Antimony",
-      "v": "¥92,000",
+      "v": "\u00a592,000",
       "u": "/t #1 ingot China",
       "day": null,
-      "m": "Weak demand trend continues in Dec per SunSirs · 'downward trend' in December · 'price rally proves short-lived' per SMM · export-control extension to Jan 27, 2027 · downstream demand weak · northern mines stopped for winter · DXY surged to 105.75",
+      "m": "Weak demand trend continues in Dec per SunSirs \u00b7 'downward trend' in December \u00b7 export-control extension to Jan 27, 2027 \u00b7 northern mines stopped for winter \u00b7 oil crash has minimal direct impact on antimony \u00b7 downstream demand weak",
       "tag": "Weak",
-      "sum": "Chinese antimony (#1 ingot) holds near ¥92,000 per tonne. SunSirs reports a continued weak demand trend with the market in a downward trajectory in December. SMM notes the recent price rally proved short-lived. Northern mines have largely stopped mining and ore dressing for winter. China's export-control extension to January 27, 2027 constrains supply to international markets even as domestic prices soften.",
-      "src": "SMM · SunSirs · Fastmarkets",
+      "sum": "Chinese antimony (#1 ingot) holds near \u00a592,000 per tonne. SunSirs continues to report a weak demand trend with the market in a downward trajectory in December. Northern mines have largely stopped for winter. Friday's oil crash has minimal direct impact on antimony markets, though the broader de-escalation signal could eventually ease some supply-chain bottlenecks if the geopolitical situation improves.",
+      "src": "SMM \u00b7 SunSirs \u00b7 Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/terminals/antimony"
     },
     {
@@ -230,22 +230,22 @@
       "v": "Ga $2,100/kg",
       "u": "ex-China",
       "day": null,
-      "m": "Ex-China Ga ~$2,100/kg wholesale · European delivered ~$3,150/kg · Ge ex-China spot reportedly >$17,000/kg · extension to Jan 27, 2027 · CSIS: US-China trade truce has not solved gallium problem · DXY surged to 105.75 · Korea Zinc Clarksville plant planned",
+      "m": "Ex-China Ga ~$2,100/kg wholesale \u00b7 DailyMetalPrice: $263.75/kg (Chinese domestic, different market) \u00b7 European delivered ~$3,150/kg \u00b7 Ge ex-China spot >$17,000/kg \u00b7 export-control extension to Jan 27, 2027 \u00b7 CSIS: US-China truce has not solved gallium problem",
       "tag": "Restricted",
-      "sum": "Gallium holds near $2,100 per kilogram outside China on a wholesale basis. CSIS analysis confirms the US-China trade truce has not solved the gallium supply problem. Germanium ex-China spot remains above $17,000 per kilogram. The export-control extension to January 27, 2027 continues to limit supply. European delivered gallium at $3,150 per kilogram. The stronger dollar at 105.75 provides marginal headwinds.",
-      "src": "Fastmarkets · Benchmark Minerals · CSIS",
+      "sum": "Gallium holds near $2,100 per kilogram outside China on a wholesale basis. DailyMetalPrice reported Chinese domestic gallium at $263.75 per kilogram \u2014 the domestic-international price differential highlights the impact of export controls. Germanium ex-China spot remains above $17,000 per kilogram. The export-control extension to January 27, 2027 continues to constrain supply to international markets.",
+      "src": "Fastmarkets \u00b7 Benchmark Minerals \u00b7 DailyMetalPrice",
       "srcUrl": "https://www.gotcommodities.com/terminals/gallium"
     },
     {
       "id": "vanadium",
       "name": "Vanadium",
       "v": "$5.30",
-      "u": "/lb V₂O₅",
+      "u": "/lb V\u2082O\u2085",
       "day": null,
-      "m": "Steady at $5.30 · upstream tightness · VRFB adoption timeline uncertain · China-Russia-SA control 90%+ · base metals weakened on stronger dollar · DXY surged to 105.75",
+      "m": "Steady at $5.30 \u00b7 upstream tightness \u00b7 VRFB adoption timeline uncertain \u00b7 China-Russia-SA control 90%+ \u00b7 oil crash has minimal direct impact \u00b7 DXY likely softened from 105.75",
       "tag": "Steady",
-      "sum": "Vanadium pentoxide (V₂O₅) holds at approximately $5.30 per pound in Europe, supported by persistent upstream tightness. The long-term bull case rests on vanadium redox flow batteries (VRFBs) for grid-scale energy storage, but adoption timing remains uncertain. China, Russia and South Africa control over 90% of supply. The DXY surge to 105.75 adds headwinds to dollar-denominated metal pricing.",
-      "src": "Fastmarkets · SP Angel",
+      "sum": "Vanadium pentoxide (V\u2082O\u2085) holds at approximately $5.30 per pound in Europe, supported by persistent upstream tightness. The long-term bull case rests on vanadium redox flow batteries (VRFBs) for grid-scale energy storage. Friday's oil crash has minimal direct impact on vanadium pricing, though the broader de-escalation signal could ease some supply-chain frictions if sustained.",
+      "src": "Fastmarkets \u00b7 SP Angel",
       "srcUrl": "https://www.gotcommodities.com/terminals/vanadium"
     },
     {
@@ -254,34 +254,34 @@
       "v": "$5,350",
       "u": "/t ICE Mar",
       "day": null,
-      "m": "Eased from 1-month high $5,586 on Dec 7 · monthly +10%+ · Ivory Coast output could fall 25–30% · Ghana -16%+ · StoneX: 2026/27 global output -9.6% to ~4.7Mt · potential 64,000t deficit · ICE stocks near 2.5-yr high ~3.96M bags · El Niño strengthening · DXY surged to 105.75",
+      "m": "Eased from 1-month high $5,586 on Dec 7 \u00b7 DXY likely softened from 105.75 \u00b7 Ivory Coast output could fall 25-30% \u00b7 Ghana -16%+ \u00b7 StoneX: 2026/27 global output -9.6% to ~4.7Mt \u00b7 potential 64,000t deficit \u00b7 ICE stocks near 2.5-yr high \u00b7 El Ni\u00f1o strengthening",
       "tag": "Strong",
-      "sum": "ICE March cocoa eased to approximately $5,350 per tonne on Thursday, pulling back further from its one-month high of $5,586 on December 7 as the DXY dollar surge to 105.75 pressured dollar-denominated commodities. Despite the pullback, fundamentals remain bullish: Ivory Coast production could fall 25–30% and Ghana by at least 16%. StoneX projects 2026/27 global output down 9.6% to approximately 4.7 million tonnes, potentially turning a surplus into a 64,000-tonne deficit.",
-      "src": "Trading Economics · StoneX · ICE",
+      "sum": "ICE March cocoa held near $5,350 per tonne. Despite the recent pullback from the December 7 one-month high of $5,586, fundamentals remain bullish: Ivory Coast production could fall 25\u201330% and Ghana by at least 16%. StoneX projects 2026/27 global output down 9.6% to approximately 4.7 million tonnes. Friday's oil crash has limited direct impact on cocoa but the softer dollar provides marginal support for dollar-denominated commodities.",
+      "src": "Trading Economics \u00b7 StoneX \u00b7 ICE",
       "srcUrl": "https://www.gotcommodities.com/terminals/cocoa"
     },
     {
       "id": "cobalt",
       "name": "Cobalt",
-      "v": "$48,000",
+      "v": "$50,000",
       "u": "/t",
       "day": null,
-      "m": "DRC export ban continues ~Day 11 since Nov 30 effective date · no end date · 4-month review (~late Mar 2027) · SMM: Chinese refined cobalt 330,000–350,000 yuan/mt · smelter ex-works 350,000 yuan · intermediates $15.5–16.5/lb · cobalt sulphate 70,000–75,000 yuan · miners suspended quotes · DRC: ~75% of global supply · downstream demand weak",
+      "m": "DRC export ban continues ~Day 12 since Nov 30 \u00b7 DailyMetalPrice: $22.49/lb (~$49,580/t, Dec 10) \u00b7 4-month review (~late Mar 2027) \u00b7 Kalkine: cobalt prices surged 33% in first three days of ban \u00b7 DRC produces ~75% of global supply \u00b7 downstream demand still weak despite supply disruption",
       "tag": "Surging",
-      "sum": "Cobalt prices remain elevated as the DRC export ban continues approximately 11 days since its November 30 effective date. SMM reported Chinese refined cobalt at 330,000–350,000 yuan per tonne, with smelter ex-works prices at 350,000 yuan. Cobalt intermediates assessed at $15.50–$16.50 per pound. Cobalt sulphate deals heard at 70,000–75,000 yuan per tonne. ARECOMS will review after four months (approximately late March 2027). The DRC produces approximately 75% of global cobalt. Downstream demand remains weak despite the supply disruption.",
-      "src": "SMM · InvestingNews · MineralPrices · Fastmarkets",
+      "sum": "Cobalt prices remain elevated near $50,000 per tonne as the DRC export ban continues on approximately its twelfth day. DailyMetalPrice reported $22.49 per pound on December 10, equivalent to approximately $49,580 per tonne. Kalkine reported cobalt prices surged 33% in the first three days of the ban. ARECOMS will review after four months (approximately late March 2027). The DRC produces approximately 75% of global cobalt. Downstream demand remains weak but the supply disruption dominates.",
+      "src": "DailyMetalPrice \u00b7 Kalkine \u00b7 SMM \u00b7 Fastmarkets",
       "srcUrl": "https://www.gotcommodities.com/terminals/cobalt"
     },
     {
       "id": "lithium",
       "name": "Lithium",
-      "v": "~¥87,500",
-      "u": "/t Li₂CO₃ China",
+      "v": "~\u00a587,500",
+      "u": "/t Li\u2082CO\u2083 China",
       "day": null,
-      "m": "Stable per Fastmarkets: 'year-end lull keeps markets subdued' · rangebound · low inventory supporting · Dec production scheduled 130,000t (+4.9% MoM) · downstream procurement cautious · Zimbabwe export ban expected early 2027 · Goldman: 444kt surplus by 2028 · DXY surged to 105.75",
+      "m": "Stable per Fastmarkets: year-end lull \u00b7 DailyMetalPrice: $12.83/kg ($12,830/t) \u00b7 rangebound \u00b7 Dec production scheduled 130,000t (+4.9% MoM) \u00b7 downstream procurement cautious \u00b7 Zimbabwe export ban expected early 2027 \u00b7 Goldman: 444kt surplus by 2028",
       "tag": "Mixed",
-      "sum": "Chinese battery-grade lithium carbonate remains rangebound at approximately ¥87,500 per tonne. Fastmarkets described stable prices in a year-end lull. December production schedules are 130,000 tonnes, up 4.9% month on month. Downstream procurement remains cautious. Zimbabwe's planned lithium export ban in early 2027 could tighten supply, though Goldman Sachs still projects a 444,000-tonne global surplus by 2028. The stronger dollar adds modest headwinds.",
-      "src": "Fastmarkets · Mysteel · SMM · Trading Economics",
+      "sum": "Chinese battery-grade lithium carbonate remains rangebound at approximately \u00a587,500 per tonne. DailyMetalPrice reported lithium at $12.83 per kilogram. Fastmarkets described stable prices in a year-end lull. December production schedules are 130,000 tonnes, up 4.9% month on month. Zimbabwe's planned lithium export ban in early 2027 could tighten supply, though Goldman Sachs still projects a 444,000-tonne global surplus by 2028.",
+      "src": "Fastmarkets \u00b7 DailyMetalPrice \u00b7 SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/lithium"
     },
     {
@@ -290,22 +290,22 @@
       "v": "$2,550",
       "u": "/t approx RSS3",
       "day": null,
-      "m": "$2.55/kg · SE Asia supply tight · fungal blight ongoing · oil flat · DXY surged to 105.75 · auto demand linked to rate outlook · Fed hiked 25bp · median dot 4.6% end-2027 · hawkish path weighing on auto sector",
+      "m": "$2.55/kg \u00b7 SE Asia supply tight \u00b7 fungal blight ongoing \u00b7 oil crash could lower synthetic rubber costs (bearish for natural) \u00b7 auto demand linked to rate outlook \u00b7 Fed at 4.00-4.25% \u00b7 hawkish path weighing on auto sector",
       "tag": "Mixed",
-      "sum": "Natural rubber (RSS3) trades near $2,550 per tonne ($2.55/kg), range-bound. Southeast Asian supply remains tight, with Thailand, Indonesia and Malaysia producing 70% of global latex and still affected by Pestalotiopsis fungal leaf blight. The Fed's rate hike to 4.00–4.25% and hawkish dot plot projecting 4.6% by end-2027 weighs on auto demand expectations. The DXY surge to 105.75 adds headwinds for dollar-denominated commodities.",
-      "src": "Trading Economics · SunSirs",
+      "sum": "Natural rubber (RSS3) trades near $2,550 per tonne ($2.55/kg), range-bound. Southeast Asian supply remains tight from Pestalotiopsis fungal leaf blight. Friday's oil crash could modestly pressure natural rubber by lowering synthetic rubber production costs. The Fed's rate hike to 4.00\u20134.25% and hawkish outlook continue to weigh on auto demand expectations.",
+      "src": "Trading Economics \u00b7 SunSirs",
       "srcUrl": "https://www.gotcommodities.com/terminals/rubber"
     },
     {
       "id": "uranium",
       "name": "Uranium",
-      "v": "$89",
-      "u": "/lb U₃O₈ spot",
+      "v": "$90",
+      "u": "/lb U\u2083O\u2088 spot",
       "day": null,
-      "m": "ShareTrader: $89.40 (wk to Dec 6, -0.6%) · monthly -1.9% · yearly +17.2% · mid-term $95 · long-term $99 · 78 reactors under construction · KHNP tender 13.32Mlb · DXY surged to 105.75 · stronger dollar modest headwind",
+      "m": "DailyMetalPrice: $90.00/lb (Dec 10) \u00b7 up from $89 \u00b7 ShareTrader wk to Dec 6: $89.40 (-0.6% weekly) \u00b7 mid-term $95 \u00b7 long-term $99 \u00b7 78 reactors under construction \u00b7 KHNP tender 13.32Mlb \u00b7 oil crash could boost nuclear sentiment as cheaper alternative",
       "tag": "Firm",
-      "sum": "Uranium spot eased to approximately $89 per pound U₃O₈. ShareTrader reported $89.40 for the week to December 6, down 0.6%. The monthly decline is 1.9% while the yearly gain is 17.2%. The mid-term indicator holds at $95 and the long-term at $99 — near a nominal record. KHNP's major tender volume of 13.32 million pounds and 78 reactors under construction worldwide support long-term demand. The DXY surge to 105.75 provides a modest headwind.",
-      "src": "ShareTrader · Trading Economics · TradeTech",
+      "sum": "Uranium spot edged up to approximately $90 per pound U\u2083O\u2088. DailyMetalPrice reported $90.00 for December 10, up from last week's $89.40. The mid-term indicator holds at $95 and the long-term at $99 \u2014 near a nominal record. Friday's oil crash could boost nuclear sentiment as the cheapest baseload alternative to fossil fuels. KHNP's major tender of 13.32 million pounds and 78 reactors under construction worldwide support long-term demand.",
+      "src": "DailyMetalPrice \u00b7 ShareTrader \u00b7 TradeTech",
       "srcUrl": "https://www.gotcommodities.com/terminals/uranium"
     },
     {
@@ -314,10 +314,10 @@
       "v": "NdPr $73",
       "u": "/kg oxide",
       "day": null,
-      "m": "Pr-Nd prices continue to rise per SMM weekly review · suppliers reluctant to sell · low-priced supply 'increasingly tight' · export-control extension confirmed · rare earth controls pause runs to Jan 10, 2027 · ex-China heavy REs surging per Benchmark · DXY surged to 105.75",
+      "m": "DailyMetalPrice neodymium: $138.24/kg (Dec 11, different benchmark/grade) \u00b7 Pr-Nd prices continue to rise per SMM \u00b7 suppliers reluctant to sell \u00b7 low-priced supply 'increasingly tight' \u00b7 export-control pause runs to Jan 10, 2027 \u00b7 ex-China heavy REs surging per Benchmark",
       "tag": "Firm",
-      "sum": "Neodymium-praseodymium (NdPr) oxide ticked up to approximately $73 per kilogram domestically in China. SMM's weekly review reported Pr-Nd prices continue to rise with suppliers reluctant to sell and low-priced supply described as 'increasingly tight.' China's rare earth controls pause runs to January 10, 2027. Benchmark Mineral Intelligence reports ex-China heavy rare earth prices continue surging. The DXY surge to 105.75 adds some headwind to dollar-denominated pricing.",
-      "src": "SMM · Benchmark Minerals · S&P Global",
+      "sum": "Neodymium-praseodymium (NdPr) oxide holds at approximately $73 per kilogram domestically in China. DailyMetalPrice reported neodymium at $138.24 per kilogram, reflecting a different benchmark and grade. SMM's weekly review noted Pr-Nd prices continue to rise with suppliers reluctant to sell and low-priced supply described as 'increasingly tight.' China's rare earth controls pause runs to January 10, 2027.",
+      "src": "SMM \u00b7 DailyMetalPrice \u00b7 Benchmark Minerals",
       "srcUrl": "https://www.gotcommodities.com/terminals/rare-earths"
     },
     {
@@ -326,22 +326,22 @@
       "v": "$4.40",
       "u": "/dmtu ore 44% Mn",
       "day": null,
-      "m": "South Africa 37% · Gabon 18% · miners holding firm · CIF China flat · base metals weakened on stronger dollar · DXY surged to 105.75 · zinc -0.7% · copper -0.9% · steel demand signals muted",
+      "m": "South Africa 37% \u00b7 Gabon 18% \u00b7 miners holding firm \u00b7 CIF China flat \u00b7 base metals broadly weaker on Fri \u00b7 oil crash has limited direct impact \u00b7 steel demand signals muted",
       "tag": "Steady",
-      "sum": "Manganese ore (44% Mn content) trades near $4.40 per dry metric tonne unit CIF China, flat. Miners continue holding a firm pricing stance. South Africa supplies about 37% of global ore and Gabon 18%. The broader LME base metals complex weakened on Thursday as the DXY surged to 105.75, with zinc down 0.7% and copper falling 0.9%, providing mixed demand signals for steel-making raw materials.",
-      "src": "Fastmarkets · SMM",
+      "sum": "Manganese ore (44% Mn content) trades near $4.40 per dry metric tonne unit CIF China, flat. Miners continue holding a firm pricing stance. The broader LME base metals complex weakened further on Friday. Friday's oil crash has limited direct impact on manganese but the broader demand signals from steel markets remain muted.",
+      "src": "Fastmarkets \u00b7 SMM",
       "srcUrl": "https://www.gotcommodities.com/terminals/manganese"
     },
     {
       "id": "nickel",
       "name": "Nickel",
-      "v": "$15,350",
+      "v": "$15,200",
       "u": "/t LME",
-      "day": -0.6,
-      "m": "LME mid-day +1% to $15,460 but DXY surge post-CPI likely eroded gains · DXY surged to 105.75 · LME cancelled warrants 65,712t (~24% of stock) per Reuters · INSG: surplus 2026 and 2027 · Indonesia RKAB 2027 proposed cut · sulfur costs $1,200 CFR SE Asia · death cross flagged on copper weighing on base metals sentiment",
+      "day": -1.0,
+      "m": "DailyMetalPrice: $6.89/lb (~$15,190/t, Dec 11) \u00b7 down from ~$15,350 on Thu \u00b7 LME cancelled warrants 65,712t (~24% of stock) \u00b7 INSG: surplus 2026 and 2027 \u00b7 sulfur costs $1,200 CFR SE Asia pressuring HPAL \u00b7 Indonesia RKAB 2027 proposed cut",
       "tag": "Soft",
-      "sum": "LME nickel likely settled near $15,350 per tonne on Thursday, with morning gains eroded by the DXY surge to 105.75 after the CPI release. The LME mid-morning session showed nickel up 1% to $15,460 per Business Recorder, but the dollar strength into the afternoon weighed on the complex. LME cancelled warrants remain elevated at 65,712 tonnes (24% of stock). The INSG still forecasts surpluses in 2026 and 2027. The sulfur cost surge at $1,200 per tonne continues to pressure HPAL economics.",
-      "src": "Business Recorder · Reuters · LME · Trading Economics",
+      "sum": "LME nickel declined approximately 1.0% to around $15,200 per tonne on Friday. DailyMetalPrice reported $6.89 per pound, equivalent to approximately $15,190 per tonne. The base metals complex continued to weaken despite easing Treasury yields. LME cancelled warrants remain elevated at 65,712 tonnes (24% of stock). The INSG still forecasts surpluses in 2026 and 2027. The sulfur cost surge at $1,200 per tonne continues to pressure HPAL nickel economics.",
+      "src": "DailyMetalPrice \u00b7 LME \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/terminals/nickel"
     },
     {
@@ -349,23 +349,23 @@
       "name": "Tin",
       "v": "$41,500",
       "u": "/t LME",
-      "day": -0.7,
-      "m": "LME mid-day $41,795 (-1.1%) per Business Recorder · cash/3M premium spiked to $935/t (highest since Jun 2023, tight nearby supply) · recovering from 1-year low ~$37,200 on Nov 25 · Myanmar Wa State ban constraining supply · LME stocks down >35% YTD to ~3,465t · DXY surged to 105.75",
-      "tag": "Soft",
-      "sum": "LME tin fell an estimated 0.7% to approximately $41,500 per tonne on Thursday as the DXY dollar surge to 105.75 pressured base metals. The cash-to-three-month premium spiked to $935 per tonne — the highest since June 2023 — signalling tight nearby supply despite the price decline. LME tin stocks have fallen more than 35% year to date to approximately 3,465 tonnes. Supply constraints from Myanmar's Wa State mining ban and tight Indonesian export licensing remain structurally supportive.",
-      "src": "Business Recorder · Reuters · LME · Trading Economics",
+      "day": null,
+      "m": "DailyMetalPrice: $18.84/lb (~$41,543/t, Dec 10 \u2014 Fri close not confirmed) \u00b7 cash/3M premium spiked to $935/t (highest since Jun 2023) \u00b7 recovering from 1-yr low ~$37,200 Nov 25 \u00b7 Myanmar Wa State ban constraining supply \u00b7 LME stocks down >35% YTD to ~3,465t",
+      "tag": "Mixed",
+      "sum": "LME tin held near $41,500 per tonne. DailyMetalPrice reported $18.84 per pound on December 10, equivalent to approximately $41,543 per tonne, though Friday's close was not confirmed from available sources. The cash-to-three-month premium remained elevated at $935 per tonne \u2014 the highest since June 2023 \u2014 signalling tight nearby supply. LME tin stocks have fallen more than 35% year to date.",
+      "src": "DailyMetalPrice \u00b7 LME \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/terminals/tin"
     },
     {
       "id": "zinc",
       "name": "Zinc",
-      "v": "$3,510",
+      "v": "$3,460",
       "u": "/t LME",
-      "day": -0.7,
-      "m": "LME mid-day $3,524 (-0.7%) per Business Recorder · DXY surged to 105.75 · monthly -4.7% · still up ~14% YoY · Nyrstar Budel shut (315,000 t/yr planned) · TCs deeply negative · base metals complex under broad pressure",
+      "day": -1.4,
+      "m": "DailyMetalPrice: $1.57/lb (~$3,461/t, Dec 11) \u00b7 down from ~$3,510 on Thu \u00b7 monthly ~-6% \u00b7 still up ~12% YoY \u00b7 Nyrstar Budel shut (315,000 t/yr planned) \u00b7 TCs deeply negative \u00b7 base metals complex under broad pressure",
       "tag": "Soft",
-      "sum": "LME zinc fell approximately 0.7% to around $3,510 per tonne on Thursday per Business Recorder, as the DXY surge to 105.75 pressured the base metals complex. The monthly decline moderated to approximately 5%. The Nyrstar Budel closure has permanently removed significant refining capacity, maintaining the structural supply deficit signalled by deeply negative treatment charges. Zinc is up approximately 14% year on year. Key support at $3,450; resistance at $3,550.",
-      "src": "Business Recorder · Reuters · LME · Trading Economics",
+      "sum": "LME zinc fell approximately 1.4% to around $3,460 per tonne on Friday. DailyMetalPrice reported $1.57 per pound, equivalent to approximately $3,461 per tonne. The monthly decline has extended to approximately 6%. The Nyrstar Budel closure has permanently removed significant refining capacity, maintaining the structural supply deficit signalled by deeply negative treatment charges. Zinc is up approximately 12% year on year. Key support at $3,400; resistance at $3,500.",
+      "src": "DailyMetalPrice \u00b7 LME \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/terminals/zinc"
     },
     {
@@ -374,10 +374,10 @@
       "v": "$2,750",
       "u": "/mtu APT Europe",
       "day": null,
-      "m": "APT CIF Rotterdam $2,600–3,000/mtu range · stabilises above ¥500,000/mt China · 150% surge this year · supply crunch on year-end maintenance · export-control extension confirmed · major producers raised LT contract prices · DXY surged to 105.75",
+      "m": "APT CIF Rotterdam $2,600-3,000/mtu range \u00b7 stabilises above \u00a5500,000/mt China \u00b7 150% surge this year \u00b7 supply crunch on year-end maintenance \u00b7 export-control extension confirmed \u00b7 oil crash has minimal direct impact",
       "tag": "Elevated",
-      "sum": "European tungsten APT holds at $2,750 per mtu in Rotterdam, within a reported $2,600–3,000 range. SMM reports APT stabilising above ¥500,000 per tonne in China amid year-end mine maintenance and quota constraints. Tungsten prices have surged 150% this year. Major producers have raised long-term contract prices. The DXY surge to 105.75 adds headwinds for dollar-denominated pricing but supply tightness remains the dominant driver.",
-      "src": "Fastmarkets · SMM · S&P Global",
+      "sum": "European tungsten APT holds at $2,750 per mtu in Rotterdam, within a reported $2,600\u20133,000 range. SMM reports APT stabilising above \u00a5500,000 per tonne in China amid year-end mine maintenance. Tungsten prices have surged 150% this year. Friday's oil crash has minimal direct impact on tungsten, though any broader de-escalation in the geopolitical environment could ease some supply-chain frictions.",
+      "src": "Fastmarkets \u00b7 SMM \u00b7 S&P Global",
       "srcUrl": "https://www.gotcommodities.com/terminals/tungsten"
     },
     {
@@ -386,10 +386,10 @@
       "v": "$390",
       "u": "/Mcf Grade-A",
       "day": null,
-      "m": "Up ~360% YTD · Ras Laffan repair 3–5 years · Hormuz Day 284 · Iran claims US drone downed over Qeshm · STS transfers moving to Oman · 2 transits Dec 6 vs 85/day baseline · ~270 vessels blacklisted · supply routes from Qatar increasingly at risk",
+      "m": "Up ~360% YTD \u00b7 Ras Laffan repair 3-5 years \u00b7 Hormuz Day 285 \u00b7 House vote & Eisenkot succession \u2192 peace hopes \u00b7 potential eventual Hormuz reopening would be massively bearish for helium \u00b7 but physical situation unchanged \u00b7 2 transits Dec 6 vs 85/day baseline",
       "tag": "Critical",
-      "sum": "Grade-A helium trades near $390 per thousand cubic feet, at critical levels. The Strait of Hormuz crisis entered Day 284 with Iran claiming to have downed a US drone over Qeshm Island, directly threatening helium supply routes from Qatar's Ras Laffan facility, whose repairs remain estimated at 3–5 years. Ship-to-ship transfers are moving from Fujairah toward Oman. Only two vessels transited on December 6. Helium is up approximately 360% year to date.",
-      "src": "Gasworld · Kornbluth Helium Consulting",
+      "sum": "Grade-A helium trades near $390 per thousand cubic feet, at critical levels. The Strait of Hormuz peace hopes that crashed oil 6% on Friday are potentially transformative for helium: an eventual reopening would restore Qatar's Ras Laffan supply routes. However, the physical situation is unchanged on Day 285 and repairs remain estimated at 3\u20135 years. Helium is up approximately 360% year to date. The gap between political hope and physical reality keeps prices elevated.",
+      "src": "Gasworld \u00b7 Kornbluth Helium Consulting",
       "srcUrl": "https://www.gotcommodities.com/terminals/helium"
     },
     {
@@ -398,82 +398,82 @@
       "v": "$120",
       "u": "/t rock FOB Morocco",
       "day": null,
-      "m": "OCP 30% global · DAP $560/t · sulfur cost surge pressuring economics ($1,200 CFR SE Asia) · WASDE: corn stocks raised · cotton tightened · sugar carryout 7-year low · fertiliser demand signals mixed",
+      "m": "OCP 30% global \u00b7 DAP $560/t \u00b7 sulfur cost surge pressuring economics ($1,200 CFR SE Asia) \u00b7 grain prices extending post-WASDE declines \u00b7 oil crash could lower fertiliser logistics costs if sustained",
       "tag": "Firm",
-      "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge at $1,200 per tonne CFR Southeast Asia continues to pressure phosphate production economics. The USDA WASDE report showed mixed signals for crop inputs, with corn stocks raised but cotton tightened and sugar carryout at a seven-year low.",
-      "src": "World Bank · OCP",
+      "sum": "Phosphate rock trades near $120 per tonne FOB Morocco, with Morocco's OCP Group controlling about 30% of global trade. DAP prices sit near $560 per tonne CFR India. The sulfur price surge at $1,200 per tonne CFR Southeast Asia continues to pressure production economics. Friday's oil crash could lower logistics costs for fertiliser distribution if sustained.",
+      "src": "World Bank \u00b7 OCP",
       "srcUrl": "https://www.gotcommodities.com/terminals/phosphate"
     },
     {
       "id": "natural-gas",
       "name": "Natural Gas",
-      "v": "$3.45",
+      "v": "$3.30",
       "u": "/MMBtu",
-      "day": -2.8,
-      "m": "Henry Hub Jan 2027 · warm December forecasts knocked prices lower per Finimize · EIA storage ~3,834 Bcf · feedgas averaged 19.8 Bcf/d in Dec (above Nov record 19.6) · EU gas storage ~62% (decade low, down 16% YoY) · LNG carrier attacks in Hormuz · Day 284 · DXY surged to 105.75",
-      "tag": "Soft",
-      "sum": "Henry Hub natural gas fell an estimated 2.8% to approximately $3.45 per MMBtu on Thursday as warm December weather forecasts pressured prices per Finimize. Feedgas flows have averaged 19.8 Bcf per day in December, above the November record of 19.6 Bcf, supporting LNG export demand. EU gas storage at approximately 62% is a decade low, down 16% year on year. The EIA has warned severe cold in January and February could cause demand spikes, but mild forecasts through approximately December 19 weigh on near-term prices.",
-      "src": "EIA · Finimize · GlobalLNG Hub · CME",
+      "day": -4.3,
+      "m": "Henry Hub Jan 2027 \u00b7 Trading Economics: 'hits 5-week low' on Dec 11 \u00b7 warm December forecasts \u00b7 oil crash could reduce LNG export netbacks \u00b7 feedgas averaged 19.8 Bcf/d in Dec \u00b7 EU gas storage ~62% (decade low) \u00b7 Hormuz peace hopes could eventually normalise LNG supply routes",
+      "tag": "Weak",
+      "sum": "Henry Hub natural gas fell an estimated 4.3% to approximately $3.30 per MMBtu, hitting a five-week low per Trading Economics as warm December weather forecasts continued to pressure prices. The oil crash on Friday could further pressure natural gas by reducing LNG export netbacks. Feedgas flows have averaged 19.8 Bcf per day in December. The Hormuz peace hopes raise the prospect of eventual LNG supply normalisation, which would be bearish for US natural gas export demand.",
+      "src": "Trading Economics \u00b7 EIA \u00b7 CME",
       "srcUrl": "https://www.gotcommodities.com/natural-gas"
     },
     {
       "id": "iron-ore",
       "name": "Iron Ore",
-      "v": "$103",
+      "v": "$100",
       "u": "/t",
       "day": null,
-      "m": "62% Fe fines CFR China · prices 'down further gradually amid slowing demand' per SteelOrbis · weak and fluctuating trend per SMM · Australia exports fell 10.4% MoM to 72.4Mt in Nov · DXY surged to 105.75 · Chinese steel demand weak · Simandou supply growth ahead",
+      "m": "62% Fe fines CFR China \u00b7 DailyMetalPrice: $90.98/t (Dec 10, possibly different benchmark) \u00b7 SteelOrbis: 'down further gradually amid slowing demand' \u00b7 weak Chinese steel demand \u00b7 Australia exports fell 10.4% MoM to 72.4Mt in Nov \u00b7 Simandou supply growth ahead",
       "tag": "Soft",
-      "sum": "Iron ore benchmark (62% Fe fines CFR Qingdao) eased to approximately $103 per tonne. SteelOrbis described prices as moving 'down further gradually amid slowing demand.' Australia's iron ore exports fell 10.4% month on month to 72.4 million tonnes in November on weak Chinese demand. The DXY surge to 105.75 adds headwinds for dollar-denominated commodities. Simandou supply growth remains a medium-term concern.",
-      "src": "SMM · SteelOrbis · Trading Economics · Fastmarkets",
+      "sum": "Iron ore benchmark (62% Fe fines CFR Qingdao) eased to approximately $100 per tonne. SteelOrbis described prices as moving 'down further gradually amid slowing demand.' DailyMetalPrice reported $90.98 per tonne on December 10, though this may reflect a different benchmark or delivery point. Australia's iron ore exports fell 10.4% month on month to 72.4 million tonnes in November. Simandou supply growth remains a medium-term concern.",
+      "src": "SMM \u00b7 SteelOrbis \u00b7 DailyMetalPrice",
       "srcUrl": "https://www.gotcommodities.com/iron-ore"
     },
     {
       "id": "aluminum",
       "name": "Aluminum",
-      "v": "$2,780",
+      "v": "$2,735",
       "u": "/t",
       "day": null,
-      "m": "LME mid-day $2,797 (-0.6%) per Business Recorder · cash-over-3M premium rose to $240/t (highest since Nov 23, tight nearby supply) · DXY surged to 105.75 · Chinese smelter capacity cap nearing 45Mt · monthly still -8%+",
+      "m": "DailyMetalPrice: $1.24/lb (~$2,733/t, Dec 11) \u00b7 down from ~$2,780 on Thu \u00b7 cash-over-3M premium was $240/t (tight nearby supply) \u00b7 Chinese smelter capacity cap nearing 45Mt \u00b7 oil crash raises demand questions",
       "tag": "Soft",
-      "sum": "Aluminum on the LME eased to approximately $2,780 per tonne on Thursday as the DXY surge to 105.75 pressured the base metals complex. The cash-over-three-month premium rose to $240 per tonne — the highest since November 23 — signalling tight nearby supply despite the price decline. China is nearing its 45 million tonne smelter capacity cap. The monthly decline remains above 8%.",
-      "src": "Business Recorder · LME · Trading Economics",
+      "sum": "Aluminum on the LME eased to approximately $2,735 per tonne on Friday. DailyMetalPrice reported $1.24 per pound, equivalent to approximately $2,733 per tonne. The cash-over-three-month premium had risen to $240 per tonne, signalling tight nearby supply despite the price decline. China is nearing its 45 million tonne smelter capacity cap. The oil crash raised some demand questions but easing Treasury yields provided partial offset.",
+      "src": "DailyMetalPrice \u00b7 LME \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/aluminum"
     },
     {
       "id": "lead",
       "name": "Lead",
-      "v": "$1,890",
+      "v": "$1,880",
       "u": "/t",
       "day": null,
-      "m": "LME mid-day $1,904 (-0.2%) per Business Recorder · DXY surged to 105.75 · lead-acid battery recycling supplies ~60% · steady replacement demand · base metals under broad pressure",
+      "m": "DailyMetalPrice: $0.8516/lb (~$1,878/t, Dec 11) \u00b7 down from ~$1,890 on Thu \u00b7 lead-acid battery recycling supplies ~60% \u00b7 steady replacement demand \u00b7 base metals under broad pressure",
       "tag": "Steady",
-      "sum": "Lead on the LME eased to approximately $1,890 per tonne, weakening with the broader base metals complex after the DXY surged to 105.75. Lead-acid batteries account for over 80% of demand. Steady replacement demand continues to provide a floor.",
-      "src": "Business Recorder · LME · Trading Economics",
+      "sum": "Lead on the LME eased to approximately $1,880 per tonne. DailyMetalPrice reported $0.8516 per pound on December 11. Lead-acid batteries account for over 80% of demand. Steady replacement demand continues to provide a floor despite the broader base metals weakness.",
+      "src": "DailyMetalPrice \u00b7 LME \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/lead"
     },
     {
       "id": "cotton",
       "name": "Cotton",
       "v": "90.50",
-      "u": "¢/lb",
+      "u": "\u00a2/lb",
       "day": null,
-      "m": "ICE March · WASDE bullish: production cut 530K bales to 12.65M · ending stocks down 700K to 3.0M (tightest in years) · farm price up 2¢ to 78¢ · DXY surged to 105.75 limiting gains · exports +200K to 12.5M bales",
+      "m": "ICE March \u00b7 WASDE bullish: production cut 530K bales \u00b7 ending stocks 3.0M (tightest in years) \u00b7 farm price 78\u00a2 \u00b7 oil crash could lower ginning/transport costs if sustained \u00b7 exports +200K to 12.5M bales",
       "tag": "Firm",
-      "sum": "March cotton futures rose to approximately 90.50 cents per pound on ICE, supported by the most bullish item in the USDA WASDE report. Production was cut 530,000 bales to 12.65 million, ending stocks fell 700,000 to 3.0 million — the tightest in years — and the farm price was raised 2 cents to 78 cents. The DXY surge to 105.75 limited gains on dollar-denominated fibre prices.",
-      "src": "ICE · USDA WASDE",
+      "sum": "March cotton futures held near 90.50 cents per pound on ICE. The bullish USDA WASDE report \u2014 with production cut 530,000 bales and ending stocks at 3.0 million (the tightest in years) \u2014 continues to support. Friday's oil crash could lower ginning and transportation costs if sustained, modestly supporting cotton margins.",
+      "src": "ICE \u00b7 USDA WASDE",
       "srcUrl": "https://www.gotcommodities.com/cotton"
     },
     {
       "id": "sugar",
       "name": "Sugar",
       "v": "21.40",
-      "u": "¢/lb",
+      "u": "\u00a2/lb",
       "day": null,
-      "m": "ICE No.11 raw sugar · WASDE: US sugar carryout fell 45K STRV to 1.678M (7-year low) · STU 13.5% · Mexico imports cut 248K · Mar-27 #11 trading sideways · DXY surged to 105.75 · Brazil Centre-South crush",
+      "m": "ICE No.11 raw sugar \u00b7 WASDE: US sugar carryout 7-year low 1.678M short tons \u00b7 STU 13.5% \u00b7 Mexico imports cut 248K \u00b7 Mar-27 #11 trading sideways \u00b7 oil crash could lower ethanol competition (bearish for sugar)",
       "tag": "Mixed",
-      "sum": "Raw sugar futures held near 21.40 cents per pound on ICE. The USDA WASDE report showed US sugar carryout falling to a seven-year low of 1.678 million short tons after Mexico imports were cut 248,000 tons. The stocks-to-use ratio dropped to 13.5%. March raw sugar was trading sideways per McKeany-Flavell. The DXY surge to 105.75 capped upside on dollar-denominated soft commodities.",
-      "src": "ICE · ISO · USDA WASDE · McKeany-Flavell",
+      "sum": "Raw sugar futures held near 21.40 cents per pound on ICE. The US sugar carryout at a seven-year low of 1.678 million short tons continues to support domestic prices. Friday's oil crash could modestly weigh on sugar by reducing the ethanol price premium that diverts cane from sugar production. March raw sugar was trading sideways.",
+      "src": "ICE \u00b7 ISO \u00b7 USDA WASDE",
       "srcUrl": "https://www.gotcommodities.com/sugar"
     },
     {
@@ -482,10 +482,10 @@
       "v": "$2.45",
       "u": "/lb",
       "day": null,
-      "m": "ICE Arabica · DXY surged to 105.75 capping upside · supply outlook improving · Brazil crop recovery · Vietnam robusta tightness easing",
+      "m": "ICE Arabica \u00b7 DXY likely softened from 105.75 on oil crash \u00b7 supply outlook improving \u00b7 Brazil crop recovery \u00b7 Vietnam robusta tightness easing \u00b7 oil crash could lower roasting/transport costs",
       "tag": "Mixed",
-      "sum": "Arabica coffee futures held near $2.45 per pound on ICE. The DXY surge to 105.75 capped upside on dollar-denominated soft commodities. The global supply outlook continues to improve as Brazil's crop recovers, though Vietnamese robusta tightness persists.",
-      "src": "ICE · ICO · Trading Economics",
+      "sum": "Arabica coffee futures held near $2.45 per pound on ICE. The softer dollar following the oil crash provided marginal support for dollar-denominated soft commodities. The global supply outlook continues to improve as Brazil's crop recovers, though Vietnamese robusta tightness persists.",
+      "src": "ICE \u00b7 ICO \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/coffee"
     },
     {
@@ -494,10 +494,10 @@
       "v": "$550",
       "u": "/t",
       "day": null,
-      "m": "Natural flake · China 65% of production · EV anode demand dominant growth driver · DXY surged to 105.75",
+      "m": "Natural flake \u00b7 China 65% of production \u00b7 EV anode demand dominant growth driver \u00b7 oil crash has limited direct impact",
       "tag": "Firm",
-      "sum": "Natural flake graphite near $550 per tonne. EV battery anode demand is the dominant growth driver. The stronger dollar at 105.75 adds marginal headwinds.",
-      "src": "Fastmarkets · USGS",
+      "sum": "Natural flake graphite near $550 per tonne. EV battery anode demand is the dominant growth driver. Friday's oil crash has limited direct impact on graphite markets.",
+      "src": "Fastmarkets \u00b7 USGS",
       "srcUrl": "https://www.gotcommodities.com/graphite"
     },
     {
@@ -506,10 +506,10 @@
       "v": "$22",
       "u": "/lb",
       "day": null,
-      "m": "Oxide dealer · copper mine byproduct · steel alloy & oil/gas tubular demand · copper fell 0.9% · DXY surged to 105.75",
-      "tag": "Firm",
-      "sum": "Molybdenum oxide near $22 per pound. Primarily a copper mine byproduct. Copper's 0.9% decline on Thursday is a modest negative for byproduct economics.",
-      "src": "Metal Bulletin · USGS",
+      "m": "Oxide dealer \u00b7 copper mine byproduct \u00b7 steel alloy & oil/gas tubular demand \u00b7 copper fell ~2.7% \u00b7 oil crash potentially bearish for oil/gas tubular demand",
+      "tag": "Mixed",
+      "sum": "Molybdenum oxide near $22 per pound. Primarily a copper mine byproduct. Copper's estimated 2.7% decline on Friday is a negative for byproduct economics. The oil crash could also reduce demand from the oil and gas tubular sector if sustained.",
+      "src": "Metal Bulletin \u00b7 USGS",
       "srcUrl": "https://www.gotcommodities.com/molybdenum"
     },
     {
@@ -518,10 +518,10 @@
       "v": "$1.20",
       "u": "/lb Cr",
       "day": null,
-      "m": "HC ferrochrome · South Africa 44% of ore · stainless steel consumes 72% · DXY surged to 105.75",
+      "m": "HC ferrochrome \u00b7 South Africa 44% of ore \u00b7 stainless steel consumes 72% \u00b7 steel demand signals muted",
       "tag": "Steady",
-      "sum": "High-carbon ferrochrome near $1.20 per pound Cr contained. South Africa supplies 44% of global ore.",
-      "src": "Fastmarkets · ICDA",
+      "sum": "High-carbon ferrochrome near $1.20 per pound Cr contained. South Africa supplies 44% of global ore. Steel demand signals remain muted.",
+      "src": "Fastmarkets \u00b7 ICDA",
       "srcUrl": "https://www.gotcommodities.com/chromium"
     },
     {
@@ -530,10 +530,10 @@
       "v": "$12,000",
       "u": "/t sponge",
       "day": null,
-      "m": "Sponge metal · China ~50% production · aerospace demand · Russia VSMPO reshuffling · DXY surged to 105.75",
+      "m": "Sponge metal \u00b7 China ~50% production \u00b7 aerospace demand \u00b7 Russia VSMPO reshuffling \u00b7 oil crash has limited direct impact",
       "tag": "Firm",
-      "sum": "Titanium sponge near $12,000 per tonne. Aerospace backlog supports demand. The stronger dollar at 105.75 provides marginal headwinds.",
-      "src": "USGS · Trading Economics",
+      "sum": "Titanium sponge near $12,000 per tonne. Aerospace backlog supports demand. Friday's oil crash has limited direct impact on titanium markets.",
+      "src": "USGS \u00b7 Trading Economics",
       "srcUrl": "https://www.gotcommodities.com/titanium"
     },
     {
@@ -542,10 +542,10 @@
       "v": "$2,400",
       "u": "/t",
       "day": null,
-      "m": "Metallurgical grade · China 70% of production · solar polysilicon & aluminum alloys · DXY surged to 105.75",
+      "m": "Metallurgical grade \u00b7 China 70% of production \u00b7 solar polysilicon & aluminum alloys \u00b7 oil crash has limited direct impact",
       "tag": "Steady",
-      "sum": "Silicon metal near $2,400 per tonne. China produces approximately 70% of global output.",
-      "src": "Fastmarkets · USGS",
+      "sum": "Silicon metal near $2,400 per tonne. China produces approximately 70% of global output. Friday's oil crash has limited direct impact on silicon metal markets.",
+      "src": "Fastmarkets \u00b7 USGS",
       "srcUrl": "https://www.gotcommodities.com/silicon-metal"
     },
     {
@@ -554,102 +554,97 @@
       "v": "$550",
       "u": "/t",
       "day": null,
-      "m": "Acid-grade CaF2 · China 65% of production · HF for semiconductors, batteries, refrigerants · DXY surged to 105.75",
+      "m": "Acid-grade CaF2 \u00b7 China 65% of production \u00b7 HF for semiconductors, batteries, refrigerants \u00b7 oil crash has limited direct impact",
       "tag": "Firm",
-      "sum": "Acid-grade fluorspar near $550 per tonne. China produces approximately 65% of global output.",
-      "src": "Fastmarkets · USGS",
+      "sum": "Acid-grade fluorspar near $550 per tonne. China produces approximately 65% of global output. Friday's oil crash has limited direct impact on fluorspar.",
+      "src": "Fastmarkets \u00b7 USGS",
       "srcUrl": "https://www.gotcommodities.com/fluorspar"
     }
   ],
   "tape": [
     [
-      "SOY",
-      "1,279¢",
+      "GOLD",
+      "$3,727",
       0.9
     ],
     [
-      "BRENT",
-      "$90",
-      0.5
+      "SILVER",
+      "$43.67",
+      -0.2
     ],
     [
-      "WTI",
-      "$82",
-      -0.1
-    ],
-    [
-      "NICKEL",
-      "~$15,350/t",
-      -0.6
-    ],
-    [
-      "ZINC",
-      "~$3,510/t",
-      -0.7
-    ],
-    [
-      "TIN",
-      "~$41,500/t",
-      -0.7
-    ],
-    [
-      "COPPER",
-      "$5.55/lb",
-      -0.9
+      "BTC",
+      "~$47,100",
+      -0.4
     ],
     [
       "ETH",
-      "~$1,463",
-      -1.1
-    ],
-    [
-      "WHEAT",
-      "573¢",
-      -1.2
+      "~$1,450",
+      -0.9
     ],
     [
       "CORN",
-      "448¢",
-      -1.5
+      "444\u00a2",
+      -0.9
+    ],
+    [
+      "NICKEL",
+      "~$15,200/t",
+      -1.0
+    ],
+    [
+      "SOY",
+      "1,264\u00a2",
+      -1.2
     ],
     [
       "PALL",
-      "$922",
+      "$910",
+      -1.3
+    ],
+    [
+      "ZINC",
+      "~$3,460/t",
+      -1.4
+    ],
+    [
+      "PLAT",
+      "$1,285",
+      -2.1
+    ],
+    [
+      "WHEAT",
+      "560\u00a2",
+      -2.3
+    ],
+    [
+      "COPPER",
+      "$5.40/lb",
       -2.7
     ],
     [
       "NAT GAS",
-      "$3.45",
-      -2.8
+      "$3.30",
+      -4.3
     ],
     [
-      "GOLD",
-      "$3,695",
-      -3.4
+      "WTI",
+      "$77.20",
+      -5.75
     ],
     [
-      "BTC",
-      "~$47,300",
-      -3.5
-    ],
-    [
-      "PLAT",
-      "$1,313",
-      -5.9
-    ],
-    [
-      "SILVER",
-      "$43.75",
-      -6.9
+      "BRENT",
+      "$84.77",
+      -6.0
     ],
     [
       "LNG",
-      "$27/MMBtu",
+      "$26/MMBtu",
       null
     ],
     [
       "LITHIUM",
-      "~¥87,500",
+      "~\u00a587,500",
       null
     ],
     [
@@ -659,12 +654,12 @@
     ],
     [
       "ANTIMONY",
-      "¥92,000",
+      "\u00a592,000",
       null
     ],
     [
       "COBALT",
-      "$48,000",
+      "$50,000",
       null
     ],
     [
@@ -679,7 +674,7 @@
     ],
     [
       "URANIUM",
-      "$89/lb",
+      "$90/lb",
       null
     ],
     [
@@ -690,6 +685,11 @@
     [
       "MANGANESE",
       "$4.40/dmtu",
+      null
+    ],
+    [
+      "TIN",
+      "~$41,500/t",
       null
     ],
     [
@@ -714,27 +714,27 @@
     ],
     [
       "IRON ORE",
-      "$103",
+      "$100",
       null
     ],
     [
       "ALUMINUM",
-      "$2,780",
+      "$2,735",
       null
     ],
     [
       "LEAD",
-      "$1,890",
+      "$1,880",
       null
     ],
     [
       "COTTON",
-      "90.50¢",
+      "90.50\u00a2",
       null
     ],
     [
       "SUGAR",
-      "21.40¢",
+      "21.40\u00a2",
       null
     ],
     [
@@ -775,86 +775,86 @@
   ],
   "jumble": [
     [
-      "ISLDE",
-      "SLIDE",
-      "Gold prices suffered a _____ of 3.4% to $3,695 on Thursday — their biggest daily decline since October 30 — as the DXY dollar index surged to 105.75",
-      "SLIDE"
+      "SAHRC",
+      "CRASH",
+      "Oil prices suffered a 6% _____ on Friday December 11 \u2014 their biggest daily decline since August \u2014 after the US House voted to curb involvement in Iran and Israel's new PM signalled openness to diplomacy",
+      "CRASH"
     ],
     [
-      "EKIPS",
-      "SPIKE",
-      "The DXY dollar index posted a _____ to 105.75, its highest level since April 2025, as November CPI confirmed sticky annual inflation at 3.7% and core at 2.9%",
-      "SPIKE"
+      "CEEAP",
+      "PEACE",
+      "Markets began pricing in the possibility of _____ after Gadi Eisenkot succeeded Netanyahu as Israeli PM and the US House voted 213-208 to curb military involvement in Iran",
+      "PEACE"
     ],
     [
-      "CTKSO",
-      "STOCK",
-      "US _____ markets suffered their worst session in months with the S&P 500 falling 2.9% to 7,047, ending just 10 points from official correction territory",
-      "STOCK"
+      "LEDIY",
+      "YIELD",
+      "The 10-year Treasury _____ eased from 4.93% to 4.88% on Friday as plunging oil prices tempered inflation expectations and risk sentiment shifted on Iran peace hopes",
+      "YIELD"
     ],
     [
-      "DESEA",
-      "EASED",
-      "November consumer prices _____ by 0.1% month on month — the first monthly decline this year — driven by an 8.6% drop in gasoline prices",
-      "EASED"
+      "LARLY",
+      "RALLY",
+      "Gold staged a modest _____ to $3,727 per ounce on Friday, recovering from Thursday's 3.4% plunge as the oil crash tempered inflation expectations and eased Treasury yields",
+      "RALLY"
     ],
     [
-      "DCREU",
-      "CRUDE",
-      "Brent _____ bucked the risk-off trend at approximately $90 per barrel as Strait of Hormuz geopolitical risk offset the dollar surge to 105.75",
-      "CRUDE"
+      "HIPSC",
+      "CHIPS",
+      "Semiconductor _____ surged 4.2% on Friday with Broadcom up 8.72% as the Nasdaq gained 1.09% despite energy dragging the Dow lower by 0.31%",
+      "CHIPS"
     ],
     [
-      "RONED",
-      "DRONE",
-      "Iran's military claimed to have downed a US _____ over Qeshm Island in the latest escalation of the Strait of Hormuz crisis on Day 284",
-      "DRONE"
+      "OTVSE",
+      "VOTES",
+      "The US House of Representatives passed the Iran war resolution with 213 _____ in favour against 208 opposed, triggering the week's most dramatic price moves across oil, equities and precious metals",
+      "VOTES"
     ]
   ],
   "quiz": [
     [
-      "November CPI showed headline inflation holding at 3.7% year on year with prices falling 0.1% month on month — the first monthly decline this year — driven by an 8.6% drop in gasoline, while core CPI ticked up to 2.9% year on year from 2.6% in September.",
+      "Brent crude fell 6.0% to $84.77 per barrel on Friday December 11 \u2014 its lowest settlement since August \u2014 after the US House voted 213-208 to curb US involvement in Iran and Gadi Eisenkot succeeded Netanyahu as Israeli PM, with WTI losing 5.75% to $77.20.",
       true,
       null
     ],
     [
-      "Gold rallied 2.5% to $3,920 per ounce on Thursday after November CPI came in well below expectations at 3.2% year on year, triggering a dollar selloff that pushed the DXY down to 103.5 and the 10-year Treasury yield to 4.60%.",
+      "Gold crashed 3% to $3,580 on Friday as the oil price collapse triggered a broader commodity selloff across metals, with silver falling 4% and the DXY surging above 107 on safe-haven dollar demand.",
       false,
-      "Gold actually PLUNGED approximately 3.4% to around $3,695 per ounce on Thursday — its biggest daily decline since October 30. The DXY SURGED to 105.75, its highest since April 2025. November CPI came in largely in line with expectations at 3.7% year on year, not below, with core rising to 2.9%."
+      "Gold actually ROSE approximately 0.9% to around $3,727 per ounce, recovering from Thursday's 3.4% plunge. Silver steadied near $43.67. The DXY likely SOFTENED from 105.75 as the oil crash tempered inflation expectations and eased Treasury yields."
     ],
     [
-      "The S&P 500 fell 2.91% to 7,046.57 on Thursday December 10, ending just 10 points from official correction territory at 9.88% below its October 6 record close of 7,818.93, with the VIX spiking to 26.34.",
+      "The S&P 500 rose 0.28% to 7,066.17 on Friday, led by the Nasdaq's 1.09% gain on Broadcom's 8.72% surge, while the Dow fell 0.31% to 48,994 as energy stocks including Chevron (-5.53%) dragged on the index.",
       true,
       null
     ],
     [
-      "Bitcoin surged above $55,000 on Thursday as markets celebrated the November CPI showing inflation finally falling below 3%, with the crypto Fear & Greed index jumping to 45 as risk appetite returned across equities and digital assets.",
+      "The VIX fear gauge spiked to 30 on Friday as the oil crash and Iran peace uncertainty triggered widespread selling across equities, with the S&P 500 falling 1.5% and the 10-year Treasury yield jumping to 5.05%.",
       false,
-      "Bitcoin actually FELL approximately 3.5% to around $47,300 on Thursday, surrendering Wednesday's push above $50,000. November CPI showed inflation at 3.7%, not below 3%. The broader risk-off across equities (S&P -2.9%) and crypto accelerated on the hawkish rate outlook and quantum computing security fears."
+      "The VIX actually FELL to 23.25 from 26.23 on Thursday \u2014 the oil crash reduced geopolitical uncertainty rather than increasing it. The S&P 500 ROSE 0.28% and the 10-year Treasury yield EASED from 4.93% to 4.88% as plunging oil tempered inflation expectations."
     ],
     [
-      "The USDA December WASDE report raised US corn ending stocks to 1.858 billion bushels — above the trade average of 1.785 billion — after cutting exports by 100 million bushels to 3.175 billion, while soybean ending stocks were unchanged at 300 million bushels.",
+      "CBOT March corn settled at 444 cents per bushel on Friday December 11, with January soybeans at 1,264 cents and March wheat at 560 cents, as grain markets extended post-WASDE declines.",
       true,
       null
     ],
     [
-      "Silver rallied 3% to $48.50 per ounce on Thursday, outperforming gold for the second straight session as the softer dollar continued to support precious metals following the Federal Reserve's rate decision.",
+      "WTI crude rallied to $88 per barrel on Friday after Iran rejected the US House vote and threatened to extend the Strait of Hormuz closure, with Brent surging above $95 as the geopolitical risk premium expanded to new highs.",
       false,
-      "Silver actually CRASHED approximately 6.9% to around $43.75 per ounce on Thursday — the worst performer on the commodity desk. Far from a softer dollar, the DXY SURGED 1.1% to 105.75, its highest since April 2025. Silver gave back all of Wednesday's 4.7% gain and then some."
+      "WTI actually CRASHED 5.75% to $77.20 per barrel and Brent PLUNGED 6.0% to $84.77 \u2014 both hitting their lowest settlements since August. The market interpreted the House vote and Eisenkot succession as de-escalation signals, stripping the geopolitical risk premium rather than expanding it."
     ],
     [
-      "The DXY dollar index surged 1.1% to 105.75 on Thursday — its highest level since April 2025 — as the November CPI report confirmed sticky inflation at 3.7% year on year with core CPI rising to 2.9%, reinforcing the Fed's hawkish rate path.",
+      "The 10-year Treasury yield eased from 4.93% to 4.88% on Friday as plunging oil prices tempered inflation expectations, with the 2-year falling to 4.74% and the 30-year easing to 5.26%, while the S&P 500 posted a 3.16% weekly loss.",
       true,
       null
     ],
     [
-      "Iran announced it would begin reopening the Strait of Hormuz to commercial shipping on December 15 after France and China brokered a ceasefire agreement, with shipping insurers immediately cutting war-risk premiums by 40%.",
+      "Bitcoin surged 8% to $51,000 on Friday as crashing oil prices and easing Treasury yields boosted risk appetite, with Ethereum jumping 5% to $1,540 and the crypto Fear & Greed index rising to 35 from 5.",
       false,
-      "Iran made NO such announcement. The Strait of Hormuz remained CLOSED on Day 284 with Iran's military claiming to have downed a US drone over Qeshm Island — a significant new ESCALATION. France and China called for reopening but no agreement was reached. Only two vessels transited on December 6 versus a pre-crisis baseline of 85 per day."
+      "Bitcoin was actually roughly FLAT near $47,100 on Friday, and Ethereum eased to approximately $1,450. The crypto Fear & Greed index remained at an extreme-fear reading of 5. Despite the easing in yields, crypto markets did not rally meaningfully. Bitcoin remains more than 62% below its all-time high of $126,198."
     ]
   ],
   "commodle": {
-    "answer": "SLIDE",
-    "hint": "Gold prices suffered a _____ of 3.4% to $3,695 on Thursday December 10 — their biggest daily decline since October 30 — as the DXY dollar index surged to 105.75"
+    "answer": "PEACE",
+    "hint": "Oil prices plunged 6% on Friday as markets priced in the possibility of _____ after the US House voted 213-208 to curb involvement in Iran and Israeli PM Eisenkot signalled diplomatic openness"
   }
 }
